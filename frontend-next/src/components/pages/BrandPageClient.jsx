@@ -1,7 +1,7 @@
 'use client';
 import Link from 'next/link';
 import React, { useState, useEffect } from 'react';
-import { ArrowLeft, ArrowRight, MapPin, Phone, Mail, Building2, FileText, Minimize2 } from 'lucide-react';
+import { ArrowLeft, ArrowRight, MapPin, Phone, Mail, Building2, FileText, Minimize2, CheckCircle } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { machinesData, isAccessible } from '@/data/machinesData';
@@ -10,6 +10,9 @@ import { images } from '@/data/images';
 import BrandLogo from '@/components/BrandLogo';
 import { getBrandCatalogue } from '@/data/catalogues';
 import CatalogueDownloadButton from '@/components/pages/CatalogueDownloadButton';
+import FaqList from '@/components/FaqList';
+import { getSeoMarque } from '@/data/seoMarques';
+import { installations, lieuInstallation } from '@/data/installations';
 
 const BrandPage = ({ brandSlug }) => {
   // brandSlug from props
@@ -17,6 +20,8 @@ const BrandPage = ({ brandSlug }) => {
   const brandMachines = machinesData.filter(m => m.fabricant_slug === brandSlug);
   const brandCatalogue = getBrandCatalogue(brandSlug);
   const accessibleModels = brandMachines.filter(isAccessible);
+  // Contenu refondu (cahier SEO 3.2 / 3.9) : sections ajoutées, rien n'est retiré du gabarit
+  const seo = getSeoMarque(brandSlug);
   const [brandDescription, setBrandDescription] = useState(null);
   const [loading, setLoading] = useState(true);
 
@@ -98,9 +103,13 @@ const BrandPage = ({ brandSlug }) => {
                 ))}
               </div>
               
-              <h1 className="text-5xl md:text-6xl font-bold mb-4">
-                {brandInfo.nom}
-              </h1>
+              {seo?.h1 ? (
+                <h1 className="text-4xl md:text-5xl font-bold mb-4">{seo.h1}</h1>
+              ) : (
+                <h1 className="text-5xl md:text-6xl font-bold mb-4">
+                  {brandInfo.nom}
+                </h1>
+              )}
               
               {brandDescription && (
                 <p className="text-xl text-gray-300 mb-4">
@@ -131,7 +140,7 @@ const BrandPage = ({ brandSlug }) => {
                       <FileText className="text-[#ef6110]" size={28} />
                     </div>
                     <div>
-                      <h2 className="text-lg font-bold text-gray-900">Catalogue {brandInfo.nom}</h2>
+                      <h2 className="text-lg font-bold text-gray-900">{seo?.catalogueTitre || 'Catalogue ' + brandInfo.nom}</h2>
                       <p className="text-sm text-gray-600">Documentation complète de la gamme {brandInfo.nom} au format PDF.</p>
                     </div>
                   </div>
@@ -213,6 +222,83 @@ const BrandPage = ({ brandSlug }) => {
                   </p>
                 ))}
               </div>
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* Sections refondues (cahier SEO) */}
+      {seo && (
+        <section className="py-16 bg-white border-t border-gray-100">
+          <div className="container mx-auto px-4">
+            <div className="max-w-4xl mx-auto">
+              {seo.sections.map((sec, i) => {
+                const inst = sec.installation ? installations.find((x) => x.slug === sec.installation) : null;
+                return (
+                  <div key={sec.titre} className={i > 0 ? 'mt-16' : ''}>
+                    <h2 className="text-3xl font-bold text-gray-900 mb-6 border-b border-gray-200 pb-4">{sec.titre}</h2>
+                    {sec.intro && <p className="text-gray-700 leading-relaxed mb-6">{sec.intro}</p>}
+                    {sec.sousSections?.map((ss) => (
+                      <div key={ss.titre} className="mt-8">
+                        <h3 className="text-xl font-bold text-gray-900 mb-3">
+                          <Link href={'/machine/' + ss.slug} className="hover:text-[#ef6110] transition-colors">{ss.titre}</Link>
+                        </h3>
+                        <p className="text-gray-700 leading-relaxed mb-4">{ss.texte}</p>
+                        {ss.specs && (
+                          <table className="w-full text-sm mb-4">
+                            <tbody>
+                              {ss.specs.map(([label, value]) => (
+                                <tr key={label} className="border-b border-gray-100">
+                                  <th scope="row" className="py-2 pr-4 text-left font-semibold text-gray-900">{label}</th>
+                                  <td className="py-2 text-gray-700">{value}</td>
+                                </tr>
+                              ))}
+                            </tbody>
+                          </table>
+                        )}
+                        <Link href={'/machine/' + ss.slug} className="text-[#ef6110] hover:underline text-sm font-semibold">
+                          Voir la fiche →
+                        </Link>
+                      </div>
+                    ))}
+                    {sec.liste && (
+                      <ul className="space-y-3">
+                        {sec.liste.map((item) => (
+                          <li key={item} className="flex items-start gap-3">
+                            <CheckCircle size={20} className="text-[#ef6110] flex-shrink-0 mt-0.5" />
+                            <span className="text-gray-700">{item}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    )}
+                    {sec.paragraphes?.map((p) => (
+                      <p key={p} className="text-gray-700 leading-relaxed mb-4">{p}</p>
+                    ))}
+                    {inst && (
+                      <Link href={'/installations/' + inst.slug} className="block bg-gray-50 rounded-xl p-5 group mt-2">
+                        <div className="flex items-center gap-2 text-sm text-gray-600 mb-1">
+                          <MapPin size={14} className="text-[#ef6110] flex-shrink-0" />
+                          <span>{[inst.client, lieuInstallation(inst)].filter(Boolean).join(' · ')}</span>
+                        </div>
+                        <h3 className="font-bold text-gray-900 mb-2 group-hover:text-[#ef6110] transition-colors">{inst.titre}</h3>
+                        <span className="text-[#ef6110] text-sm font-semibold">Voir l'installation →</span>
+                      </Link>
+                    )}
+                    {sec.lien && (
+                      <Link href={sec.lien.href} className="text-[#ef6110] hover:underline text-sm font-semibold">
+                        {sec.lien.label} →
+                      </Link>
+                    )}
+                  </div>
+                );
+              })}
+
+              {seo.faq && (
+                <div className="mt-16">
+                  <h2 className="text-3xl font-bold text-gray-900 mb-6 border-b border-gray-200 pb-4">Questions fréquentes</h2>
+                  <FaqList items={seo.faq} />
+                </div>
+              )}
             </div>
           </div>
         </section>
@@ -316,16 +402,15 @@ const BrandPage = ({ brandSlug }) => {
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center">
             <h2 className="text-3xl md:text-4xl font-bold mb-6">
-              Intéressé par une machine {brandInfo.nom} ?
+              {seo?.ctaTitre || `Intéressé par une machine ${brandInfo.nom} ?`}
             </h2>
             <p className="text-xl mb-8 text-white/90">
-              Notre équipe d'experts vous accompagne dans le choix de votre équipement, 
-              du conseil technique à la livraison sur site.
+              {seo?.ctaTexte || "Notre équipe d'experts vous accompagne dans le choix de votre équipement, du conseil technique à la livraison sur site."}
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">
                 <Button size="lg" className="bg-white text-[#ef6110] hover:bg-gray-100 font-semibold px-8">
-                  Demander un devis
+                  {seo?.ctaBouton || 'Demander un devis'}
                   <ArrowRight className="ml-2" size={20} />
                 </Button>
               </Link>

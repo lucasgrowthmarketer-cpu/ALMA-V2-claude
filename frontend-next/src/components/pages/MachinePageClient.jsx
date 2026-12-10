@@ -9,6 +9,9 @@ import { getMachineBySlug, getBrandBySlug } from '@/data/machinesData';
 import { getBrandCatalogue } from '@/data/catalogues';
 import CatalogueDownloadButton from '@/components/pages/CatalogueDownloadButton';
 import { images } from '@/data/images';
+import FaqList from '@/components/FaqList';
+import { getSeoMachine } from '@/data/seoMachines';
+import { installations, lieuInstallation } from '@/data/installations';
 
 const MachinePage = ({ machineSlug }) => {
   // machineSlug from props
@@ -28,6 +31,9 @@ const MachinePage = ({ machineSlug }) => {
 
   const brand = getBrandBySlug(machine.fabricant_slug);
   const machineCatalogue = getBrandCatalogue(machine.fabricant_slug);
+  // Fiche refondue (cahier SEO 3.3) : sections ajoutées, rien n'est retiré du gabarit
+  const seo = getSeoMachine(machine.slug);
+  const seoInstallation = seo?.installation ? installations.find((x) => x.slug === seo.installation) : null;
   const relatedMachines = brand ? brand.machines.filter(m => m.slug !== machine.slug).slice(0, 3) : [];
 
   // Use photo from machine data directly
@@ -88,7 +94,7 @@ const MachinePage = ({ machineSlug }) => {
                   {machine.fabricant}
                 </div>
                 <h1 className="text-4xl font-bold text-gray-900 mb-3">
-                  {machine.modele}
+                  {seo?.h1 || machine.modele}
                 </h1>
                 <p className="text-xl text-gray-600">
                   {machine.type}
@@ -171,8 +177,55 @@ const MachinePage = ({ machineSlug }) => {
                 </Card>
               )}
 
+              {/* Pour quelles pièces (fiche refondue) */}
+              {seo?.pieces && (
+                <Card className="mb-8">
+                  <CardContent className="p-6">
+                    <h2 className="text-2xl font-bold text-gray-900 mb-4">Pour quelles pièces</h2>
+                    <div className="prose prose-lg max-w-none text-gray-700">
+                      {seo.pieces.map((p, idx) => (
+                        <p key={idx} className="mb-3">{p}</p>
+                      ))}
+                    </div>
+                    {seoInstallation && (
+                      <Link href={'/installations/' + seoInstallation.slug} className="block bg-gray-50 rounded-xl p-5 group mt-4">
+                        <div className="text-sm text-gray-600 mb-1">
+                          {[seoInstallation.client, lieuInstallation(seoInstallation)].filter(Boolean).join(' · ')}
+                        </div>
+                        <h3 className="font-bold text-gray-900 mb-2 group-hover:text-[#ef6110] transition-colors">{seoInstallation.titre}</h3>
+                        <span className="text-[#ef6110] text-sm font-semibold">Voir l'installation →</span>
+                      </Link>
+                    )}
+                    {seo.lienSerie && (
+                      <Link href={seo.lienSerie.href} className="inline-block mt-4 text-[#ef6110] hover:underline text-sm font-semibold">
+                        {seo.lienSerie.label} →
+                      </Link>
+                    )}
+                  </CardContent>
+                </Card>
+              )}
+
+              {/* Caractéristiques principales en tableau (fiche refondue) */}
+              {seo?.specs && (
+                <Card className="mb-8">
+                  <CardContent className="p-6">
+                    <h2 className="text-2xl font-bold text-gray-900 mb-4">Caractéristiques principales</h2>
+                    <table className="w-full text-sm">
+                      <tbody>
+                        {seo.specs.map(([label, value]) => (
+                          <tr key={label} className="border-b border-gray-100">
+                            <th scope="row" className="py-2 pr-4 text-left font-semibold text-gray-900">{label}</th>
+                            <td className="py-2 text-gray-700">{value}</td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </CardContent>
+                </Card>
+              )}
+
               {/* Technical Specifications */}
-              {capacityLines.length > 0 && (
+              {!seo?.specs && capacityLines.length > 0 && (
                 <Card className="mb-8">
                   <CardContent className="p-6">
                     <h2 className="text-2xl font-bold text-gray-900 mb-4">Caractéristiques techniques</h2>
@@ -184,6 +237,44 @@ const MachinePage = ({ machineSlug }) => {
                         </li>
                       ))}
                     </ul>
+                  </CardContent>
+                </Card>
+              )}
+
+              {/* Options, documentation et FAQ (fiche refondue) */}
+              {seo?.options && (
+                <Card className="mb-8">
+                  <CardContent className="p-6">
+                    <h2 className="text-2xl font-bold text-gray-900 mb-4">Options et automatisation</h2>
+                    <p className="text-gray-700 leading-relaxed mb-3">{seo.options}</p>
+                    <Link href="/marque/robojob" className="text-[#ef6110] hover:underline text-sm font-semibold">
+                      Les cellules robotisées RoboJob →
+                    </Link>
+                  </CardContent>
+                </Card>
+              )}
+              {seo && machineCatalogue && (
+                <Card className="mb-8">
+                  <CardContent className="p-6">
+                    <h2 className="text-2xl font-bold text-gray-900 mb-4">Documentation</h2>
+                    <p className="text-gray-700 leading-relaxed mb-4">
+                      Le catalogue {machine.fabricant} en PDF présente toute la gamme. Toutes les séries sont aussi sur notre{' '}
+                      <Link href={'/marque/' + machine.fabricant_slug} className="text-[#ef6110] hover:underline">page {machine.fabricant}</Link>.
+                    </p>
+                    <CatalogueDownloadButton
+                      catalogueName={'Catalogue ' + machine.fabricant}
+                      catalogueFile={machineCatalogue.file}
+                      source={'Machine : ' + machine.designation}
+                      label="Télécharger le catalogue"
+                    />
+                  </CardContent>
+                </Card>
+              )}
+              {seo?.faq && (
+                <Card className="mb-8">
+                  <CardContent className="p-6">
+                    <h2 className="text-2xl font-bold text-gray-900 mb-4">Questions fréquentes</h2>
+                    <FaqList items={seo.faq} />
                   </CardContent>
                 </Card>
               )}
