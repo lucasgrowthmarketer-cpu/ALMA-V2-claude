@@ -22,6 +22,7 @@ Repo du site alma-machines-outils.fr, client d'Industrial Decision. Tu travaille
 - Ne jamais dénigrer une marque, un concurrent ou un pays.
 - Voix ALMA vers les prospects : vouvoiement, « nous ». Voix Lucas vers JB : tutoiement, « Hello Jean-Baptiste ».
 - Ne jamais annoncer à JB un livrable non livré.
+- Ne jamais supprimer ni modifier un contenu existant du site (avis, textes, images, pages) de sa propre initiative. En cas de doute, le signaler dans le rapport avec la mention [À VALIDER PAR LUCAS] et laisser le contenu en place.
 
 ## Technique (résumé, le détail est dans 05)
 - Site : `frontend-next/` (Next.js 15 App Router, React 19, Tailwind, shadcn). Backend : `backend/server.py` (FastAPI, emails Brevo).
