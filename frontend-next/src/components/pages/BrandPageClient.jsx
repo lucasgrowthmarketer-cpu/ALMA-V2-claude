@@ -4,7 +4,7 @@ import React, { useState, useEffect } from 'react';
 import { ArrowLeft, ArrowRight, MapPin, Phone, Mail, Building2, FileText, Minimize2 } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
-import { machinesData, isCompacte } from '@/data/machinesData';
+import { machinesData, isAccessible } from '@/data/machinesData';
 import { brandsSimple } from '@/data/brandsSimple';
 import { images } from '@/data/images';
 import BrandLogo from '@/components/BrandLogo';
@@ -16,7 +16,7 @@ const BrandPage = ({ brandSlug }) => {
   const brandInfo = brandsSimple.find(b => b.slug === brandSlug);
   const brandMachines = machinesData.filter(m => m.fabricant_slug === brandSlug);
   const brandCatalogue = getBrandCatalogue(brandSlug);
-  const compactModels = brandMachines.filter(isCompacte);
+  const accessibleModels = brandMachines.filter(isAccessible);
   const [brandDescription, setBrandDescription] = useState(null);
   const [loading, setLoading] = useState(true);
 
@@ -149,8 +149,8 @@ const BrandPage = ({ brandSlug }) => {
         </section>
       )}
 
-      {/* Modèles compacts (cahier SEO section 6) : même encadré que le catalogue */}
-      {compactModels.length > 0 && (
+      {/* Modèles accessibles (cahier SEO section 6) : même encadré que le catalogue */}
+      {accessibleModels.length > 0 && (
         <section className="py-8 bg-white border-b border-gray-100">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto">
@@ -161,13 +161,13 @@ const BrandPage = ({ brandSlug }) => {
                       <Minimize2 className="text-[#ef6110]" size={28} />
                     </div>
                     <div className="flex-1">
-                      <h2 className="text-lg font-bold text-gray-900">Modèles compacts</h2>
+                      <h2 className="text-lg font-bold text-gray-900">Modèles accessibles</h2>
                       <p className="text-sm text-gray-600 mb-4">
-                        Pour un petit atelier, une TPE ou un service maintenance : {compactModels.length === 1 ? 'ce modèle' : 'ces modèles'} {brandInfo.nom} {compactModels.length === 1 ? 'fait' : 'font'} partie
-                        de notre sélection de machines compactes, avec le même SAV Ernault Services que les grosses machines.
+                        Pour un petit atelier, une TPE ou un service maintenance : {accessibleModels.length === 1 ? 'ce modèle' : 'ces modèles'} {brandInfo.nom} {accessibleModels.length === 1 ? 'fait' : 'font'} partie
+                        de notre sélection de machines accessibles, livrées rapidement, avec le même SAV Ernault Services que les grosses machines.
                       </p>
                       <div className="flex flex-wrap gap-2 mb-4">
-                        {compactModels.map((m) => (
+                        {accessibleModels.map((m) => (
                           <Link
                             key={m.slug}
                             href={'/machine/' + m.slug}
@@ -181,8 +181,8 @@ const BrandPage = ({ brandSlug }) => {
                         <Link href="/contact" className="text-[#ef6110] hover:underline">
                           Demander une sélection adaptée à votre budget →
                         </Link>
-                        <Link href="/gamme/usinage#machines-compactes" className="text-gray-600 hover:text-[#ef6110] transition-colors">
-                          Pourquoi une machine compacte ?
+                        <Link href="/gamme/usinage#machines-accessibles" className="text-gray-600 hover:text-[#ef6110] transition-colors">
+                          Pourquoi une machine accessible ?
                         </Link>
                       </div>
                     </div>

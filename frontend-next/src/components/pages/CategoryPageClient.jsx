@@ -3,8 +3,8 @@ import React, { useMemo, useState } from 'react';
 import Link from 'next/link';
 import { ArrowRight, ArrowLeft, Filter, X, ChevronDown, CheckCircle } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import { getMachinesByCategory, getSubCategories, mainCategories, brandsData, isCompacte } from '@/data/machinesData';
-import { COMPACT_ARGUMENTS, MIN_COMPACT } from '@/data/petitesMachines';
+import { getMachinesByCategory, getSubCategories, mainCategories, brandsData, isAccessible } from '@/data/machinesData';
+import { ACCESSIBLE_ARGUMENTS, MIN_ACCESSIBLE } from '@/data/petitesMachines';
 import MachineCard from '@/components/MachineCard';
 
 import { FadeIn } from '@/hooks/useScrollAnimation';
@@ -33,10 +33,10 @@ const CategoryPageClient = ({ category }) => {
   const [selectedBrand, setSelectedBrand] = useState('all');
   const [subCatOpen, setSubCatOpen] = useState(false);
   const [brandOpen, setBrandOpen] = useState(false);
-  // Filtre « machines compactes » : état côté navigateur, sans nouvelle URL
-  const [compactOnly, setCompactOnly] = useState(false);
-  const compactCount = useMemo(() => allMachines.filter(isCompacte).length, [allMachines]);
-  const showCompactFilter = compactCount >= MIN_COMPACT;
+  // Filtre « machines accessibles » : état côté navigateur, sans nouvelle URL
+  const [accessibleOnly, setAccessibleOnly] = useState(false);
+  const accessibleCount = useMemo(() => allMachines.filter(isAccessible).length, [allMachines]);
+  const showAccessibleFilter = accessibleCount >= MIN_ACCESSIBLE;
 
   // Get unique brands in this category
   const brandsInCategory = useMemo(() => {
@@ -53,11 +53,11 @@ const CategoryPageClient = ({ category }) => {
     if (selectedBrand !== 'all') {
       result = result.filter(m => m.fabricant_slug === selectedBrand);
     }
-    if (compactOnly) {
-      result = result.filter(isCompacte);
+    if (accessibleOnly) {
+      result = result.filter(isAccessible);
     }
     return result;
-  }, [allMachines, selectedSubCat, selectedBrand, compactOnly]);
+  }, [allMachines, selectedSubCat, selectedBrand, accessibleOnly]);
 
   // Get brands available for current subcategory filter
   const availableBrands = useMemo(() => {
@@ -69,14 +69,14 @@ const CategoryPageClient = ({ category }) => {
     return brandsData.filter(b => brandSlugs.includes(b.slug)).sort((a, b) => a.nom.localeCompare(b.nom));
   }, [allMachines, selectedSubCat]);
 
-  const hasActiveFilters = selectedSubCat !== 'all' || selectedBrand !== 'all' || compactOnly;
-  const resetFilters = () => { setSelectedSubCat('all'); setSelectedBrand('all'); setCompactOnly(false); };
+  const hasActiveFilters = selectedSubCat !== 'all' || selectedBrand !== 'all' || accessibleOnly;
+  const resetFilters = () => { setSelectedSubCat('all'); setSelectedBrand('all'); setAccessibleOnly(false); };
 
-  // Depuis la section « machines compactes » : active le filtre et remonte à la grille
-  const showCompacts = () => {
+  // Depuis la section « machines accessibles » : active le filtre et remonte à la grille
+  const showAccessibles = () => {
     setSelectedSubCat('all');
     setSelectedBrand('all');
-    setCompactOnly(true);
+    setAccessibleOnly(true);
     document.getElementById('grille-machines')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   };
 
@@ -187,15 +187,15 @@ const CategoryPageClient = ({ category }) => {
               )}
             </div>
 
-            {/* Machines compactes */}
-            {showCompactFilter && (
+            {/* Machines accessibles */}
+            {showAccessibleFilter && (
               <div className="py-2 shrink-0">
                 <button
-                  onClick={() => setCompactOnly(c => !c)}
-                  aria-pressed={compactOnly}
-                  className={'px-3 py-1.5 rounded-full text-sm font-medium transition-all ' + (compactOnly ? 'bg-[#ef6110] text-white' : 'bg-gray-100 text-gray-700 hover:bg-gray-200')}
+                  onClick={() => setAccessibleOnly(c => !c)}
+                  aria-pressed={accessibleOnly}
+                  className={'px-3 py-1.5 rounded-full text-sm font-medium transition-all ' + (accessibleOnly ? 'bg-[#ef6110] text-white' : 'bg-gray-100 text-gray-700 hover:bg-gray-200')}
                 >
-                  Compactes ({compactCount})
+                  Accessibles ({accessibleCount})
                 </button>
               </div>
             )}
@@ -263,20 +263,20 @@ const CategoryPageClient = ({ category }) => {
         </div>
       </section>
 
-      {/* Petites machines (cahier SEO section 6) : uniquement sur /gamme/usinage */}
-      {category === 'usinage' && showCompactFilter && (
-        <section id="machines-compactes" className="py-16 bg-white border-t border-gray-100 scroll-mt-32">
+      {/* Machines accessibles (cahier SEO section 6) : uniquement sur /gamme/usinage */}
+      {category === 'usinage' && showAccessibleFilter && (
+        <section id="machines-accessibles" className="py-16 bg-white border-t border-gray-100 scroll-mt-32">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto">
               <span className="text-sm font-semibold text-[#ef6110] uppercase tracking-wide">Équiper un petit atelier</span>
-              <h2 className="text-3xl font-bold text-gray-900 mt-2 mb-4">Petits centres d'usinage et machines compactes</h2>
+              <h2 className="text-3xl font-bold text-gray-900 mt-2 mb-4">Machines accessibles et compactes</h2>
               <p className="text-gray-700 leading-relaxed mb-8">
                 Centre de perçage, centre d'usinage vertical, tour et fraiseuse par apprentissage, tour conventionnel,
-                scies de débit : {compactCount} machines de notre gamme usinage conviennent à un atelier qui démarre,
-                à une TPE ou à un service maintenance. Ce qu'elles changent dans un atelier :
+                scies de débit : {accessibleCount} machines accessibles de notre gamme usinage, pour un atelier qui
+                démarre, une TPE ou un service maintenance. Ce qu'elles changent dans un atelier :
               </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-5 mb-10">
-                {COMPACT_ARGUMENTS.map((a) => (
+                {ACCESSIBLE_ARGUMENTS.map((a) => (
                   <div key={a.title} className="flex items-start gap-3">
                     <CheckCircle size={20} className="text-[#ef6110] flex-shrink-0 mt-0.5" />
                     <div>
@@ -289,8 +289,8 @@ const CategoryPageClient = ({ category }) => {
                 ))}
               </div>
               <div className="flex flex-col sm:flex-row gap-4">
-                <Button onClick={showCompacts} className="bg-[#ef6110] hover:bg-[#d45510] text-white font-semibold px-8 py-3 rounded-full">
-                  Afficher les {compactCount} machines compactes
+                <Button onClick={showAccessibles} className="bg-[#ef6110] hover:bg-[#d45510] text-white font-semibold px-8 py-3 rounded-full">
+                  Afficher les {accessibleCount} machines accessibles
                   <ArrowRight className="ml-2" size={18} />
                 </Button>
                 <Link href="/contact">

@@ -3,8 +3,8 @@ import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
-import { mainCategories, compactMachines } from '@/data/machinesData';
-import { HOME_COMPACT_SLUGS, MIN_COMPACT } from '@/data/petitesMachines';
+import { mainCategories, accessibleMachines } from '@/data/machinesData';
+import { HOME_ACCESSIBLE_SLUGS, MIN_ACCESSIBLE } from '@/data/petitesMachines';
 import MachineCard from '@/components/MachineCard';
 import { brandsSimple } from '@/data/brandsSimple';
 import { images } from '@/data/images';
@@ -16,8 +16,8 @@ import { FadeIn } from '@/hooks/useScrollAnimation';
 
 const HomeClient = () => {
   const featuredBrands = brandsSimple.slice(0, 8);
-  const homeCompacts = HOME_COMPACT_SLUGS
-    .map((slug) => compactMachines.find((m) => m.slug === slug))
+  const homeAccessibles = HOME_ACCESSIBLE_SLUGS
+    .map((slug) => accessibleMachines.find((m) => m.slug === slug))
     .filter(Boolean);
 
 
@@ -246,23 +246,23 @@ const HomeClient = () => {
         </div>
       </section>
 
-      {/* Équiper un petit atelier (cahier SEO section 6) */}
-      {homeCompacts.length >= MIN_COMPACT && (
+      {/* Machines accessibles (cahier SEO section 6) */}
+      {homeAccessibles.length >= MIN_ACCESSIBLE && (
       <section className="py-12 sm:py-16 lg:py-20 bg-white">
         <div className="container mx-auto px-4 sm:px-6">
           <FadeIn>
           <div className="text-center mb-8 sm:mb-12 max-w-3xl mx-auto">
             <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-3 sm:mb-4">
-              Équiper un petit atelier
+              Machines accessibles, livrées rapidement
             </h2>
             <p className="text-base sm:text-lg text-gray-600">
               Réintégrer des opérations sous-traitées, libérer une grosse machine des petites séries : des machines
-              compactes, neuves, avec le même SAV Ernault Services que les grosses machines.
+              neuves, des délais courts, et le même SAV Ernault Services que les grosses machines.
             </p>
           </div>
           </FadeIn>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
-            {homeCompacts.map((machine, index) => (
+            {homeAccessibles.map((machine, index) => (
               <FadeIn key={machine.slug} delay={Math.min(index * 80, 400)}>
                 <MachineCard machine={machine} />
               </FadeIn>
@@ -275,8 +275,8 @@ const HomeClient = () => {
                 <ArrowRight className="ml-2" size={18} />
               </Button>
             </Link>
-            <Link href="/gamme/usinage#machines-compactes" className="text-[#ef6110] font-semibold hover:underline">
-              Toutes les machines compactes
+            <Link href="/gamme/usinage#machines-accessibles" className="text-[#ef6110] font-semibold hover:underline">
+              Toutes les machines accessibles
             </Link>
           </div>
         </div>
@@ -293,6 +293,14 @@ const HomeClient = () => {
         <div className="relative container mx-auto px-4 sm:px-6">
           <FadeIn>
           <div className="text-center mb-8 sm:mb-10">
+            <a
+              href="https://share.google/hXEfQhul6ZRADjCFx"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block text-sm font-semibold text-[#ef6110] uppercase tracking-wide mb-2 hover:underline"
+            >
+              Avis Google
+            </a>
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-3">
               Ils nous font confiance
             </h2>
