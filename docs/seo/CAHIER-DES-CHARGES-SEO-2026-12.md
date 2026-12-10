@@ -23,6 +23,9 @@
 - Les données dupliquées (`machines.json` et `categories.json`) sont modifiées ensemble.
 
 ## 2. Lot 0 · Technique (à faire en premier, aucun contenu rédactionnel)
+
+> **Priorité 1 du lot 0.** Le contenu des articles de blog doit être rendu côté serveur (HTML complet sans JavaScript), et tous les articles doivent figurer dans le sitemap.
+
 1. **Métadonnées par page** : chaque route renvoie `title`, `description`, `alternates.canonical` et `openGraph` propres via `generateMetadata`. Les textes SEO vivent dans des fichiers de données dédiés (ex. `src/content/seo/marques.js`, `gammes.js`, `villes.js`), pas dans les composants.
 2. **Script de contrôle au build** (`scripts/check-seo.mjs`, appelé avant `next build`). Il échoue si :
    - un title sort de 40 à 65 caractères ;
