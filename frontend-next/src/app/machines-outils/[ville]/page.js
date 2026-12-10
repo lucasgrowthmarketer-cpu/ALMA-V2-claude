@@ -1,6 +1,7 @@
 export const dynamic = "force-dynamic";
 import { notFound } from 'next/navigation';
-import VilleSEOPageClient from '@/components/pages/VilleSEOPageClient';
+import VilleSEOPageClient, { cities as villesContenu } from '@/components/pages/VilleSEOPageClient';
+import { faqJsonLd } from '@/components/FaqList';
 const cities = {
   'marseille': { nom: 'Marseille', region: '13' },
   'toulon': { nom: 'Toulon', region: '83' },
@@ -20,7 +21,17 @@ export async function generateMetadata({ params: p }) {
   const params = await p;
   const city = cities[params.ville];
   if (!city) return {};
-  return { title: `Machines-outils ${city.nom} (${city.region})`, alternates: { canonical: `/machines-outils/${params.ville}` } };
+  const seo = villesContenu[params.ville]?.seo;
+  const canonical = `/machines-outils/${params.ville}`;
+  if (seo) {
+    return {
+      title: { absolute: seo.title },
+      description: seo.description,
+      alternates: { canonical },
+      openGraph: { title: seo.title, description: seo.description, url: canonical },
+    };
+  }
+  return { title: `Machines-outils ${city.nom} (${city.region})`, alternates: { canonical } };
 }
 export default async function VilleSEOPage({ params: p }) {
   const params = await p;
@@ -38,6 +49,9 @@ export default async function VilleSEOPage({ params: p }) {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      {villesContenu[params.ville]?.faq && (
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd(villesContenu[params.ville].faq)) }} />
+      )}
       <VilleSEOPageClient ville={params.ville} />
     </>
   );
