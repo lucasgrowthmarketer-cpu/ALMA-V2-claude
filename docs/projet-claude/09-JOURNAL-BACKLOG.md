@@ -21,6 +21,19 @@ Côté JB : publier les posts LinkedIn fournis (avec lien vers le site), relayer
 
 Objectif d'octobre : solder les chantiers vendus sur la facture de septembre (voir `08` §3), puis émettre la facture d'octobre.
 
+### Décembre 2026 · retours de Lucas après vérification locale (10/12)
+| # | Action | Qui | Statut |
+|---|---|---|---|
+| D1 | **Pages installations** : le ton « Le besoin / La solution ALMA » fait trop IA, à réécrire plus naturellement. Ajouter de nouvelles installations dès que JB en envoie | Claude Code, données JB | à faire |
+| D2 | **Recherche du site** : taper « Akira » mène à une fiche machine au lieu de la page marque. La page marque doit sortir en premier | Claude Code | à faire |
+| D3 | **Page Akira** : revoir la présentation de l'encadré machines accessibles et le pictogramme de la documentation | Claude Code | à faire |
+| D4 | **Logos et photos** : détourage sur fond neutre (Akira, XYZ, logo Everising illisible), page Partenaires, menu Marques au survol avec logos comme sur le site vente-machine-outil | Lucas | à faire |
+| D5 | **Catalogues** : mettre en ligne les versions mises à jour (fichiers fournis par Lucas) | Claude Code, fichiers Lucas | en attente des fichiers |
+| D6 | **Ernault Services et Arcane** : liens dans les deux sens avec leurs sites | Lucas / Claude Code | à faire |
+| D7 | **Page Services** : remplacer les photos génériques | Lucas / Claude Code | à faire |
+| D8 | **Article CMM** : visuel trop proche des autres articles | Claude Code, visuel Lucas | à faire |
+| D9 | **Nouvel article de blog** sur les machines accessibles (Akira SV, ZMM, XYZ, Tyro...), programme de décembre | Claude Code | à faire |
+
 ### P0 · Cette semaine
 | # | Action | Qui | Statut |
 |---|---|---|---|
@@ -61,6 +74,7 @@ Objectif d'octobre : solder les chantiers vendus sur la facture de septembre (vo
 - Données des marques Kent, Kasto, Garboli, Zopf, Thoman ? Photo HD récente ? Origine à afficher pour Spaleck ?
 
 ## 3. Journal (du plus récent au plus ancien)
+- **10/12/2026 (retours Lucas, pages marques)** · Sur `seo/petites-machines` : gabarit des pages marques réordonné (H1 + intro, grille des machines avec bouton « Voir la fiche », encadré machines accessibles, installation liée, À propos, contenus, catalogue, SAV, FAQ). Rien supprimé. Bloc « Installation récente » affiché aussi sur HACO, Hartford, GER et LASIT (champ `marques` d'`installations.js`). La mention « Machines accessibles, livrées rapidement » n'est pas dans le header (voir réponse du 10/12). Backlog décembre D1 à D9 ajouté.
 - **10/12/2026 (CMZ, Geminis, emailing SAV)** · Sur `seo/petites-machines` : `/marque/cmz`, fiches CMZ TTS/TTL/TD/TA et `/marque/geminis` refondues (cahier 3.2, 3.3, 3.9 ; FAQ, Technidrill, JSON-LD). Emailing « maintenance et SAV toutes marques » prêt : `docs/emailings/2026-12-maintenance-sav/` (objets A « Une machine à l'arrêt, quelle que soit sa marque », B « Et si votre SAV ne demandait pas la marque ? »), envoi proposé mardi 15/12 vers 9 h, après purge des 356 invalides et déploiement de l'image de la carte. Règle ajoutée dans `CLAUDE.md` : ne jamais supprimer ni modifier un contenu existant sans validation. Rapport : `docs/seo/rapports/cmz-geminis-emailing-2026-12-10.md`.
 - **10/12/2026 (petites machines)** · Branche `seo/petites-machines` (depuis le rattrapage), build OK, non fusionnée : étiquette `compacte` sur 15 machines (Akira PC et SV, XYZ, 4 Tyro, ZMM CU, Everising S et ILA, 4 IMET), bloc « Équiper un petit atelier » sur l'accueil, section H2 + filtre sur /gamme/usinage, encadré « Modèles compacts » sur 6 pages marques. Corrections Lucas du même jour : étiquette renommée `accessible`, Akira SV et ZMM CU validées, argument « délais courts » ; les avis de l'accueil sont des avis Google réels (mention « Avis Google » ajoutée, noté dans `07` §5 bis). Rapport : `docs/seo/rapports/petites-machines-2026-12-10.md`.
 - **10/12/2026 (décisions Lucas)** · Ernault Services intervient sur **toutes les marques** (installation, maintenance, dépannage), pas seulement sur les machines vendues par ALMA : formulation publiée sur `/ernault-services`. **Corse confirmée** dans la zone ALMA (2A, 2B, comme sur la carte Arcane). Zone affichée : PACA et Languedoc / Occitanie, France entière sur demande.

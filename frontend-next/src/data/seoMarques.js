@@ -9,6 +9,8 @@ export const seoMarques = {
     description:
       'Tours CNC CMZ neufs (séries TTS, TTL, TD, TA) avec installation et SAV dans le Sud. Catalogue CMZ en PDF, cas client à Carros, étude de vos pièces.',
     h1: "Tours CMZ : tours CNC pour l'industrie du Sud de la France",
+    intro:
+      "ALMA vous accompagne sur les tours CNC CMZ, en direct constructeur. Cinq séries sont présentées sur notre site, du tour de décolletage au tour de production pour pièces longues.",
     catalogueTitre: 'Télécharger le catalogue CMZ (PDF)',
     ctaTitre: 'Étudier votre pièce avec nous',
     ctaTexte: "Envoyez-nous le plan de votre pièce, vos quantités et vos tolérances : nous vous indiquons la série CMZ adaptée.",
@@ -16,8 +18,6 @@ export const seoMarques = {
     sections: [
       {
         titre: 'Les séries CMZ et leurs usages',
-        intro:
-          "ALMA vous accompagne sur les tours CNC CMZ, en direct constructeur. Cinq séries sont présentées sur notre site, du tour de décolletage au tour de production pour pièces longues.",
         sousSections: [
           {
             titre: 'CMZ TA : tour à banc incliné, petites et moyennes pièces',
@@ -72,6 +72,7 @@ export const seoMarques = {
       },
       {
         titre: "Vous cherchez un tour CMZ d'occasion ?",
+        apresCatalogue: true,
         paragraphes: [
           "ALMA vend des tours CMZ neufs, en direct constructeur : nous n'avons pas de stock d'occasion. Si votre projet consiste à remplacer une machine, nous étudions sa reprise lors de l'achat du neuf, comme nous l'avons fait pour Technidrill.",
         ],
@@ -107,11 +108,11 @@ export const seoMarques = {
     description:
       'Tours Geminis neufs : tours horizontaux lourds GT et tours multiprocess GM, caractéristiques techniques et catalogue. Installation et SAV en PACA et Occitanie.',
     h1: 'Tours Geminis : modèles, usages et SAV dans le Sud',
+    intro:
+      "ALMA vous accompagne sur les tours Geminis, en direct constructeur. Deux gammes sont présentées sur notre site.",
     sections: [
       {
         titre: 'Modèles proposés : caractéristiques techniques',
-        intro:
-          "ALMA vous accompagne sur les tours Geminis, en direct constructeur. Deux gammes sont présentées sur notre site.",
         sousSections: [
           {
             titre: 'Geminis GT : tours horizontaux de très grande capacité',
@@ -148,6 +149,7 @@ export const seoMarques = {
       },
       {
         titre: 'Installation et SAV',
+        apresCatalogue: true,
         paragraphes: [
           "Un tour de cette taille se prépare avec l'atelier : implantation, fondations, accès et mise en service. ALMA vous accompagne du choix du modèle jusqu'à la mise en production.",
           "Le SAV est assuré par Ernault Services, le SAV exclusif du réseau Arcane Group dont ALMA est membre. Ernault Services intervient sur toutes les marques, en Provence-Alpes-Côte d'Azur, en Occitanie et en Corse, et partout en France sur demande.",
