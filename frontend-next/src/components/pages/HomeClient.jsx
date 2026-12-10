@@ -3,7 +3,9 @@ import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
-import { mainCategories } from '@/data/machinesData';
+import { mainCategories, compactMachines } from '@/data/machinesData';
+import { HOME_COMPACT_SLUGS, MIN_COMPACT } from '@/data/petitesMachines';
+import MachineCard from '@/components/MachineCard';
 import { brandsSimple } from '@/data/brandsSimple';
 import { images } from '@/data/images';
 import BrandLogo from '@/components/BrandLogo';
@@ -14,6 +16,9 @@ import { FadeIn } from '@/hooks/useScrollAnimation';
 
 const HomeClient = () => {
   const featuredBrands = brandsSimple.slice(0, 8);
+  const homeCompacts = HOME_COMPACT_SLUGS
+    .map((slug) => compactMachines.find((m) => m.slug === slug))
+    .filter(Boolean);
 
 
   return (
@@ -240,6 +245,43 @@ const HomeClient = () => {
           </FadeIn>
         </div>
       </section>
+
+      {/* Équiper un petit atelier (cahier SEO section 6) */}
+      {homeCompacts.length >= MIN_COMPACT && (
+      <section className="py-12 sm:py-16 lg:py-20 bg-white">
+        <div className="container mx-auto px-4 sm:px-6">
+          <FadeIn>
+          <div className="text-center mb-8 sm:mb-12 max-w-3xl mx-auto">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-3 sm:mb-4">
+              Équiper un petit atelier
+            </h2>
+            <p className="text-base sm:text-lg text-gray-600">
+              Réintégrer des opérations sous-traitées, libérer une grosse machine des petites séries : des machines
+              compactes, neuves, avec le même SAV Ernault Services que les grosses machines.
+            </p>
+          </div>
+          </FadeIn>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
+            {homeCompacts.map((machine, index) => (
+              <FadeIn key={machine.slug} delay={Math.min(index * 80, 400)}>
+                <MachineCard machine={machine} />
+              </FadeIn>
+            ))}
+          </div>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mt-10 sm:mt-12">
+            <Link href="/contact">
+              <Button size="lg" className="bg-[#ef6110] hover:bg-[#d45510] text-white font-semibold rounded-full shadow-xl">
+                Demander une sélection adaptée à votre budget
+                <ArrowRight className="ml-2" size={18} />
+              </Button>
+            </Link>
+            <Link href="/gamme/usinage#machines-compactes" className="text-[#ef6110] font-semibold hover:underline">
+              Toutes les machines compactes
+            </Link>
+          </div>
+        </div>
+      </section>
+      )}
 
       {/* Client Reviews + Stats Section */}
       <section className="relative py-12 sm:py-16 lg:py-20 overflow-hidden">

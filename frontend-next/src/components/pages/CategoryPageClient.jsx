@@ -1,12 +1,11 @@
 'use client';
 import React, { useMemo, useState } from 'react';
 import Link from 'next/link';
-import { ArrowRight, ArrowLeft, Filter, X, ChevronDown } from 'lucide-react';
-import { Card, CardContent } from '@/components/ui/card';
+import { ArrowRight, ArrowLeft, Filter, X, ChevronDown, CheckCircle } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import { getMachinesByCategory, getSubCategories, mainCategories, brandsData } from '@/data/machinesData';
-import { images } from '@/data/images';
-import BrandLogo from '@/components/BrandLogo';
+import { getMachinesByCategory, getSubCategories, mainCategories, brandsData, isCompacte } from '@/data/machinesData';
+import { COMPACT_ARGUMENTS, MIN_COMPACT } from '@/data/petitesMachines';
+import MachineCard from '@/components/MachineCard';
 
 import { FadeIn } from '@/hooks/useScrollAnimation';
 
@@ -34,6 +33,10 @@ const CategoryPageClient = ({ category }) => {
   const [selectedBrand, setSelectedBrand] = useState('all');
   const [subCatOpen, setSubCatOpen] = useState(false);
   const [brandOpen, setBrandOpen] = useState(false);
+  // Filtre « machines compactes » : état côté navigateur, sans nouvelle URL
+  const [compactOnly, setCompactOnly] = useState(false);
+  const compactCount = useMemo(() => allMachines.filter(isCompacte).length, [allMachines]);
+  const showCompactFilter = compactCount >= MIN_COMPACT;
 
   // Get unique brands in this category
   const brandsInCategory = useMemo(() => {
@@ -50,8 +53,11 @@ const CategoryPageClient = ({ category }) => {
     if (selectedBrand !== 'all') {
       result = result.filter(m => m.fabricant_slug === selectedBrand);
     }
+    if (compactOnly) {
+      result = result.filter(isCompacte);
+    }
     return result;
-  }, [allMachines, selectedSubCat, selectedBrand]);
+  }, [allMachines, selectedSubCat, selectedBrand, compactOnly]);
 
   // Get brands available for current subcategory filter
   const availableBrands = useMemo(() => {
@@ -63,15 +69,16 @@ const CategoryPageClient = ({ category }) => {
     return brandsData.filter(b => brandSlugs.includes(b.slug)).sort((a, b) => a.nom.localeCompare(b.nom));
   }, [allMachines, selectedSubCat]);
 
-  const getMachineImage = (machine) => {
-    if (machine.photo) return machine.photo;
-    const cat = machine.categorie?.toLowerCase() || '';
-    if (cat === 'usinage') return images.usinage.hero;
-    if (cat === 'chaudronnerie') return images.chaudronnerie.hero;
-    return images.heroWorkshop;
-  };
+  const hasActiveFilters = selectedSubCat !== 'all' || selectedBrand !== 'all' || compactOnly;
+  const resetFilters = () => { setSelectedSubCat('all'); setSelectedBrand('all'); setCompactOnly(false); };
 
-  const hasActiveFilters = selectedSubCat !== 'all' || selectedBrand !== 'all';
+  // Depuis la section « machines compactes » : active le filtre et remonte à la grille
+  const showCompacts = () => {
+    setSelectedSubCat('all');
+    setSelectedBrand('all');
+    setCompactOnly(true);
+    document.getElementById('grille-machines')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  };
 
   if (!categoryInfo) {
     return (
@@ -180,10 +187,23 @@ const CategoryPageClient = ({ category }) => {
               )}
             </div>
 
+            {/* Machines compactes */}
+            {showCompactFilter && (
+              <div className="py-2 shrink-0">
+                <button
+                  onClick={() => setCompactOnly(c => !c)}
+                  aria-pressed={compactOnly}
+                  className={'px-3 py-1.5 rounded-full text-sm font-medium transition-all ' + (compactOnly ? 'bg-[#ef6110] text-white' : 'bg-gray-100 text-gray-700 hover:bg-gray-200')}
+                >
+                  Compactes ({compactCount})
+                </button>
+              </div>
+            )}
+
             {/* Réinitialiser */}
             {hasActiveFilters && (
               <button
-                onClick={() => { setSelectedSubCat('all'); setSelectedBrand('all'); }}
+                onClick={resetFilters}
                 className="flex items-center gap-1 text-sm text-[#ef6110] hover:underline whitespace-nowrap shrink-0 py-2.5"
               >
                 <X size={14} />
@@ -196,7 +216,7 @@ const CategoryPageClient = ({ category }) => {
       )}
 
       {/* Machines Grid */}
-      <section className="py-12">
+      <section id="grille-machines" className="py-12 scroll-mt-32">
         <div className="container mx-auto px-4">
           {allMachines.length === 0 ? (
             /* Empty category - Coming Soon */
@@ -225,7 +245,7 @@ const CategoryPageClient = ({ category }) => {
             <div className="text-center py-16">
               <p className="text-xl text-gray-500">Aucune machine trouvée avec ces filtres.</p>
               <button
-                onClick={() => { setSelectedSubCat('all'); setSelectedBrand('all'); }}
+                onClick={resetFilters}
                 className="mt-4 text-[#ef6110] hover:underline"
               >
                 Réinitialiser les filtres
@@ -233,57 +253,56 @@ const CategoryPageClient = ({ category }) => {
             </div>
           ) : (
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-              {filteredMachines.map((machine, index) => {
-                const machineImage = getMachineImage(machine);
-                const hasPhoto = !!machine.photo;
-
-                return (
-                  <FadeIn key={machine.slug} delay={Math.min(index * 80, 400)}>
-                  <Link href={'/machine/' + machine.slug}>
-                    <Card className="group h-full overflow-hidden border-0 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
-                      <div className="relative h-48 bg-gradient-to-br from-gray-100 to-gray-200 overflow-hidden">
-                        <img
-                          src={machineImage}
-                          alt={machine.designation}
-                          className="w-full h-full object-contain bg-white p-2 group-hover:scale-105 transition-transform duration-500"
-                        />
-                        {hasPhoto && (
-                          <div className="absolute top-2 right-2 bg-green-500 text-white text-xs px-2 py-1 rounded-full">
-                            Photo réelle
-                          </div>
-                        )}
-                        <div className="absolute top-2 left-2 bg-[#ef6110] text-white text-xs px-2 py-1 rounded-full">
-                          {machine.sous_categorie}
-                        </div>
-                      </div>
-                      <CardContent className="p-4">
-                        <div className="flex items-center gap-2 mb-2">
-                          <BrandLogo brandSlug={machine.fabricant_slug} size="sm" />
-                          <span className="text-xs text-gray-500 font-medium">{machine.fabricant}</span>
-                        </div>
-                        <h3 className="font-bold text-gray-900 mb-1 group-hover:text-[#ef6110] transition-colors">
-                          {machine.designation}
-                        </h3>
-                        {machine.type && (
-                          <p className="text-xs text-gray-500 mb-2 line-clamp-2">{machine.type}</p>
-                        )}
-                        {machine.capacite && (
-                          <p className="text-xs text-gray-400">{machine.capacite}</p>
-                        )}
-                        <div className="flex items-center text-[#ef6110] text-sm font-semibold mt-3">
-                          <span>Voir détails</span>
-                          <ArrowRight className="ml-1 group-hover:translate-x-1 transition-transform" size={14} />
-                        </div>
-                      </CardContent>
-                    </Card>
-                  </Link>
-                  </FadeIn>
-                );
-              })}
+              {filteredMachines.map((machine, index) => (
+                <FadeIn key={machine.slug} delay={Math.min(index * 80, 400)}>
+                  <MachineCard machine={machine} />
+                </FadeIn>
+              ))}
             </div>
           )}
         </div>
       </section>
+
+      {/* Petites machines (cahier SEO section 6) : uniquement sur /gamme/usinage */}
+      {category === 'usinage' && showCompactFilter && (
+        <section id="machines-compactes" className="py-16 bg-white border-t border-gray-100 scroll-mt-32">
+          <div className="container mx-auto px-4">
+            <div className="max-w-4xl mx-auto">
+              <span className="text-sm font-semibold text-[#ef6110] uppercase tracking-wide">Équiper un petit atelier</span>
+              <h2 className="text-3xl font-bold text-gray-900 mt-2 mb-4">Petits centres d'usinage et machines compactes</h2>
+              <p className="text-gray-700 leading-relaxed mb-8">
+                Centre de perçage, centre d'usinage vertical, tour et fraiseuse par apprentissage, tour conventionnel,
+                scies de débit : {compactCount} machines de notre gamme usinage conviennent à un atelier qui démarre,
+                à une TPE ou à un service maintenance. Ce qu'elles changent dans un atelier :
+              </p>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-5 mb-10">
+                {COMPACT_ARGUMENTS.map((a) => (
+                  <div key={a.title} className="flex items-start gap-3">
+                    <CheckCircle size={20} className="text-[#ef6110] flex-shrink-0 mt-0.5" />
+                    <div>
+                      <div className="font-semibold text-gray-900">
+                        {a.href ? <Link href={a.href} className="hover:text-[#ef6110] transition-colors">{a.title}</Link> : a.title}
+                      </div>
+                      <p className="text-gray-700 text-sm mt-1">{a.text}</p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+              <div className="flex flex-col sm:flex-row gap-4">
+                <Button onClick={showCompacts} className="bg-[#ef6110] hover:bg-[#d45510] text-white font-semibold px-8 py-3 rounded-full">
+                  Afficher les {compactCount} machines compactes
+                  <ArrowRight className="ml-2" size={18} />
+                </Button>
+                <Link href="/contact">
+                  <Button variant="outline" className="border-[#ef6110] text-[#ef6110] hover:bg-orange-50 font-semibold px-8 py-3 rounded-full w-full sm:w-auto">
+                    Demander une sélection adaptée à votre budget
+                  </Button>
+                </Link>
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* SEO Content */}
       <section className="py-12 bg-white">

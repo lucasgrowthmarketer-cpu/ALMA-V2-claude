@@ -54,6 +54,11 @@ export const getMachinesByBrand = (brandSlug) => {
   return brand ? brand.machines : [];
 };
 
+// Étiquette « compacte » (petites machines à rotation rapide, cahier SEO section 6).
+// Posée dans machines.json et categories.json, sur les modèles validés par Lucas.
+export const isCompacte = (machine) => (machine?.etiquettes || []).includes('compacte');
+export const compactMachines = machinesDataRaw.filter(isCompacte);
+
 // Helper pour obtenir une machine par slug
 export const getMachineBySlug = (slug) => {
   return machinesData.find(m => m.slug === slug);
