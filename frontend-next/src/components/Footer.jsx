@@ -260,7 +260,7 @@ const Footer = () => {
             />
             <div className="text-center sm:text-left">
               <p className="text-xs sm:text-sm text-gray-400 group-hover:text-white transition-colors">
-                Membre du réseau <span className="text-white font-semibold">ARCANE GROUP</span> — La force d'un réseau national de machines-outils
+                Membre du réseau <span className="text-white font-semibold">ARCANE GROUP</span> : la force d'un réseau national de machines-outils
               </p>
             </div>
           </Link>

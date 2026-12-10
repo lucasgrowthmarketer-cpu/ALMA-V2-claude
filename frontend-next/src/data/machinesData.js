@@ -25,7 +25,7 @@ export const siteConfig = {
   whatsappLink: "https://wa.me/33603315688",
   linkedin: "https://www.linkedin.com/company/alma-machines-outils/posts/?feedView=all",
   adresse: "6 Rue d'Oran, 13005 Marseille, France",
-  description: "Spécialiste en machines-outils industrielles neuves en Provence-Alpes-Côte d'Azur",
+  description: "Spécialiste en machines-outils industrielles neuves en Provence-Alpes-Côte d'Azur et en Occitanie",
   
   colors: {
     primary: "#ef6110",
