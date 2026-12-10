@@ -4,6 +4,7 @@ import { ArrowLeft, ArrowRight, CheckCircle, Award, Users, Target } from 'lucide
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { siteConfig } from '@/data/machinesData';
+import ZoneInterventionSection from '@/components/ZoneInterventionSection';
 
 
 const AboutPageClient = () => {
@@ -23,7 +24,7 @@ const AboutPageClient = () => {
             À propos d'Alma Machines-Outils
           </h1>
           <p className="text-xl text-gray-300 max-w-3xl">
-            Votre partenaire de confiance pour l'achat de machines industrielles neuves en Provence-Alpes-Côte d'Azur.
+            Votre partenaire de confiance pour l'achat de machines industrielles neuves en Provence-Alpes-Côte d'Azur et en Occitanie.
           </p>
         </div>
       </section>
@@ -180,34 +181,7 @@ const AboutPageClient = () => {
       </section>
 
       {/* Service Area */}
-      <section className="py-16 bg-gray-50">
-        <div className="container mx-auto px-4">
-          <div className="max-w-4xl mx-auto text-center">
-            <h2 className="text-3xl font-bold text-gray-900 mb-6">Notre Zone d'Intervention</h2>
-            <p className="text-lg text-gray-700 mb-8">
-              Basés dans la région de Marseille, nous intervenons sur l'ensemble de la région Provence-Alpes-Côte d'Azur : 
-              Bouches-du-Rhône, Var, Vaucluse, Alpes-de-Haute-Provence, Hautes-Alpes et Alpes-Maritimes.
-            </p>
-            <div className="flex flex-wrap justify-center gap-3">
-              <span className="px-4 py-2 bg-white border border-[#ef6110] rounded-full text-gray-900 font-medium">
-                Marseille
-              </span>
-              <span className="px-4 py-2 bg-white border border-[#ef6110] rounded-full text-gray-900 font-medium">
-                Aix-en-Provence
-              </span>
-              <span className="px-4 py-2 bg-white border border-[#ef6110] rounded-full text-gray-900 font-medium">
-                Toulon
-              </span>
-              <span className="px-4 py-2 bg-white border border-[#ef6110] rounded-full text-gray-900 font-medium">
-                Nice
-              </span>
-              <span className="px-4 py-2 bg-white border border-[#ef6110] rounded-full text-gray-900 font-medium">
-                Avignon
-              </span>
-            </div>
-          </div>
-        </div>
-      </section>
+      <ZoneInterventionSection />
 
       {/* LinkedIn Section */}
       <section className="py-16 bg-white">

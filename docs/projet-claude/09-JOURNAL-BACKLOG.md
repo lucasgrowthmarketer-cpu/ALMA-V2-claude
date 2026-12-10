@@ -10,16 +10,97 @@
 Base : requêtes Search Console à forte impression sur 28 jours (au 24/10) : CMZ, tour CMZ, CMZ machine, tour Geminis, Ernault Services, CMM, usinage CNC machine Marseille.
 1. Pôle CMZ : page marque + fiches tours CMZ (titres, métas, contenu, FAQ, maillage vers l'installation Technidrill).
 2. Tours Geminis : page marque + fiches.
-3. Ernault Services et maintenance : page SAV dédiée (demandes de maintenance, y compris via ChatGPT).
-4. Contenu d'appui : article machines à mesurer tridimensionnelles (CMM), lien vers Wenzel.
-5. Usinage CNC à Marseille : page ville enrichie + maillage avec les installations du 13 (Territoire Métallerie, AMP).
+3. Ernault Services et maintenance : page SAV dédiée (demandes de maintenance, y compris via ChatGPT). **Fait le 10/12 sur `seo/rattrapage-novembre`, à fusionner** (`/ernault-services` enrichie, pas de nouvelle URL).
+4. Contenu d'appui : article machines à mesurer tridimensionnelles (CMM), lien vers Wenzel. **Fait le 10/12 sur `seo/rattrapage-novembre`, à fusionner.**
+5. Usinage CNC à Marseille : page ville enrichie + maillage avec les installations du 13 (Territoire Métallerie, AMP). **Fait le 10/12 sur `seo/rattrapage-novembre`, à fusionner.**
 6. Backlinks constructeurs : envoi des 4 emailings + suivi.
 7. Google Business : optimisation + campagne d'avis.
 8. Reporting fin novembre : comparaison Search Console avant / après sur ces requêtes.
-9. Emailing du mois (Sellsy) : maintenance et SAV avec Ernault Services. Puis un emailing thématique chaque mois.
+9. Emailing du mois (Sellsy) : maintenance et SAV avec Ernault Services. Puis un emailing thématique chaque mois. **HTML prêt le 10/12** (`docs/emailings/2026-12-maintenance-sav/`), à envoyer après fusion.
 Côté JB : publier les posts LinkedIn fournis (avec lien vers le site), relayer en statut WhatsApp, envoyer la demande d'avis à ses clients, répondre sous 5 jours ouvrés.
 
 Objectif d'octobre : solder les chantiers vendus sur la facture de septembre (voir `08` §3), puis émettre la facture d'octobre.
+
+### Décembre 2026 · retours de Lucas après vérification locale (10/12)
+| # | Action | Qui | Statut |
+|---|---|---|---|
+| D1 | **Pages installations** : le ton « Le besoin / La solution ALMA » fait trop IA, à réécrire plus naturellement. Ajouter de nouvelles installations dès que JB en envoie | Claude Code, données JB | à faire |
+| D2 | **Recherche du site** : taper « Akira » mène à une fiche machine au lieu de la page marque. La page marque doit sortir en premier | Claude Code | à faire |
+| D3 | **Page Akira** : revoir la présentation de l'encadré machines accessibles et le pictogramme de la documentation | Claude Code | à faire |
+| D4 | **Logos et photos** : détourage sur fond neutre (Akira, XYZ, logo Everising illisible), page Partenaires, menu Marques au survol avec logos comme sur le site vente-machine-outil | Lucas | à faire |
+| D5 | **Catalogues** : mettre en ligne les versions mises à jour (fichiers fournis par Lucas) | Claude Code, fichiers Lucas | en attente des fichiers |
+| D6 | **Ernault Services et Arcane** : liens dans les deux sens avec leurs sites | Lucas / Claude Code | à faire |
+| D7 | **Page Services** : remplacer les photos génériques | Lucas / Claude Code | à faire |
+| D8 | **Article CMM** : visuel trop proche des autres articles | Claude Code, visuel Lucas | à faire |
+| D9 | **Nouvel article de blog** sur les machines accessibles (Akira SV, ZMM, XYZ, Tyro...), programme de décembre | Claude Code | à faire |
+| D10 | **Photos de machines sur fond noir ou gris, à refaire sur fond neutre** (blanc pur ou détourage transparent). Signalées par Lucas : Akira PC (fond noir), XYZ RMX et RLX (fond gris), Hartford LG, HSA-EA et les autres Hartford (fond noir). Liste complète ci-dessous | Lucas | à faire |
+| D11 | **Pages Akira, XYZ, Tyro, ZMM, Everising et IMET** à enrichir comme CMZ (séries et usages, pour quels ateliers, FAQ) pour mettre vraiment en avant les machines accessibles. Données des fiches uniquement, aucun chiffre inventé. Même mécanisme que CMZ : une entrée par marque dans `src/data/seoMarques.js` | Claude Code | à faire |
+
+**D10 · Détail des photos** (analyse automatique du cadre extérieur de chaque photo de `public/images/machines/`, 147 fichiers, le 10/12/2026) :
+- **Fond noir (23)** :
+  - `frontend-next/public/images/machines/akira/5ax.webp` (akira-5-ax)
+  - `frontend-next/public/images/machines/akira/pc.webp` (akira-pc)
+  - `frontend-next/public/images/machines/axile/dc.webp` (axile-dc)
+  - `frontend-next/public/images/machines/axile/g.webp` (axile-g)
+  - `frontend-next/public/images/machines/axile/v.webp` (axile-v)
+  - `frontend-next/public/images/machines/cmz/td-long-2.webp` (-) (image non utilisée par une fiche)
+  - `frontend-next/public/images/machines/cmz/td-long.webp` (cmz-td-long)
+  - `frontend-next/public/images/machines/cmz/ttl.webp` (cmz-ttl)
+  - `frontend-next/public/images/machines/cmz/tts.webp` (cmz-tts)
+  - `frontend-next/public/images/machines/hartford/hcmc.webp` (hartford-hcmc)
+  - `frontend-next/public/images/machines/hartford/hsa-ea.webp` (hartford-hsa-ea)
+  - `frontend-next/public/images/machines/hartford/lg.webp` (hartford-lg)
+  - `frontend-next/public/images/machines/hartford/sw.webp` (hartford-sw)
+  - `frontend-next/public/images/machines/kaltenbach/kbp.webp` (kaltenbach-kbb-kbs-kbp)
+  - `frontend-next/public/images/machines/kaltenbach/kdp.webp` (kaltenbach-kdb-kdm-kdl-kdp)
+  - `frontend-next/public/images/machines/kaltenbach/kf.webp` (kaltenbach-kf)
+  - `frontend-next/public/images/machines/kaltenbach/kks.webp` (kaltenbach-kks)
+  - `frontend-next/public/images/machines/phenix/alpha-jet.webp` (phenix-alphajet)
+  - `frontend-next/public/images/machines/phenix/alphax-cut.webp` (phenix-alphacut)
+  - `frontend-next/public/images/machines/phenix/dual-cut.webp` (phenix-dualcut)
+  - `frontend-next/public/images/machines/phenix/md-cut.webp` (phenix-mdcut)
+  - `frontend-next/public/images/machines/phenix/md-jet.webp` (phenix-mdjet)
+  - `frontend-next/public/images/machines/phenix/projet-5x.webp` (phenix-projet-5x)
+- **Fond gris uniforme (8)**, visible comme un rectangle gris sur les cartes blanches :
+  - `frontend-next/public/images/machines/danobat/estarta.webp` (danobat-estarta)
+  - `frontend-next/public/images/machines/danobat/id.webp` (danobat-i-d)
+  - `frontend-next/public/images/machines/danobat/mikroturn-h.webp` (danobat-mikroturn-horizontal)
+  - `frontend-next/public/images/machines/danobat/vg.webp` (danobat-vg)
+  - `frontend-next/public/images/machines/danobat/xg.webp` (danobat-xg)
+  - `frontend-next/public/images/machines/lasit/rototag.webp` (lasit-towerlabel-rototag)
+  - `frontend-next/public/images/machines/xyz/machine.webp` (xyz-rlx)
+  - `frontend-next/public/images/machines/xyz/rmx.webp` (xyz-rmx)
+- **À vérifier à l'œil (30)** : bord non uniforme (fond dégradé, décor, ou machine coupée au bord de l'image). Tous ne sont pas à refaire :
+  - `frontend-next/public/images/machines/cincinnati/perceuse-auto.webp` (cincinnati-perceuse-automatique-usinage)
+  - `frontend-next/public/images/machines/cincinnati/perceuse-colonne.webp` (cincinnati-perceuse-a-colonne-usinage)
+  - `frontend-next/public/images/machines/danobat/dbot.webp` (danobat-dbot)
+  - `frontend-next/public/images/machines/everising/v.webp` (everising-v)
+  - `frontend-next/public/images/machines/geminis/gt5i.webp` (geminis-gt)
+  - `frontend-next/public/images/machines/haco/flex-bend.webp` (haco-flexbend)
+  - `frontend-next/public/images/machines/haco/gsx.webp` (haco-gsx)
+  - `frontend-next/public/images/machines/kingsland/compact.webp` (kingsland-compact)
+  - `frontend-next/public/images/machines/kingsland/multi.webp` (kingsland-multi)
+  - `frontend-next/public/images/machines/lasit/bemark.webp` (lasit-micromark-bemark)
+  - `frontend-next/public/images/machines/lasit/rotomark.webp` (lasit-polaris-rotomark)
+  - `frontend-next/public/images/machines/lasit/universal.webp` (lasit-fibre-mopa-co2-uv-pico)
+  - `frontend-next/public/images/machines/logitower/inloader.webp` (logitower-inloader)
+  - `frontend-next/public/images/machines/logitower/logicomb.webp` (logitower-logicomb)
+  - `frontend-next/public/images/machines/robojob/pallet-load.webp` (robojob-pallet-load)
+  - `frontend-next/public/images/machines/spaleck/diabolo.webp` (spaleck-diabolo-2p-xl)
+  - `frontend-next/public/images/machines/spaleck/labox.webp` (spaleck-labox)
+  - `frontend-next/public/images/machines/spaleck/xa.webp` (spaleck-px300)
+  - `frontend-next/public/images/machines/spaleck/y.webp` (spaleck-y)
+  - `frontend-next/public/images/machines/tyro/alumatic.webp` (tyro-alumatic)
+  - `frontend-next/public/images/machines/tyro/aqualab.webp` (tyro-aqualab)
+  - `frontend-next/public/images/machines/tyro/carfer.webp` (tyro-carfer)
+  - `frontend-next/public/images/machines/tyro/tp.webp` (tyro-tp)
+  - `frontend-next/public/images/machines/tyro/trs.webp` (tyro-guidal)
+  - `frontend-next/public/images/machines/tyro/tyrobut.webp` (tyro-tyrobut)
+  - `frontend-next/public/images/machines/tyro/visumatic.webp` (tyro-visumatic)
+  - `frontend-next/public/images/machines/unitech/cnc.webp` (unitech-cnc)
+  - `frontend-next/public/images/machines/unitech/dr.webp` (unitech-dr)
+  - `frontend-next/public/images/machines/unitech/tgi.webp` (unitech-tgi)
+  - `frontend-next/public/images/machines/wenzel/lh.avif` (wenzel-lh)
 
 ### P0 · Cette semaine
 | # | Action | Qui | Statut |
@@ -61,6 +142,12 @@ Objectif d'octobre : solder les chantiers vendus sur la facture de septembre (vo
 - Données des marques Kent, Kasto, Garboli, Zopf, Thoman ? Photo HD récente ? Origine à afficher pour Spaleck ?
 
 ## 3. Journal (du plus récent au plus ancien)
+- **10/12/2026 (fusion)** · Pages marques réordonnées une dernière fois (grille des machines, encadré accessibles, modèles et caractéristiques, pour quels ateliers, installation liée, SAV et occasion, catalogue, À propos, FAQ). Backlog D10 (photos sur fond noir ou gris, liste des fichiers) et D11 (enrichir les 6 marques accessibles). `seo/petites-machines` fusionnée dans `main` (inclut le rattrapage de novembre), validé par Lucas.
+- **10/12/2026 (retours Lucas, pages marques)** · Sur `seo/petites-machines` : gabarit des pages marques réordonné (H1 + intro, grille des machines avec bouton « Voir la fiche », encadré machines accessibles, installation liée, À propos, contenus, catalogue, SAV, FAQ). Rien supprimé. Bloc « Installation récente » affiché aussi sur HACO, Hartford, GER et LASIT (champ `marques` d'`installations.js`). La mention « Machines accessibles, livrées rapidement » n'est pas dans le header (voir réponse du 10/12). Backlog décembre D1 à D9 ajouté.
+- **10/12/2026 (CMZ, Geminis, emailing SAV)** · Sur `seo/petites-machines` : `/marque/cmz`, fiches CMZ TTS/TTL/TD/TA et `/marque/geminis` refondues (cahier 3.2, 3.3, 3.9 ; FAQ, Technidrill, JSON-LD). Emailing « maintenance et SAV toutes marques » prêt : `docs/emailings/2026-12-maintenance-sav/` (objets A « Une machine à l'arrêt, quelle que soit sa marque », B « Et si votre SAV ne demandait pas la marque ? »), envoi proposé mardi 15/12 vers 9 h, après purge des 356 invalides et déploiement de l'image de la carte. Règle ajoutée dans `CLAUDE.md` : ne jamais supprimer ni modifier un contenu existant sans validation. Rapport : `docs/seo/rapports/cmz-geminis-emailing-2026-12-10.md`.
+- **10/12/2026 (petites machines)** · Branche `seo/petites-machines` (depuis le rattrapage), build OK, non fusionnée : étiquette `compacte` sur 15 machines (Akira PC et SV, XYZ, 4 Tyro, ZMM CU, Everising S et ILA, 4 IMET), bloc « Équiper un petit atelier » sur l'accueil, section H2 + filtre sur /gamme/usinage, encadré « Modèles compacts » sur 6 pages marques. Corrections Lucas du même jour : étiquette renommée `accessible`, Akira SV et ZMM CU validées, argument « délais courts » ; les avis de l'accueil sont des avis Google réels (mention « Avis Google » ajoutée, noté dans `07` §5 bis). Rapport : `docs/seo/rapports/petites-machines-2026-12-10.md`.
+- **10/12/2026 (décisions Lucas)** · Ernault Services intervient sur **toutes les marques** (installation, maintenance, dépannage), pas seulement sur les machines vendues par ALMA : formulation publiée sur `/ernault-services`. **Corse confirmée** dans la zone ALMA (2A, 2B, comme sur la carte Arcane). Zone affichée : PACA et Languedoc / Occitanie, France entière sur demande.
+- **10/12/2026 (rattrapage novembre)** · Branche `seo/rattrapage-novembre`, 5 commits, build OK, non fusionnée : `/ernault-services` enrichie (cahier 3.7, FAQ, effectifs dé-chiffrés), zone « PACA et Languedoc / Occitanie, France entière sur demande » sur /a-propos, /services et /ernault-services avec la carte Arcane, article « Machine à mesurer tridimensionnelle neuve : comment la choisir », `/machines-outils/marseille` enrichie (cahier 3.8), footer (zone, tiret cadratin). Menu Installations du footer : libellés présents, lignes vides du copier-coller dues au menu fermé. Rapport : `docs/seo/rapports/rattrapage-novembre-2026-12-10.md`.
 - **10/12/2026** · Décision : l'occasion n'est pas développée (JB ne met pas son stock en ligne, et ça dessert le « neuf »). `/occasion` devient l'angle reprise de l'ancienne machine lors d'un achat neuf. Arcane : fiche ALMA déjà faite. Posts LinkedIn avec lien CMZ : déjà publiés.
 - **10/12/2026** · Analyse Search Console sur 3 mois (`docs/reporting/2026-12/`) : 4 744 impressions et 35 clics sur les requêtes listées, 1 039 impressions et 31 clics dans les réponses IA de Google. Premiers leviers : méta descriptions propres à chaque page (absentes), pôle CMZ (688 impressions), tournage et décolletage, Ernault Services, tôlerie. Commande `/alma-optim-gsc` créée pour un travail de nuit sur une branche.
 - **24/10/2026** · Pas de retour de JB depuis le 15/10, call prévu lundi 19/10 non tenu. Émission de la facture d'octobre (en retard : due le 5/10) et passage à un fonctionnement par défaut : point mensuel fixe (1er mardi du mois), et sans retour sous 5 jours ouvrés sur une demande, Lucas avance avec l'option par défaut proposée.

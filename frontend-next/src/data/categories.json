@@ -143,7 +143,10 @@
         "type": "Tour conventionnel",
         "capacite": "Ømaxi usinable 940 mm / Lg banc 6.000mm",
         "description": "Tour conventionnel de grande capacité\n\nLes tours conventionnels ZMM de la gamme CU sont conçus pour les opérations de tournage lourd nécessitant une forte capacité d’usinage et une grande stabilité mécanique. Ces machines sont destinées aux ateliers industriels travaillant sur des pièces de grand diamètre et de longueur importante, dans des environnements exigeants.\n\nAvec un diamètre maximal usinable de 940 mm et une longueur de banc pouvant atteindre 6 000 mm, les tours ZMM CU sont particulièrement adaptés à la mécanique générale, à la maintenance industrielle, à la réparation de pièces lourdes et aux applications nécessitant une machine simple, robuste et fiable.\n\nChez Alma, les tours ZMM CU sont très recherchés pour leur simplicité mécanique, leur facilité de maintenance et leur longévité, ce qui en fait une solution durable pour les ateliers souhaitant investir dans du matériel éprouvé.",
-        "photo": "/images/machines/zmm/cu.webp"
+        "photo": "/images/machines/zmm/cu.webp",
+        "etiquettes": [
+          "accessible"
+        ]
       },
       {
         "slug": "zmm-cuxxrd",
@@ -223,7 +226,10 @@
         "type": "Tour par apprentissage / semi-numérique",
         "capacite": "Ømaxi usinable 780 mm / Lg banc 3.000mm",
         "description": "Tour par apprentissage / semi-numérique\n\nLes tours XYZ de la gamme RLX sont conçus pour offrir une transition idéale entre le tournage conventionnel et le tournage CNC, en combinant simplicité d’utilisation, flexibilité et productivité accrue. Cette gamme s’adresse aux ateliers souhaitant moderniser leur parc machines tout en conservant une prise en main intuitive pour les opérateurs.\n\nAvec un diamètre maximal usinable de 780 mm et une longueur de banc de 3 000 mm, les tours XYZ RLX permettent l’usinage de pièces de taille moyenne à grande, aussi bien en pièce unitaire, en petite série qu’en maintenance industrielle. Le mode par apprentissage facilite la programmation directe à la machine, réduisant les temps de réglage et les erreurs de programmation.\n\nCes machines sont particulièrement appréciées dans les ateliers de mécanique générale, de maintenance, de sous-traitance industrielle et dans les environnements où la polyvalence et la réactivité sont essentielles. Elles permettent de produire rapidement des pièces variées sans la complexité d’un centre de tournage CNC classique.\n\nChez Alma, les tours XYZ RLX sont très recherchés pour leur excellent compromis entre performance et budget, leur fiabilité et leur facilité de formation des opérateurs. Ils constituent une solution pertinente pour les industriels souhaitant gagner en productivité tout en maîtrisant leur investissement.",
-        "photo": "/images/machines/xyz/machine.webp"
+        "photo": "/images/machines/xyz/machine.webp",
+        "etiquettes": [
+          "accessible"
+        ]
       },
       {
         "slug": "tornos-monobroche",
@@ -383,7 +389,10 @@
         "type": "Centre d'usinage 3 ou 5 axes à grandes vitesses",
         "capacite": "Dimensions tables maxi 2.750 x 950mm, charge maxi 3.600 kg",
         "description": "Centre d’usinage CNC 3 ou 5 axes à grandes vitesses\n\nLes centres d’usinage AKIRA SEIKI SV à grandes vitesses sont conçus pour les applications dynamiques, où la vitesse d’usinage, la précision et la qualité de surface sont déterminantes. Cette configuration permet d’intégrer des opérations multi-axes pour des pièces complexes.\n\nAvec des dimensions de table pouvant atteindre 2 750 x 950 mm et une capacité de charge jusqu’à 3 600 kg, ces machines sont particulièrement adaptées aux secteurs de la mécanique de précision, de l’aéronautique, du moule et des pièces techniques à forte valeur ajoutée.\n\nChez Alma, ces centres offrent un excellent compromis entre performance dynamique et investissement maîtrisé, tout en conservant une grande fiabilité industrielle.",
-        "photo": "/images/machines/akira/sv.webp"
+        "photo": "/images/machines/akira/sv.webp",
+        "etiquettes": [
+          "accessible"
+        ]
       },
       {
         "slug": "akira-v",
@@ -447,7 +456,10 @@
         "type": "Centre de perçage rapide",
         "capacite": "Dimensions tables maxi 1.500 x 600mm, charge maxi 1.000 kg",
         "description": "Centre de perçage rapide\n\nLes centres de perçage AKIRA SEIKI de la gamme PC sont conçus pour les opérations nécessitant une très grande rapidité d’exécution, notamment pour le perçage, le taraudage et les opérations répétitives à forte cadence.\n\nAvec des dimensions de table pouvant atteindre 1 500 x 600 mm et une capacité de charge jusqu’à 1 000 kg, ces machines sont particulièrement adaptées aux ateliers de sous-traitance, à la fabrication de pièces en série et aux environnements où la productivité prime.\n\nChez Alma, les centres AKIRA PC constituent une solution efficace et économique pour augmenter le débit de production sans alourdir l’investissement.",
-        "photo": "/images/machines/akira/pc.webp"
+        "photo": "/images/machines/akira/pc.webp",
+        "etiquettes": [
+          "accessible"
+        ]
       },
       {
         "slug": "akira-5-ax",
@@ -687,7 +699,10 @@
         "type": "Fraiseuse par apprentissage / semi-numérique",
         "capacite": "Fraiseuse CNC compacte, courses X/Y/Z adaptées à la mécanique générale",
         "description": "Fraiseuse par apprentissage / semi-numérique\n\nLes fraiseuses XYZ de la gamme RMX sont conçues pour offrir une solution flexible et accessible aux ateliers souhaitant combiner la simplicité d’une machine conventionnelle avec les avantages d’une assistance numérique. Cette approche par apprentissage permet une prise en main rapide tout en améliorant la précision et la répétabilité des opérations.\n\nCes machines sont particulièrement adaptées aux environnements de mécanique générale, de maintenance industrielle, de formation, ainsi qu’aux ateliers recherchant une grande réactivité pour la fabrication de pièces unitaires ou de petites séries. Le mode semi-numérique facilite la réalisation de profils complexes sans la lourdeur d’une programmation CNC complète.\n\nChez Alma, les fraiseuses XYZ RMX sont appréciées pour leur polyvalence, leur facilité d’utilisation et leur excellent compromis entre performance et investissement, constituant une solution idéale pour moderniser un parc machines progressivement.",
-        "photo": "/images/machines/xyz/rmx.webp"
+        "photo": "/images/machines/xyz/rmx.webp",
+        "etiquettes": [
+          "accessible"
+        ]
       },
       {
         "slug": "ger-s",
@@ -1055,7 +1070,10 @@
         "type": "Scie à ruban automatique pendulaire",
         "capacite": "Ø jusqu'à 460mm",
         "description": "Scie à ruban automatique pendulaire\n\nLes scies à ruban EVERISING de la gamme S sont conçues pour le débit automatique de pièces pleines ou profilées, avec une excellente stabilité de coupe. La cinématique pendulaire permet une descente régulière de l’archet, garantissant une qualité de coupe constante et une bonne maîtrise des efforts.\n\nCapables de couper des pièces jusqu’à 460 mm de diamètre, ces machines sont largement utilisées en mécanique générale, chaudronnerie, maintenance industrielle et ateliers de sous-traitance.\nChez Alma, les EVERISING S sont appréciées pour leur robustesse, leur simplicité d’exploitation et leur fiabilité en production quotidienne.",
-        "photo": "/images/machines/everising/s.webp"
+        "photo": "/images/machines/everising/s.webp",
+        "etiquettes": [
+          "accessible"
+        ]
       },
       {
         "slug": "everising-h",
@@ -1103,7 +1121,10 @@
         "type": "Scie circulaire automatique de production",
         "capacite": "Ø jusqu'à 230mm",
         "description": "Scie circulaire automatique de production\n\nLa gamme ILA d’EVERISING regroupe des scies circulaires automatiques, destinées au débit rapide et précis de barres pleines ou profilées. Ces machines offrent une excellente qualité de coupe, notamment sur les pièces nécessitant des tolérances serrées.\n\nAvec une capacité de coupe jusqu’à 230 mm de diamètre, les scies ILA sont utilisées dans la production en série, la mécanique de précision, l’automobile et les ateliers recherchant une cadence élevée avec une finition soignée.\nChez Alma, elles constituent une solution performante pour optimiser les opérations de débit tout en maîtrisant l’investissement.",
-        "photo": "/images/machines/everising/ila.webp"
+        "photo": "/images/machines/everising/ila.webp",
+        "etiquettes": [
+          "accessible"
+        ]
       },
       {
         "slug": "everising-v",
@@ -1922,7 +1943,10 @@
         "type": "Scie à ruban pendulaire compacte",
         "capacite": "Pour Ømaxi 310mm, ouverture d'étau 400mm",
         "description": "Scie à ruban pendulaire compacte\n\nLes scies à ruban IMET de la gamme BS sont conçues pour le débit de profilés et de barres métalliques dans des environnements de chaudronnerie et de mécanique générale. Leur conception pendulaire assure une descente régulière de l’archet et une bonne stabilité de coupe.\n\nAvec une capacité jusqu’à 310 mm de diamètre et une ouverture d’étau de 400 mm, ces machines sont adaptées aux ateliers recherchant une solution compacte, fiable et facile à exploiter.\nChez Alma, les IMET BS sont très appréciées pour leur robustesse, leur simplicité mécanique et leur excellent rendement au quotidien.",
-        "photo": "/images/machines/imet/bs.webp"
+        "photo": "/images/machines/imet/bs.webp",
+        "etiquettes": [
+          "accessible"
+        ]
       },
       {
         "slug": "imet-ks",
@@ -1954,7 +1978,10 @@
         "type": "Scie à ruban pendulaire automatique",
         "capacite": "Pour Ømaxi 310mm, ouverture d'étau 400mm",
         "description": "Scie à ruban pendulaire automatique\n\nLes scies IMET de la gamme CUBO sont des scies à ruban pendulaires automatiques, conçues pour améliorer la productivité et la répétabilité des opérations de débit. Elles permettent l’automatisation des cycles de coupe tout en conservant une approche simple et robuste.\n\nAvec une capacité jusqu’à 310 mm de diamètre et une ouverture d’étau de 400 mm, ces machines sont adaptées aux ateliers de production, de sous-traitance et aux environnements nécessitant des débits réguliers et maîtrisés.\nChez Alma, les IMET CUBO représentent une solution performante pour augmenter le rendement sans investissement neuf lourd.",
-        "photo": "/images/machines/imet/cubo.webp"
+        "photo": "/images/machines/imet/cubo.webp",
+        "etiquettes": [
+          "accessible"
+        ]
       },
       {
         "slug": "imet-sirio",
@@ -1970,7 +1997,10 @@
         "type": "Scie circulaire d'atelier",
         "capacite": "Pour Ømaxi 120mm, ouverture d'étau 200mm",
         "description": "Scie circulaire d’atelier\n\nLes scies circulaires IMET SIRIO sont destinées aux applications de débit précis en atelier, notamment pour les petites sections et les pièces nécessitant une bonne qualité de coupe. Leur conception compacte permet une intégration facile dans les ateliers.\n\nAvec une capacité jusqu’à 120 mm de diamètre et une ouverture d’étau de 200 mm, ces machines sont utilisées en mécanique générale, maintenance, fabrication de petites séries et ateliers polyvalents.\nEn, les IMET SIRIO sont appréciées pour leur précision, leur fiabilité et leur simplicité d’utilisation.",
-        "photo": "/images/machines/imet/sirio.webp"
+        "photo": "/images/machines/imet/sirio.webp",
+        "etiquettes": [
+          "accessible"
+        ]
       },
       {
         "slug": "imet-velox",
@@ -1986,7 +2016,10 @@
         "type": "Scie circulaire pour aluminium",
         "capacite": "Pour Ømaxi 120mm, ouverture d'étau 200mm",
         "description": "Scie circulaire pour aluminium\n\nLa gamme VELOX d’IMET est spécifiquement conçue pour le débit de profilés aluminium, avec une qualité de coupe adaptée aux matériaux non ferreux. Ces machines assurent une coupe nette et régulière, essentielle pour les assemblages précis.\n\nAvec une capacité jusqu’à 120 mm de diamètre et une ouverture d’étau de 200 mm, les VELOX sont utilisées dans les ateliers de menuiserie aluminium, de fabrication de structures légères et de sous-traitance spécialisée.\nChez Alma, elles constituent une solution fiable et économique pour le débit aluminium industriel.",
-        "photo": "/images/machines/imet/velox.webp"
+        "photo": "/images/machines/imet/velox.webp",
+        "etiquettes": [
+          "accessible"
+        ]
       },
       {
         "slug": "kaltenbach-kbb-kbs-kbp",
@@ -2146,7 +2179,10 @@
         "type": "Scie circulaire carbure manuel",
         "capacite": "Pour Ømaxi 100mm, pour Ømaxi en tube 110mm , ouverture d'étau 170mm",
         "description": "Scie circulaire carbure manuelle\n\nLes scies circulaires TYRO AL sont conçues pour le débit manuel précis de profilés et tubes, principalement en aluminium. Elles offrent une solution simple, fiable et efficace pour les ateliers recherchant une coupe nette avec une grande maîtrise opérateur.\n\nCes machines sont utilisées en chaudronnerie légère, menuiserie aluminium, serrurerie industrielle et maintenance, notamment pour des travaux ponctuels ou de petites séries.\nChez Alma, les TYRO AL sont appréciées pour leur simplicité mécanique, leur précision de coupe et leur faible coût d’exploitation.",
-        "photo": "/images/machines/tyro/al.webp"
+        "photo": "/images/machines/tyro/al.webp",
+        "etiquettes": [
+          "accessible"
+        ]
       },
       {
         "slug": "tyro-carfer",
@@ -2162,7 +2198,10 @@
         "type": "Scie circulaire carbure semi automatique pour aluminium",
         "capacite": "Pour Ømaxi en tube 130mm , ouverture d'étau 230mm",
         "description": "Scie circulaire carbure semi-automatique pour aluminium\n\nLa gamme Carfer de TYRO est destinée au débit semi-automatique de profilés aluminium, avec un bon compromis entre cadence, précision et simplicité d’utilisation. Elle permet d’augmenter la productivité tout en conservant une grande qualité de coupe.\n\nCes machines sont utilisées dans les ateliers de fabrication aluminium, de structures légères et de sous-traitance spécialisée.\nSur le marché de la, les TYRO Carfer représentent une solution performante et fiable, idéale pour les productions régulières.",
-        "photo": "/images/machines/tyro/carfer.webp"
+        "photo": "/images/machines/tyro/carfer.webp",
+        "etiquettes": [
+          "accessible"
+        ]
       },
       {
         "slug": "tyro-alumatic",
@@ -2194,7 +2233,10 @@
         "type": "Scie circulaire abrasive semi-automatique pour acier",
         "capacite": "Pour Ømaxi 110mm, pour Ømaxi en tube 130mm , ouverture d'étau 240mm",
         "description": "Scie circulaire abrasive semi-automatique pour acier\n\nLa gamme TP de TYRO est destinée au débit d’acier par disque abrasif, avec une approche semi-automatique permettant d’améliorer la répétabilité des coupes. Ces machines sont conçues pour les ateliers recherchant une solution simple et robuste pour le débit acier.\n\nElles sont utilisées en chaudronnerie, construction métallique, maintenance industrielle et sous-traitance acier.\nChez Alma, les TYRO TP sont appréciées pour leur robustesse, leur simplicité et leur fiabilité en environnement atelier.",
-        "photo": "/images/machines/tyro/tp.webp"
+        "photo": "/images/machines/tyro/tp.webp",
+        "etiquettes": [
+          "accessible"
+        ]
       },
       {
         "slug": "tyro-aqualab",
@@ -2210,7 +2252,10 @@
         "type": "Scie circulaire abrasive semi-automatique pour acier sous arrosage",
         "capacite": "Pour Ømaxi 100mm, pour Ømaxi en tube 140mm , ouverture d'étau 180mm",
         "description": "Scie circulaire abrasive semi-automatique pour acier sous arrosage\n\nLes machines TYRO Aqualab sont conçues pour le débit acier sous arrosage, permettant une meilleure maîtrise thermique et une qualité de coupe améliorée par rapport aux solutions abrasives classiques.\n\nElles sont utilisées dans les ateliers nécessitant un meilleur confort d’utilisation, une réduction de l’échauffement et une coupe plus régulière.\nEn, les Aqualab représentent une solution fiable et durable, adaptée aux usages intensifs.",
-        "photo": "/images/machines/tyro/aqualab.webp"
+        "photo": "/images/machines/tyro/aqualab.webp",
+        "etiquettes": [
+          "accessible"
+        ]
       },
       {
         "slug": "tyro-trt",

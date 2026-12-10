@@ -3,6 +3,9 @@ import React from 'react';
 import Link from 'next/link';
 import { ArrowLeft, ArrowRight, CheckCircle, Phone, Package, Factory, Users } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import FaqList from '@/components/FaqList';
+import ZoneInterventionSection from '@/components/ZoneInterventionSection';
+import { ernaultFaq } from '@/data/services';
 
 const TIMELINE = [
   { year: '1892', text: "Fondation de la maison Ernault par Henri Ernault, qui rejoint ensuite la maison Colmant." },
@@ -22,13 +25,32 @@ const ACTIVITES = [
   "Réparation de broches, tourelles et diviseurs",
   "Rectification de pièces mécaniques (petites et grandes dimensions) et grattage turcite",
   "Vente de pièces détachées : hydrauliques, pneumatiques, électroniques, électriques, mécaniques…",
+  "Hotline clients gratuite et diagnostic à distance",
+  "Formation de vos opérateurs à la prise en main de la machine et de ses options",
 ];
 
+// Déroulé d'une demande de SAV (sources : pages Services du site).
+const ETAPES = [
+  {
+    title: 'Appel et diagnostic à distance',
+    text: "Vous décrivez la machine et le défaut constaté. Un technicien pose un premier diagnostic par téléphone et règle le problème à distance quand c'est possible, sans arrêt supplémentaire de votre production.",
+  },
+  {
+    title: 'Intervention sur site',
+    text: "Si un déplacement est nécessaire, un technicien itinérant intervient dans votre atelier : recherche de panne, réparation, tests de fonctionnement, vérifications de sécurité et remise en route.",
+  },
+  {
+    title: 'Réparation en atelier si besoin',
+    text: "Broches, tourelles et diviseurs sont réparés dans l'atelier d'Ernault Services, équipé d'une salle climatisée et de bancs d'essais.",
+  },
+];
+
+// Effectifs volontairement non chiffrés tant que JB n'a pas tranché (cahier SEO, section 3.7).
 const EQUIPE = [
-  "7 techniciens d'interventions et d'atelier",
-  "1 responsable d'atelier broches",
-  "1 technicien logistique et gestion des pièces détachées",
-  "3 chargés d'affaires, devis et hotline",
+  "Techniciens d'intervention et d'atelier",
+  "Responsable d'atelier broches",
+  "Technicien logistique et gestion des pièces détachées",
+  "Chargés d'affaires, devis et hotline",
 ];
 
 const STATS = [
@@ -49,10 +71,10 @@ const ErnaultServicesPageClient = () => {
           <div className="bg-white rounded-2xl px-6 py-4 inline-block mb-6 shadow-xl">
             <img src="/images/ernault-services-logo.png" alt="Ernault Services" className="h-12 w-auto object-contain" />
           </div>
-          <h1 className="text-4xl md:text-5xl font-bold mb-4">Ernault Services</h1>
+          <h1 className="text-4xl md:text-5xl font-bold mb-4">Ernault Services, le SAV des machines vendues par ALMA</h1>
           <p className="text-xl text-gray-300 max-w-3xl">
-            Le SAV exclusif du réseau Arcane Group, héritier de la maison Ernault. Une expertise machines-outils au
-            service de votre production depuis plus d'un siècle.
+            Installation, hotline, réparation, options et pièces détachées. Chaque machine vendue par ALMA est suivie
+            sur toute sa durée de vie par Ernault Services, le SAV exclusif du réseau Arcane Group.
           </p>
         </div>
       </section>
@@ -62,10 +84,18 @@ const ErnaultServicesPageClient = () => {
         <div className="container mx-auto px-4">
           <div className="max-w-3xl mx-auto">
             <span className="text-sm font-semibold text-[#ef6110] uppercase tracking-wide">Notre héritage</span>
-            <h2 className="text-3xl font-bold text-gray-900 mt-2 mb-4">De l'époque Ernault à aujourd'hui</h2>
+            <h2 className="text-3xl font-bold text-gray-900 mt-2 mb-4">Qui est Ernault Services</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+              Ernault Services est une société installée à Rocheservière, en Vendée. Elle a été créée en avril 2007
+              pour reprendre les activités de services clients d'Ernault SA, à Cholet, héritière de la maison Ernault
+              fondée en 1892.
+            </p>
             <p className="text-gray-700 leading-relaxed mb-10">
-              Notre société fait partie de l'histoire de l'industrialisation française. À votre écoute depuis 1892, la
-              maison Ernault incarne l'excellence en machines-outils depuis plus d'un siècle.
+              Elle est aujourd'hui le SAV exclusif du réseau{' '}
+              <Link href="/arcane-group" className="text-[#ef6110] hover:underline">Arcane Group</Link>, dont ALMA
+              Machines-Outils est membre. Selon ernault.com, elle est aussi le SAV exclusif en France des centres
+              d'usinage <Link href="/marque/hartford" className="text-[#ef6110] hover:underline">Hartford</Link> depuis
+              septembre 2010.
             </p>
 
             <div className="relative border-l-2 border-gray-200 pl-8 space-y-8">
@@ -86,12 +116,13 @@ const ErnaultServicesPageClient = () => {
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto">
             <span className="text-sm font-semibold text-[#ef6110] uppercase tracking-wide">Ernault Services aujourd'hui</span>
-            <h2 className="text-3xl font-bold text-gray-900 mt-2 mb-4">Notre savoir-faire</h2>
+            <h2 className="text-3xl font-bold text-gray-900 mt-2 mb-4">Ce qui est couvert</h2>
             <p className="text-gray-700 leading-relaxed mb-8">
-              Devenue le SAV exclusif du groupe, qui distribue plusieurs marques de constructeurs connues et reconnues
-              dans l'Hexagone, Ernault Services allie tradition, innovation et service client. Nous gardons de l'illustre
-              passé d'Ernault un savoir-faire sur ses machines-outils, et pouvons intervenir sur leur entretien. Notre
-              activité est orientée autour de la machine-outil et de sa maintenance.
+              L'activité d'Ernault Services est entièrement tournée vers la machine-outil et sa maintenance, de
+              l'installation à la réparation. Le détail de chaque prestation est sur nos pages{' '}
+              <Link href="/services/installation-intervention" className="text-[#ef6110] hover:underline">installation et intervention</Link>,{' '}
+              <Link href="/services/hotline-formations" className="text-[#ef6110] hover:underline">hotline et formations</Link> et{' '}
+              <Link href="/services/options-machines-outils" className="text-[#ef6110] hover:underline">options et robotisation</Link>.
             </p>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-3">
               {ACTIVITES.map((a, i) => (
@@ -123,6 +154,47 @@ const ErnaultServicesPageClient = () => {
         </div>
       </section>
 
+      {/* Intervention dans le Sud */}
+      <section className="py-16 bg-white">
+        <div className="container mx-auto px-4">
+          <div className="max-w-3xl mx-auto">
+            <span className="text-sm font-semibold text-[#ef6110] uppercase tracking-wide">Maintenance et dépannage</span>
+            <h2 className="text-3xl font-bold text-gray-900 mt-2 mb-4">Comment se passe une intervention dans le Sud</h2>
+            <p className="text-gray-700 leading-relaxed mb-10">
+              Votre atelier est en Provence-Alpes-Côte d'Azur, dans le Gard, dans l'Hérault ou en Corse ? La demande
+              suit le même déroulé, que la machine soit en panne ou qu'il s'agisse d'une maintenance préventive.
+            </p>
+            <div className="relative border-l-2 border-gray-200 pl-8 space-y-8">
+              {ETAPES.map((e, i) => (
+                <div key={i} className="relative">
+                  <span className="absolute -left-[41px] top-1 w-4 h-4 rounded-full bg-[#ef6110] ring-4 ring-white" />
+                  <div className="text-lg font-bold text-gray-900">{i + 1}. {e.title}</div>
+                  <p className="text-gray-700 mt-1">{e.text}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Machines d'autres marques */}
+      <section className="py-16">
+        <div className="container mx-auto px-4">
+          <div className="max-w-3xl mx-auto">
+            <h2 className="text-3xl font-bold text-gray-900 mb-4">Machines d'autres marques : que pouvons-nous faire ?</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+              Ernault Services intervient aussi sur les machines d'autres marques que celles vendues par ALMA :
+              installation, maintenance, dépannage. Décrivez-nous votre machine : marque, modèle, année, commande
+              numérique et défaut constaté.
+            </p>
+            <p className="text-gray-700 leading-relaxed">
+              Ernault Services garde par ailleurs de l'histoire d'Ernault un savoir-faire sur ses machines-outils, et
+              assure le SAV des centres d'usinage Hartford en France.
+            </p>
+          </div>
+        </div>
+      </section>
+
       {/* Équipe */}
       <section className="py-16 bg-white">
         <div className="container mx-auto px-4">
@@ -141,12 +213,25 @@ const ErnaultServicesPageClient = () => {
         </div>
       </section>
 
+      {/* Zone d'intervention */}
+      <ZoneInterventionSection withMap />
+
+      {/* FAQ */}
+      <section className="py-16 bg-white border-t border-gray-100">
+        <div className="container mx-auto px-4">
+          <div className="max-w-3xl mx-auto">
+            <h2 className="text-3xl font-bold text-gray-900 mb-8">Questions fréquentes sur le SAV</h2>
+            <FaqList items={ernaultFaq} />
+          </div>
+        </div>
+      </section>
+
       {/* CTA */}
       <section className="py-16 bg-gradient-to-r from-[#ef6110] to-[#d45510] text-white">
         <div className="container mx-auto px-4 text-center">
           <h2 className="text-3xl font-bold mb-4">Une machine à installer, dépanner ou faire évoluer ?</h2>
           <p className="text-xl mb-8 max-w-2xl mx-auto opacity-90">
-            Découvrez nos services ou contactez-nous directement, nos experts vous accompagnent.
+            Décrivez-nous la machine et votre besoin : nous vous orientons vers la bonne intervention.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/services">

@@ -12,8 +12,8 @@ export async function generateMetadata({ params: p }) {
   const service = getService(params.slug);
   if (!service) return {};
   return {
-    title: `${service.title} | Services ALMA`,
-    description: service.excerpt,
+    title: service.seoTitle ? { absolute: service.seoTitle } : `${service.title} | Services ALMA`,
+    description: service.seoDescription || service.excerpt,
     alternates: { canonical: `/services/${service.slug}` },
   };
 }

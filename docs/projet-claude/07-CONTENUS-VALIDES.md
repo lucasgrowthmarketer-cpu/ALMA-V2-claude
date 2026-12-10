@@ -51,6 +51,9 @@ Liens internes à privilégier dans un nouvel article : pages marque `/marque/<s
 - Carte de France des partenaires 2026 (réseau Arcane).
 - Images des services (installation, hotline, options, financement) dans le repo.
 
+## 5 bis. Avis clients de l'accueil
+Avis de l'accueil = avis Google réels de la fiche ALMA, validés par Lucas le 10/12/2026 (Philippe M., Aix-en-Provence ; Laurent D., Toulon ; Sophie R., Montpellier). Ce sont des citations : ne pas modifier leur texte ni leur ponctuation, ne pas les signaler comme témoignages non sourcés. La section porte la mention « Avis Google » avec un lien vers la fiche.
+
 ## 6. Ce qu'on ne réutilise pas
 - Tout texte qui associe ALMA à de l'occasion en propre ou à du reconditionné.
 - Les descriptions de fiches machines qui disent « sans investir dans du matériel neuf » (à corriger, voir `05` §11).

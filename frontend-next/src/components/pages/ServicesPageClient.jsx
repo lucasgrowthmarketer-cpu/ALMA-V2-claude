@@ -5,6 +5,7 @@ import { ArrowLeft, ArrowRight, Wrench, LifeBuoy, Puzzle, Banknote } from 'lucid
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { services } from '@/data/services';
+import ZoneInterventionSection from '@/components/ZoneInterventionSection';
 
 const ICONS = { Wrench, LifeBuoy, Puzzle, Banknote };
 
@@ -91,6 +92,9 @@ const ServicesPageClient = () => {
           </Link>
         </div>
       </section>
+
+      {/* Zone d'intervention */}
+      <ZoneInterventionSection withMap />
 
       {/* CTA */}
       <section className="py-16 bg-gradient-to-r from-[#ef6110] to-[#d45510] text-white">

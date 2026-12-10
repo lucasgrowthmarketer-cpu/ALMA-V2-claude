@@ -25,7 +25,7 @@ export const siteConfig = {
   whatsappLink: "https://wa.me/33603315688",
   linkedin: "https://www.linkedin.com/company/alma-machines-outils/posts/?feedView=all",
   adresse: "6 Rue d'Oran, 13005 Marseille, France",
-  description: "Spécialiste en machines-outils industrielles neuves en Provence-Alpes-Côte d'Azur",
+  description: "Spécialiste en machines-outils industrielles neuves en Provence-Alpes-Côte d'Azur et en Occitanie",
   
   colors: {
     primary: "#ef6110",
@@ -53,6 +53,11 @@ export const getMachinesByBrand = (brandSlug) => {
   const brand = brandsData.find(b => b.slug === brandSlug);
   return brand ? brand.machines : [];
 };
+
+// Étiquette « accessible » (petites machines à rotation rapide, cahier SEO section 6).
+// Posée dans machines.json et categories.json, sur les modèles validés par Lucas.
+export const isAccessible = (machine) => (machine?.etiquettes || []).includes('accessible');
+export const accessibleMachines = machinesDataRaw.filter(isAccessible);
 
 // Helper pour obtenir une machine par slug
 export const getMachineBySlug = (slug) => {
