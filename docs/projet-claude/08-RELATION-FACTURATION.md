@@ -52,9 +52,13 @@ Ne jamais recopier les coordonnées bancaires dans un document du projet : elles
 ## 5. Historique des factures
 | Mois | Référence | Statut |
 |---|---|---|
-| Août 2026 | `[À CONFIRMER : numéro]` | réglée |
-| Septembre 2026 | F2600022, émise le 14/09/2026 | **réglée** |
-| Octobre 2026 | pas encore émise | **volontairement en attente** : sera émise quand les chantiers de septembre auront avancé (décision de Lucas) |
+| Août 2026 (à confirmer sur le libellé) | F2600018 | réglée, virement du 14/09/2026 |
+| Septembre 2026 | F2600022, émise le 14/09/2026 | réglée, virement du 16/09/2026 |
+| Octobre 2026 | F2600025, émise fin octobre | réglée, virement du 06/11/2026 |
+| Novembre 2026 | à émettre (numéro suivant de la série) | en retard sur l'échéance du 5/11 |
+| Décembre 2026 | à émettre le 5/12 | |
+
+Les numéros ne se suivent pas (18, 22, 25) parce que la série est commune à tous les clients : c'est normal.
 
 ## 6. Modèle de mail de facture (tutoiement)
 ```
@@ -70,3 +74,14 @@ Le mois prochain : [2 ou 3 priorités].
 
 Lucas
 ```
+
+## 7. Règle de fonctionnement (depuis le 24/10/2026)
+- Point mensuel fixe de 30 minutes, le 1er mardi du mois.
+- Toute demande à JB part avec une option par défaut et un délai (5 jours ouvrés). Sans réponse, Lucas applique l'option par défaut.
+- La facture part le 5 du mois, indépendamment des retours de JB. Les chantiers bloqués par un élément attendu de JB sont reportés au mois suivant, sans décaler la facture.
+- Format de facture (à partir d'octobre 2026) : « Prestation mensuelle · Service [mois] », avec le réalisé du mois et le programme du mois suivant présenté comme **indicatif**. Mention obligatoire : « Prestation forfaitaire mensuelle. Le règlement n'est pas conditionné à l'achèvement des chantiers listés, qui constituent le programme indicatif du mois et sont ajustés lors du point mensuel. »
+- Un emailing Sellsy par mois fait partie du programme (sujet fixé au point mensuel). Novembre 2026 : maintenance et SAV avec Ernault Services.
+
+## 8. Remise à plat de la facturation (décision du 30/11/2026)
+- Le 1er décembre 2026 : envoi groupé de la facture de novembre (Service novembre 2026, réalisé) et de la facture de décembre (Service décembre 2026, programme indicatif), règlement demandé avant le 15 décembre.
+- À partir de janvier 2027 : une seule facture le 1er de chaque mois pour le mois en cours (terme à échoir), payable sous 7 jours. Le réalisé du mois précédent et le programme du mois sont rappelés dans le mail d'envoi.

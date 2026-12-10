@@ -6,6 +6,19 @@
 
 ## 1. Backlog priorisé
 
+### Périmètre de novembre 2026 (inscrit sur la facture d'octobre) · priorité référencement
+Base : requêtes Search Console à forte impression sur 28 jours (au 24/10) : CMZ, tour CMZ, CMZ machine, tour Geminis, Ernault Services, CMM, usinage CNC machine Marseille.
+1. Pôle CMZ : page marque + fiches tours CMZ (titres, métas, contenu, FAQ, maillage vers l'installation Technidrill).
+2. Tours Geminis : page marque + fiches.
+3. Ernault Services et maintenance : page SAV dédiée (demandes de maintenance, y compris via ChatGPT).
+4. Contenu d'appui : article machines à mesurer tridimensionnelles (CMM), lien vers Wenzel.
+5. Usinage CNC à Marseille : page ville enrichie + maillage avec les installations du 13 (Territoire Métallerie, AMP).
+6. Backlinks constructeurs : envoi des 4 emailings + suivi.
+7. Google Business : optimisation + campagne d'avis.
+8. Reporting fin novembre : comparaison Search Console avant / après sur ces requêtes.
+9. Emailing du mois (Sellsy) : maintenance et SAV avec Ernault Services. Puis un emailing thématique chaque mois.
+Côté JB : publier les posts LinkedIn fournis (avec lien vers le site), relayer en statut WhatsApp, envoyer la demande d'avis à ses clients, répondre sous 5 jours ouvrés.
+
 Objectif d'octobre : solder les chantiers vendus sur la facture de septembre (voir `08` §3), puis émettre la facture d'octobre.
 
 ### P0 · Cette semaine
@@ -33,7 +46,7 @@ Objectif d'octobre : solder les chantiers vendus sur la facture de septembre (vo
 ### P2 · Site et contenus
 | # | Action | Qui | Statut |
 |---|---|---|---|
-| 12 | Supprimer la gamme vide **tôlerie** avec redirection 301 vers `/gamme/chaudronnerie` (touche la grille de l'accueil et la page Marques). Menuiserie conservée : ALMA la propose « sur demande » | Ayoub | à faire |
+| 12 | ~~Supprimer la gamme vide tôlerie~~ **Annulé le 10/12/2026** : les requêtes tôlerie font 229 impressions en 3 mois, à forte intention d'achat. On remplit `/gamme/tolerie` avec les machines existantes (voir `docs/reporting/2026-12/analyse-gsc-3-mois.md`) | Claude Code | `/alma-optim-gsc` |
 | 13 | Ajouter au site les marques du catalogue absentes (**Kent, Kasto, Garboli, Zopf, Thoman**) | Ayoub, données JB | en attente des données |
 | 14 | Remplacer aussi le catalogue général du site (version WeasyPrint de 22 pages) par la version finale de 10 pages ? | décision Lucas / JB | à trancher |
 | 15 | Obtenir une **photo HD de JB** | JB | à demander |
@@ -48,6 +61,9 @@ Objectif d'octobre : solder les chantiers vendus sur la facture de septembre (vo
 - Données des marques Kent, Kasto, Garboli, Zopf, Thoman ? Photo HD récente ? Origine à afficher pour Spaleck ?
 
 ## 3. Journal (du plus récent au plus ancien)
+- **10/12/2026** · Décision : l'occasion n'est pas développée (JB ne met pas son stock en ligne, et ça dessert le « neuf »). `/occasion` devient l'angle reprise de l'ancienne machine lors d'un achat neuf. Arcane : fiche ALMA déjà faite. Posts LinkedIn avec lien CMZ : déjà publiés.
+- **10/12/2026** · Analyse Search Console sur 3 mois (`docs/reporting/2026-12/`) : 4 744 impressions et 35 clics sur les requêtes listées, 1 039 impressions et 31 clics dans les réponses IA de Google. Premiers leviers : méta descriptions propres à chaque page (absentes), pôle CMZ (688 impressions), tournage et décolletage, Ernault Services, tôlerie. Commande `/alma-optim-gsc` créée pour un travail de nuit sur une branche.
+- **24/10/2026** · Pas de retour de JB depuis le 15/10, call prévu lundi 19/10 non tenu. Émission de la facture d'octobre (en retard : due le 5/10) et passage à un fonctionnement par défaut : point mensuel fixe (1er mardi du mois), et sans retour sous 5 jours ouvrés sur une demande, Lucas avance avec l'option par défaut proposée.
 - **15/10/2026 (retour JB)** · Clients citables : Technidrill, ERI (Vallauris), Territoire Métallerie (Marseille, laser HACO + racks de stockage de tôle, marque des racks volontairement non citée), AMP (Éguilles, LASIT). **Petras ne doit pas être cité** : page anonymisée, nouvelle URL `/installations/var-centre-usinage-hartford-lg1000` avec redirection 301. Les 2 demandes de devis du site étaient hors secteur : transmises par JB à Antoine Gautier (Recmis) et Aymeric Junot (AgileMO). Demandes étrangères sans réponse. JB reçoit beaucoup d'appels (maintenance, recherche de sous-traitant) de personnes qui l'ont trouvé **via ChatGPT**. JB vérifie l'accès Google Business.
 - **15/10/2026 (v2 installations)** · Pages installations transformées en landing pages : bouton « Être rappelé » dès le haut de page, formulaire « projet similaire » après la section 02 (passe par `/api/contact`, catégorie « Projet similaire · [installation] », email JB + BCC Lucas + liste Brevo #6, événement GA4 `generate_lead`), barre de rappel fixe en bas d'écran après la section 02, section 03 renommée « Ce que ça change pour vous », fonds sombres alignés sur le gris du footer, menu déroulant « Installations récentes » dans le footer. Railway ne déployait plus depuis mi-septembre (application GitHub de Railway sans accès au repo) : corrigé.
 - **15/10/2026 (suite)** · Installations 2 à 5 intégrées : Petras (Pourrières, 83, Hartford LG1000, angle SAV Arcane / Ernault), Études et Réalisation Industrielle (Vallauris, 06, rectifieuse GER SRA-40/20 neuve plutôt qu'un rétrofit), découpe laser HACO (Marseille, nouveau bâtiment, client non nommé), LASIT CompactMark G9 (réception usine en Italie, client non nommé). Thoman (client Régis, 83) en attente d'infos.
