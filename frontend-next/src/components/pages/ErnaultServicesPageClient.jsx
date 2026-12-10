@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { ArrowLeft, ArrowRight, CheckCircle, Phone, Package, Factory, Users } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import FaqList from '@/components/FaqList';
+import ZoneInterventionSection from '@/components/ZoneInterventionSection';
 import { ernaultFaq } from '@/data/services';
 
 const TIMELINE = [
@@ -212,6 +213,9 @@ const ErnaultServicesPageClient = () => {
           </div>
         </div>
       </section>
+
+      {/* Zone d'intervention */}
+      <ZoneInterventionSection withMap />
 
       {/* FAQ */}
       <section className="py-16 bg-white border-t border-gray-100">
