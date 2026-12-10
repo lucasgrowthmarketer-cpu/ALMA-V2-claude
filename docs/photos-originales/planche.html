@@ -1,0 +1,530 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Planche D10 photos</title><style>
+:root{--o:#ef6110;--n:#1a1c1b}
+body{margin:0;background:#fff;color:#444;font:15px/1.5 Inter,Helvetica,Arial,sans-serif}
+main{max-width:1100px;margin:0 auto;padding:24px 16px 160px}
+h1{color:var(--n);font-size:30px;margin:0 0 8px}
+h2{color:var(--n);margin:48px 0 8px;border-bottom:1px solid #e5e7eb;padding-bottom:8px}
+h3{color:var(--n);margin:28px 0 8px}
+.row{border:1px solid #e5e7eb;border-left:3px solid #e5e7eb;padding:16px;margin:16px 0;border-radius:8px}
+.row.alerte{border-left-color:#f59e0b}.row.refus{border-left-color:#dc2626}.row.ok{border-left-color:#16a34a}
+.row header{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.meta{color:#888;font-size:13px}
+.b{font-size:12px;padding:2px 8px;border-radius:999px;background:#e5e7eb}
+.b.ok{background:#dcfce7;color:#166534}.b.warn{background:#fef3c7;color:#92400e}.b.ko{background:#fee2e2;color:#991b1b}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:12px 0}.pair.one{grid-template-columns:1fr}
+@media (max-width:640px){.pair{grid-template-columns:1fr}}
+figure{margin:0}figcaption{font-size:13px;color:#888;margin-top:4px;word-break:break-word}
+.card{height:260px;background:linear-gradient(135deg,#f3f4f6,#e5e7eb);border-radius:8px;overflow:hidden;display:flex}
+.card img{width:100%;height:100%;object-fit:contain;background:#fff;padding:8px;box-sizing:border-box}
+.card.logo{height:120px}.card.logo img{padding:16px}
+.ind,.path{font-size:13px;margin:4px 0;word-break:break-word}code{font-size:12px}
+.choix label{margin-right:16px;cursor:pointer}
+#bilan{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:2px solid var(--o);padding:10px 16px}
+#bilan textarea{width:100%;height:70px;font-size:12px;box-sizing:border-box}
+button{background:var(--o);color:#fff;border:0;border-radius:999px;padding:8px 18px;font-weight:600;cursor:pointer}
+</style></head><body><main>
+<h1>D10 · Photos de machines et logos</h1>
+<p>Rien n'est remplacé sur le site. Les cartes reproduisent l'affichage des cartes machines du site (photo en <code>object-contain</code> sur fond blanc). Pour chaque ligne, choisissez une option, puis cliquez sur « Générer le bilan » en bas de page et renvoyez le texte. Les choix sont gardés dans ce navigateur.</p>
+<p><b>Méthode</b> : détourage rembg (modèle isnet-general-use). Sur les fonds unis (noir pur, gris uniforme), le masque est complété par l'écart à la couleur du fond, pour garder les parties sombres de la machine. Export WebP, même nom, mêmes dimensions, dans <code>apres/</code>. Originaux dans <code>avant/</code>.</p>
+<p><b>Indicateur de rognage</b> : part des pixels qui se distinguent du fond d'origine (donc probablement la machine) et que le détourage a effacés. Au-dessus de 4 %, la ligne est signalée, puis contrôlée à l'œil.</p>
+<h2>1. Photos traitées (31 : 23 sur fond noir, 8 sur fond gris uniforme)</h2>
+<article class="row ok">
+  <header><strong>akira/5ax.webp</strong> <span class="b ok">OK</span><span class="meta">fiche akira-5-ax · fond noir · 720 x 540 px · rembg</span></header>
+  <div class="pair">
+    <figure><div class="card"><img src="avant/akira/5ax.webp" alt="avant"></div><figcaption>Avant (site actuel)</figcaption></figure>
+    <figure><div class="card"><img src="apres/akira/5ax.webp" alt="après"></div><figcaption>Après (détouré, fond blanc des cartes)</figcaption></figure>
+  </div>
+  <p class="ind">Pixels distincts du fond effacés : <b>0.6 %</b> (dont sombres 0.5 %) · surface de la machine : 57.8 %</p>
+  <p class="path">Original : <code>frontend-next/public/images/machines/akira/5ax.webp</code></p>
+  <div class="choix"><label><input type="radio" name="akira/5ax.webp" value="valide"> Valider</label> <label><input type="radio" name="akira/5ax.webp" value="refuse"> Refuser</label></div>
+</article><article class="row ok">
+  <header><strong>akira/pc.webp</strong> <span class="b ok">OK</span><span class="meta">fiche akira-pc · fond noir · 500 x 375 px · rembg + fond uni</span></header>
+  <div class="pair">
+    <figure><div class="card"><img src="avant/akira/pc.webp" alt="avant"></div><figcaption>Avant (site actuel)</figcaption></figure>
+    <figure><div class="card"><img src="apres/akira/pc.webp" alt="après"></div><figcaption>Après (détouré, fond blanc des cartes)</figcaption></figure>
+  </div>
+  <p class="ind">Pixels distincts du fond effacés : <b>0.2 %</b> (dont sombres 0.2 %) · surface de la machine : 48.6 %</p>
+  <p class="path">Original : <code>frontend-next/public/images/machines/akira/pc.webp</code></p>
+  <div class="choix"><label><input type="radio" name="akira/pc.webp" value="valide"> Valider</label> <label><input type="radio" name="akira/pc.webp" value="refuse"> Refuser</label></div>
+</article><article class="row ok">
+  <header><strong>axile/dc.webp</strong> <span class="b ok">OK</span><span class="meta">fiche axile-dc · fond noir · 583 x 428 px · rembg + fond uni</span></header>
+  <div class="pair">
+    <figure><div class="card"><img src="avant/axile/dc.webp" alt="avant"></div><figcaption>Avant (site actuel)</figcaption></figure>
+    <figure><div class="card"><img src="apres/axile/dc.webp" alt="après"></div><figcaption>Après (détouré, fond blanc des cartes)</figcaption></figure>
+  </div>
+  <p class="ind">Pixels distincts du fond effacés : <b>0.5 %</b> (dont sombres 0.5 %) · surface de la machine : 55.6 %</p>
+  <p class="path">Original : <code>frontend-next/public/images/machines/axile/dc.webp</code></p>
+  <div class="choix"><label><input type="radio" name="axile/dc.webp" value="valide"> Valider</label> <label><input type="radio" name="axile/dc.webp" value="refuse"> Refuser</label></div>
+</article><article class="row alerte">
+  <header><strong>axile/g.webp</strong> <span class="b warn">Rognage possible</span><span class="meta">fiche axile-g · fond noir · 604 x 440 px · rembg</span></header>
+  <div class="pair">
+    <figure><div class="card"><img src="avant/axile/g.webp" alt="avant"></div><figcaption>Avant (site actuel)</figcaption></figure>
+    <figure><div class="card"><img src="apres/axile/g.webp" alt="après"></div><figcaption>Après (détouré, fond blanc des cartes)</figcaption></figure>
+  </div>
+  <p class="ind">Pixels distincts du fond effacés : <b>11.9 %</b> (dont sombres 11.6 %) · surface de la machine : 59.2 % · <em>Fond noir avec halo : la partie basse sombre (convoyeur à copeaux) est en partie rognée. À regarder de près.</em></p>
+  <p class="path">Original : <code>frontend-next/public/images/machines/axile/g.webp</code></p>
+  <div class="choix"><label><input type="radio" name="axile/g.webp" value="valide"> Valider</label> <label><input type="radio" name="axile/g.webp" value="refuse"> Refuser</label></div>
+</article><article class="row alerte">
+  <header><strong>axile/v.webp</strong> <span class="b warn">Rognage possible</span><span class="meta">fiche axile-v · fond noir · 604 x 440 px · rembg</span></header>
+  <div class="pair">
+    <figure><div class="card"><img src="avant/axile/v.webp" alt="avant"></div><figcaption>Avant (site actuel)</figcaption></figure>
+    <figure><div class="card"><img src="apres/axile/v.webp" alt="après"></div><figcaption>Après (détouré, fond blanc des cartes)</figcaption></figure>
+  </div>
+  <p class="ind">Pixels distincts du fond effacés : <b>6.7 %</b> (dont sombres 2.2 %) · surface de la machine : 48.2 % · <em>Fond noir avec halo : vérifier le socle sombre à droite.</em></p>
+  <p class="path">Original : <code>frontend-next/public/images/machines/axile/v.webp</code></p>
+  <div class="choix"><label><input type="radio" name="axile/v.webp" value="valide"> Valider</label> <label><input type="radio" name="axile/v.webp" value="refuse"> Refuser</label></div>
+</article><article class="row ok">
+  <header><strong>cmz/td-long-2.webp</strong> <span class="b ok">OK</span><span class="meta">fiche - · fond noir · 1200 x 514 px · rembg</span></header>
+  <div class="pair">
+    <figure><div class="card"><img src="avant/cmz/td-long-2.webp" alt="avant"></div><figcaption>Avant (site actuel)</figcaption></figure>
+    <figure><div class="card"><img src="apres/cmz/td-long-2.webp" alt="après"></div><figcaption>Après (détouré, fond blanc des cartes)</figcaption></figure>
+  </div>
+  <p class="ind">Pixels distincts du fond effacés : <b>1.7 %</b> (dont sombres 1.7 %) · surface de la machine : 41.0 %</p>
+  <p class="path">Original : <code>frontend-next/public/images/machines/cmz/td-long-2.webp</code></p>
+  <div class="choix"><label><input type="radio" name="cmz/td-long-2.webp" value="valide"> Valider</label> <label><input type="radio" name="cmz/td-long-2.webp" value="refuse"> Refuser</label></div>
+</article><article class="row ok">
+  <header><strong>cmz/td-long.webp</strong> <span class="b ok">OK</span><span class="meta">fiche cmz-td-long · fond noir · 800 x 500 px · rembg + fond uni</span></header>
+  <div class="pair">
+    <figure><div class="card"><img src="avant/cmz/td-long.webp" alt="avant"></div><figcaption>Avant (site actuel)</figcaption></figure>
+    <figure><div class="card"><img src="apres/cmz/td-long.webp" alt="après"></div><figcaption>Après (détouré, fond blanc des cartes)</figcaption></figure>
+  </div>
+  <p class="ind">Pixels distincts du fond effacés : <b>0.6 %</b> (dont sombres 0.6 %) · surface de la machine : 47.2 %</p>
+  <p class="path">Original : <code>frontend-next/public/images/machines/cmz/td-long.webp</code></p>
+  <div class="choix"><label><input type="radio" name="cmz/td-long.webp" value="valide"> Valider</label> <label><input type="radio" name="cmz/td-long.webp" value="refuse"> Refuser</label></div>
+</article><article class="row ok">
+  <header><strong>cmz/ttl.webp</strong> <span class="b ok">OK</span><span class="meta">fiche cmz-ttl · fond noir · 800 x 500 px · rembg + fond uni</span></header>
+  <div class="pair">
+    <figure><div class="card"><img src="avant/cmz/ttl.webp" alt="avant"></div><figcaption>Avant (site actuel)</figcaption></figure>
+    <figure><div class="card"><img src="apres/cmz/ttl.webp" alt="après"></div><figcaption>Après (détouré, fond blanc des cartes)</figcaption></figure>
+  </div>
+  <p class="ind">Pixels distincts du fond effacés : <b>0.8 %</b> (dont sombres 0.8 %) · surface de la machine : 30.8 %</p>
+  <p class="path">Original : <code>frontend-next/public/images/machines/cmz/ttl.webp</code></p>
+  <div class="choix"><label><input type="radio" name="cmz/ttl.webp" value="valide"> Valider</label> <label><input type="radio" name="cmz/ttl.webp" value="refuse"> Refuser</label></div>
+</article><article class="row ok">
+  <header><strong>cmz/tts.webp</strong> <span class="b ok">OK</span><span class="meta">fiche cmz-tts · fond noir · 1200 x 708 px · rembg + fond uni</span></header>
+  <div class="pair">
+    <figure><div class="card"><img src="avant/cmz/tts.webp" alt="avant"></div><figcaption>Avant (site actuel)</figcaption></figure>
+    <figure><div class="card"><img src="apres/cmz/tts.webp" alt="après"></div><figcaption>Après (détouré, fond blanc des cartes)</figcaption></figure>
+  </div>
+  <p class="ind">Pixels distincts du fond effacés : <b>0.8 %</b> (dont sombres 0.8 %) · surface de la machine : 43.9 %</p>
+  <p class="path">Original : <code>frontend-next/public/images/machines/cmz/tts.webp</code></p>
+  <div class="choix"><label><input type="radio" name="cmz/tts.webp" value="valide"> Valider</label> <label><input type="radio" name="cmz/tts.webp" value="refuse"> Refuser</label></div>
+</article><article class="row ok">
+  <header><strong>hartford/hcmc.webp</strong> <span class="b ok">OK</span><span class="meta">fiche hartford-hcmc · fond noir · 600 x 420 px · rembg + fond uni</span></header>
+  <div class="pair">
+    <figure><div class="card"><img src="avant/hartford/hcmc.webp" alt="avant"></div><figcaption>Avant (site actuel)</figcaption></figure>
+    <figure><div class="card"><img src="apres/hartford/hcmc.webp" alt="après"></div><figcaption>Après (détouré, fond blanc des cartes)</figcaption></figure>
+  </div>
+  <p class="ind">Pixels distincts du fond effacés : <b>0.6 %</b> (dont sombres 0.6 %) · surface de la machine : 40.1 %</p>
+  <p class="path">Original : <code>frontend-next/public/images/machines/hartford/hcmc.webp</code></p>
+  <div class="choix"><label><input type="radio" name="hartford/hcmc.webp" value="valide"> Valider</label> <label><input type="radio" name="hartford/hcmc.webp" value="refuse"> Refuser</label></div>
+</article><article class="row ok">
+  <header><strong>hartford/hsa-ea.webp</strong> <span class="b ok">OK</span><span class="meta">fiche hartford-hsa-ea · fond noir · 600 x 420 px · rembg + fond uni</span></header>
+  <div class="pair">
+    <figure><div class="card"><img src="avant/hartford/hsa-ea.webp" alt="avant"></div><figcaption>Avant (site actuel)</figcaption></figure>
+    <figure><div class="card"><img src="apres/hartford/hsa-ea.webp" alt="après"></div><figcaption>Après (détouré, fond blanc des cartes)</figcaption></figure>
+  </div>
+  <p class="ind">Pixels distincts du fond effacés : <b>0.4 %</b> (dont sombres 0.4 %) · surface de la machine : 43.4 %</p>
+  <p class="path">Original : <code>frontend-next/public/images/machines/hartford/hsa-ea.webp</code></p>
+  <div class="choix"><label><input type="radio" name="hartford/hsa-ea.webp" value="valide"> Valider</label> <label><input type="radio" name="hartford/hsa-ea.webp" value="refuse"> Refuser</label></div>
+</article><article class="row ok">
+  <header><strong>hartford/lg.webp</strong> <span class="b ok">OK</span><span class="meta">fiche hartford-lg · fond noir · 600 x 420 px · rembg + fond uni</span></header>
+  <div class="pair">
+    <figure><div class="card"><img src="avant/hartford/lg.webp" alt="avant"></div><figcaption>Avant (site actuel)</figcaption></figure>
+    <figure><div class="card"><img src="apres/hartford/lg.webp" alt="après"></div><figcaption>Après (détouré, fond blanc des cartes)</figcaption></figure>
+  </div>
+  <p class="ind">Pixels distincts du fond effacés : <b>0.4 %</b> (dont sombres 0.4 %) · surface de la machine : 42.8 %</p>
+  <p class="path">Original : <code>frontend-next/public/images/machines/hartford/lg.webp</code></p>
+  <div class="choix"><label><input type="radio" name="hartford/lg.webp" value="valide"> Valider</label> <label><input type="radio" name="hartford/lg.webp" value="refuse"> Refuser</label></div>
+</article><article class="row ok">
+  <header><strong>hartford/sw.webp</strong> <span class="b ok">OK</span><span class="meta">fiche hartford-sw · fond noir · 600 x 420 px · rembg + fond uni</span></header>
+  <div class="pair">
+    <figure><div class="card"><img src="avant/hartford/sw.webp" alt="avant"></div><figcaption>Avant (site actuel)</figcaption></figure>
+    <figure><div class="card"><img src="apres/hartford/sw.webp" alt="après"></div><figcaption>Après (détouré, fond blanc des cartes)</figcaption></figure>
+  </div>
+  <p class="ind">Pixels distincts du fond effacés : <b>0.2 %</b> (dont sombres 0.2 %) · surface de la machine : 34.7 %</p>
+  <p class="path">Original : <code>frontend-next/public/images/machines/hartford/sw.webp</code></p>
+  <div class="choix"><label><input type="radio" name="hartford/sw.webp" value="valide"> Valider</label> <label><input type="radio" name="hartford/sw.webp" value="refuse"> Refuser</label></div>
+</article><article class="row ok">
+  <header><strong>kaltenbach/kbp.webp</strong> <span class="b ok">OK</span><span class="meta">fiche kaltenbach-kbb-kbs-kbp · fond noir · 1200 x 675 px · rembg + fond uni</span></header>
+  <div class="pair">
+    <figure><div class="card"><img src="avant/kaltenbach/kbp.webp" alt="avant"></div><figcaption>Avant (site actuel)</figcaption></figure>
+    <figure><div class="card"><img src="apres/kaltenbach/kbp.webp" alt="après"></div><figcaption>Après (détouré, fond blanc des cartes)</figcaption></figure>
+  </div>
+  <p class="ind">Pixels distincts du fond effacés : <b>0.9 %</b> (dont sombres 0.9 %) · surface de la machine : 32.4 %</p>
+  <p class="path">Original : <code>frontend-next/public/images/machines/kaltenbach/kbp.webp</code></p>
+  <div class="choix"><label><input type="radio" name="kaltenbach/kbp.webp" value="valide"> Valider</label> <label><input type="radio" name="kaltenbach/kbp.webp" value="refuse"> Refuser</label></div>
+</article><article class="row ok">
+  <header><strong>kaltenbach/kdp.webp</strong> <span class="b ok">OK</span><span class="meta">fiche kaltenbach-kdb-kdm-kdl-kdp · fond noir · 1200 x 924 px · rembg + fond uni</span></header>
+  <div class="pair">
+    <figure><div class="card"><img src="avant/kaltenbach/kdp.webp" alt="avant"></div><figcaption>Avant (site actuel)</figcaption></figure>
+    <figure><div class="card"><img src="apres/kaltenbach/kdp.webp" alt="après"></div><figcaption>Après (détouré, fond blanc des cartes)</figcaption></figure>
+  </div>
+  <p class="ind">Pixels distincts du fond effacés : <b>0.6 %</b> (dont sombres 0.6 %) · surface de la machine : 54.1 %</p>
+  <p class="path">Original : <code>frontend-next/public/images/machines/kaltenbach/kdp.webp</code></p>
+  <div class="choix"><label><input type="radio" name="kaltenbach/kdp.webp" value="valide"> Valider</label> <label><input type="radio" name="kaltenbach/kdp.webp" value="refuse"> Refuser</label></div>
+</article><article class="row ok">
+  <header><strong>kaltenbach/kf.webp</strong> <span class="b ok">OK</span><span class="meta">fiche kaltenbach-kf · fond noir · 1200 x 675 px · rembg + fond uni</span></header>
+  <div class="pair">
+    <figure><div class="card"><img src="avant/kaltenbach/kf.webp" alt="avant"></div><figcaption>Avant (site actuel)</figcaption></figure>
+    <figure><div class="card"><img src="apres/kaltenbach/kf.webp" alt="après"></div><figcaption>Après (détouré, fond blanc des cartes)</figcaption></figure>
+  </div>
+  <p class="ind">Pixels distincts du fond effacés : <b>1.4 %</b> (dont sombres 1.4 %) · surface de la machine : 38.9 %</p>
+  <p class="path">Original : <code>frontend-next/public/images/machines/kaltenbach/kf.webp</code></p>
+  <div class="choix"><label><input type="radio" name="kaltenbach/kf.webp" value="valide"> Valider</label> <label><input type="radio" name="kaltenbach/kf.webp" value="refuse"> Refuser</label></div>
+</article><article class="row ok">
+  <header><strong>kaltenbach/kks.webp</strong> <span class="b ok">OK</span><span class="meta">fiche kaltenbach-kks · fond noir · 1200 x 675 px · rembg + fond uni</span></header>
+  <div class="pair">
+    <figure><div class="card"><img src="avant/kaltenbach/kks.webp" alt="avant"></div><figcaption>Avant (site actuel)</figcaption></figure>
+    <figure><div class="card"><img src="apres/kaltenbach/kks.webp" alt="après"></div><figcaption>Après (détouré, fond blanc des cartes)</figcaption></figure>
+  </div>
+  <p class="ind">Pixels distincts du fond effacés : <b>2.8 %</b> (dont sombres 2.8 %) · surface de la machine : 15.3 %</p>
+  <p class="path">Original : <code>frontend-next/public/images/machines/kaltenbach/kks.webp</code></p>
+  <div class="choix"><label><input type="radio" name="kaltenbach/kks.webp" value="valide"> Valider</label> <label><input type="radio" name="kaltenbach/kks.webp" value="refuse"> Refuser</label></div>
+</article><article class="row ok">
+  <header><strong>phenix/alpha-jet.webp</strong> <span class="b ok">OK</span><span class="meta">fiche phenix-alphajet · fond noir · 624 x 480 px · rembg + fond uni</span></header>
+  <div class="pair">
+    <figure><div class="card"><img src="avant/phenix/alpha-jet.webp" alt="avant"></div><figcaption>Avant (site actuel)</figcaption></figure>
+    <figure><div class="card"><img src="apres/phenix/alpha-jet.webp" alt="après"></div><figcaption>Après (détouré, fond blanc des cartes)</figcaption></figure>
+  </div>
+  <p class="ind">Pixels distincts du fond effacés : <b>0.9 %</b> (dont sombres 0.8 %) · surface de la machine : 20.4 %</p>
+  <p class="path">Original : <code>frontend-next/public/images/machines/phenix/alpha-jet.webp</code></p>
+  <div class="choix"><label><input type="radio" name="phenix/alpha-jet.webp" value="valide"> Valider</label> <label><input type="radio" name="phenix/alpha-jet.webp" value="refuse"> Refuser</label></div>
+</article><article class="row ok">
+  <header><strong>phenix/alphax-cut.webp</strong> <span class="b ok">OK</span><span class="meta">fiche phenix-alphacut · fond noir · 1200 x 800 px · rembg + fond uni</span></header>
+  <div class="pair">
+    <figure><div class="card"><img src="avant/phenix/alphax-cut.webp" alt="avant"></div><figcaption>Avant (site actuel)</figcaption></figure>
+    <figure><div class="card"><img src="apres/phenix/alphax-cut.webp" alt="après"></div><figcaption>Après (détouré, fond blanc des cartes)</figcaption></figure>
+  </div>
+  <p class="ind">Pixels distincts du fond effacés : <b>0.7 %</b> (dont sombres 0.7 %) · surface de la machine : 28.7 %</p>
+  <p class="path">Original : <code>frontend-next/public/images/machines/phenix/alphax-cut.webp</code></p>
+  <div class="choix"><label><input type="radio" name="phenix/alphax-cut.webp" value="valide"> Valider</label> <label><input type="radio" name="phenix/alphax-cut.webp" value="refuse"> Refuser</label></div>
+</article><article class="row alerte">
+  <header><strong>phenix/dual-cut.webp</strong> <span class="b warn">Rognage possible</span><span class="meta">fiche phenix-dualcut · fond noir · 624 x 480 px · rembg</span></header>
+  <div class="pair">
+    <figure><div class="card"><img src="avant/phenix/dual-cut.webp" alt="avant"></div><figcaption>Avant (site actuel)</figcaption></figure>
+    <figure><div class="card"><img src="apres/phenix/dual-cut.webp" alt="après"></div><figcaption>Après (détouré, fond blanc des cartes)</figcaption></figure>
+  </div>
+  <p class="ind">Pixels distincts du fond effacés : <b>5.8 %</b> (dont sombres 4.4 %) · surface de la machine : 37.2 % · <em>Fond noir non uni (dégradé) : quelques bords sombres de la table peuvent être rognés. À regarder de près.</em></p>
+  <p class="path">Original : <code>frontend-next/public/images/machines/phenix/dual-cut.webp</code></p>
+  <div class="choix"><label><input type="radio" name="phenix/dual-cut.webp" value="valide"> Valider</label> <label><input type="radio" name="phenix/dual-cut.webp" value="refuse"> Refuser</label></div>
+</article><article class="row ok">
+  <header><strong>phenix/md-cut.webp</strong> <span class="b ok">OK</span><span class="meta">fiche phenix-mdcut · fond noir · 624 x 480 px · rembg + fond uni</span></header>
+  <div class="pair">
+    <figure><div class="card"><img src="avant/phenix/md-cut.webp" alt="avant"></div><figcaption>Avant (site actuel)</figcaption></figure>
+    <figure><div class="card"><img src="apres/phenix/md-cut.webp" alt="après"></div><figcaption>Après (détouré, fond blanc des cartes)</figcaption></figure>
+  </div>
+  <p class="ind">Pixels distincts du fond effacés : <b>0.6 %</b> (dont sombres 0.6 %) · surface de la machine : 43.2 %</p>
+  <p class="path">Original : <code>frontend-next/public/images/machines/phenix/md-cut.webp</code></p>
+  <div class="choix"><label><input type="radio" name="phenix/md-cut.webp" value="valide"> Valider</label> <label><input type="radio" name="phenix/md-cut.webp" value="refuse"> Refuser</label></div>
+</article><article class="row refus">
+  <header><strong>phenix/md-jet.webp</strong> <span class="b ko">Déconseillé</span><span class="meta">fiche phenix-mdjet · fond noir · 624 x 480 px · rembg</span></header>
+  <div class="pair">
+    <figure><div class="card"><img src="avant/phenix/md-jet.webp" alt="avant"></div><figcaption>Avant (site actuel)</figcaption></figure>
+    <figure><div class="card"><img src="apres/phenix/md-jet.webp" alt="après"></div><figcaption>Après (détouré, fond blanc des cartes)</figcaption></figure>
+  </div>
+  <p class="ind">Pixels distincts du fond effacés : <b>18.7 %</b> (dont sombres 16.2 %) · surface de la machine : 19.6 % · <em>La table noire brillante est en grande partie effacée. À ne pas remplacer : demander une photo au constructeur.</em></p>
+  <p class="path">Original : <code>frontend-next/public/images/machines/phenix/md-jet.webp</code></p>
+  <div class="choix"><label><input type="radio" name="phenix/md-jet.webp" value="valide"> Valider</label> <label><input type="radio" name="phenix/md-jet.webp" value="refuse"> Refuser</label></div>
+</article><article class="row refus">
+  <header><strong>phenix/projet-5x.webp</strong> <span class="b ko">Déconseillé</span><span class="meta">fiche phenix-projet-5x · fond noir · 624 x 480 px · rembg</span></header>
+  <div class="pair">
+    <figure><div class="card"><img src="avant/phenix/projet-5x.webp" alt="avant"></div><figcaption>Avant (site actuel)</figcaption></figure>
+    <figure><div class="card"><img src="apres/phenix/projet-5x.webp" alt="après"></div><figcaption>Après (détouré, fond blanc des cartes)</figcaption></figure>
+  </div>
+  <p class="ind">Pixels distincts du fond effacés : <b>12.9 %</b> (dont sombres 11.8 %) · surface de la machine : 25.7 % · <em>Une partie de la table et du bâti noirs est effacée. À ne pas remplacer : demander une photo au constructeur.</em></p>
+  <p class="path">Original : <code>frontend-next/public/images/machines/phenix/projet-5x.webp</code></p>
+  <div class="choix"><label><input type="radio" name="phenix/projet-5x.webp" value="valide"> Valider</label> <label><input type="radio" name="phenix/projet-5x.webp" value="refuse"> Refuser</label></div>
+</article><article class="row ok">
+  <header><strong>danobat/estarta.webp</strong> <span class="b ok">OK</span><span class="meta">fiche danobat-estarta · fond gris · 460 x 460 px · rembg + fond uni</span></header>
+  <div class="pair">
+    <figure><div class="card"><img src="avant/danobat/estarta.webp" alt="avant"></div><figcaption>Avant (site actuel)</figcaption></figure>
+    <figure><div class="card"><img src="apres/danobat/estarta.webp" alt="après"></div><figcaption>Après (détouré, fond blanc des cartes)</figcaption></figure>
+  </div>
+  <p class="ind">Pixels distincts du fond effacés : <b>0.2 %</b> (dont sombres 0.0 %) · surface de la machine : 29.8 %</p>
+  <p class="path">Original : <code>frontend-next/public/images/machines/danobat/estarta.webp</code></p>
+  <div class="choix"><label><input type="radio" name="danobat/estarta.webp" value="valide"> Valider</label> <label><input type="radio" name="danobat/estarta.webp" value="refuse"> Refuser</label></div>
+</article><article class="row ok">
+  <header><strong>danobat/id.webp</strong> <span class="b ok">OK</span><span class="meta">fiche danobat-i-d · fond gris · 225 x 224 px · rembg + fond uni</span></header>
+  <div class="pair">
+    <figure><div class="card"><img src="avant/danobat/id.webp" alt="avant"></div><figcaption>Avant (site actuel)</figcaption></figure>
+    <figure><div class="card"><img src="apres/danobat/id.webp" alt="après"></div><figcaption>Après (détouré, fond blanc des cartes)</figcaption></figure>
+  </div>
+  <p class="ind">Pixels distincts du fond effacés : <b>0.3 %</b> (dont sombres 0.0 %) · surface de la machine : 35.4 %</p>
+  <p class="path">Original : <code>frontend-next/public/images/machines/danobat/id.webp</code></p>
+  <div class="choix"><label><input type="radio" name="danobat/id.webp" value="valide"> Valider</label> <label><input type="radio" name="danobat/id.webp" value="refuse"> Refuser</label></div>
+</article><article class="row ok">
+  <header><strong>danobat/mikroturn-h.webp</strong> <span class="b ok">OK</span><span class="meta">fiche danobat-mikroturn-horizontal · fond gris · 1200 x 1282 px · rembg + fond uni</span></header>
+  <div class="pair">
+    <figure><div class="card"><img src="avant/danobat/mikroturn-h.webp" alt="avant"></div><figcaption>Avant (site actuel)</figcaption></figure>
+    <figure><div class="card"><img src="apres/danobat/mikroturn-h.webp" alt="après"></div><figcaption>Après (détouré, fond blanc des cartes)</figcaption></figure>
+  </div>
+  <p class="ind">Pixels distincts du fond effacés : <b>0.3 %</b> (dont sombres 0.0 %) · surface de la machine : 50.5 %</p>
+  <p class="path">Original : <code>frontend-next/public/images/machines/danobat/mikroturn-h.webp</code></p>
+  <div class="choix"><label><input type="radio" name="danobat/mikroturn-h.webp" value="valide"> Valider</label> <label><input type="radio" name="danobat/mikroturn-h.webp" value="refuse"> Refuser</label></div>
+</article><article class="row ok">
+  <header><strong>danobat/vg.webp</strong> <span class="b ok">OK</span><span class="meta">fiche danobat-vg · fond gris · 1200 x 1193 px · rembg + fond uni</span></header>
+  <div class="pair">
+    <figure><div class="card"><img src="avant/danobat/vg.webp" alt="avant"></div><figcaption>Avant (site actuel)</figcaption></figure>
+    <figure><div class="card"><img src="apres/danobat/vg.webp" alt="après"></div><figcaption>Après (détouré, fond blanc des cartes)</figcaption></figure>
+  </div>
+  <p class="ind">Pixels distincts du fond effacés : <b>0.2 %</b> (dont sombres 0.0 %) · surface de la machine : 47.3 %</p>
+  <p class="path">Original : <code>frontend-next/public/images/machines/danobat/vg.webp</code></p>
+  <div class="choix"><label><input type="radio" name="danobat/vg.webp" value="valide"> Valider</label> <label><input type="radio" name="danobat/vg.webp" value="refuse"> Refuser</label></div>
+</article><article class="row ok">
+  <header><strong>danobat/xg.webp</strong> <span class="b ok">OK</span><span class="meta">fiche danobat-xg · fond gris · 460 x 460 px · rembg + fond uni</span></header>
+  <div class="pair">
+    <figure><div class="card"><img src="avant/danobat/xg.webp" alt="avant"></div><figcaption>Avant (site actuel)</figcaption></figure>
+    <figure><div class="card"><img src="apres/danobat/xg.webp" alt="après"></div><figcaption>Après (détouré, fond blanc des cartes)</figcaption></figure>
+  </div>
+  <p class="ind">Pixels distincts du fond effacés : <b>0.3 %</b> (dont sombres 0.0 %) · surface de la machine : 26.9 %</p>
+  <p class="path">Original : <code>frontend-next/public/images/machines/danobat/xg.webp</code></p>
+  <div class="choix"><label><input type="radio" name="danobat/xg.webp" value="valide"> Valider</label> <label><input type="radio" name="danobat/xg.webp" value="refuse"> Refuser</label></div>
+</article><article class="row ok">
+  <header><strong>lasit/rototag.webp</strong> <span class="b ok">OK</span><span class="meta">fiche lasit-towerlabel-rototag · fond gris · 823 x 550 px · rembg</span></header>
+  <div class="pair">
+    <figure><div class="card"><img src="avant/lasit/rototag.webp" alt="avant"></div><figcaption>Avant (site actuel)</figcaption></figure>
+    <figure><div class="card"><img src="apres/lasit/rototag.webp" alt="après"></div><figcaption>Après (détouré, fond blanc des cartes)</figcaption></figure>
+  </div>
+  <p class="ind">Pixels distincts du fond effacés : <b>7.4 %</b> (dont sombres 0.0 %) · surface de la machine : 57.9 % · <em>Fausse alerte : le fond vert d&#x27;origine est bien retiré, la machine est complète.</em></p>
+  <p class="path">Original : <code>frontend-next/public/images/machines/lasit/rototag.webp</code></p>
+  <div class="choix"><label><input type="radio" name="lasit/rototag.webp" value="valide"> Valider</label> <label><input type="radio" name="lasit/rototag.webp" value="refuse"> Refuser</label></div>
+</article><article class="row ok">
+  <header><strong>xyz/machine.webp</strong> <span class="b ok">OK</span><span class="meta">fiche xyz-rlx · fond gris · 640 x 640 px · rembg + fond uni</span></header>
+  <div class="pair">
+    <figure><div class="card"><img src="avant/xyz/machine.webp" alt="avant"></div><figcaption>Avant (site actuel)</figcaption></figure>
+    <figure><div class="card"><img src="apres/xyz/machine.webp" alt="après"></div><figcaption>Après (détouré, fond blanc des cartes)</figcaption></figure>
+  </div>
+  <p class="ind">Pixels distincts du fond effacés : <b>0.2 %</b> (dont sombres 0.0 %) · surface de la machine : 36.1 %</p>
+  <p class="path">Original : <code>frontend-next/public/images/machines/xyz/machine.webp</code></p>
+  <div class="choix"><label><input type="radio" name="xyz/machine.webp" value="valide"> Valider</label> <label><input type="radio" name="xyz/machine.webp" value="refuse"> Refuser</label></div>
+</article><article class="row ok">
+  <header><strong>xyz/rmx.webp</strong> <span class="b ok">OK</span><span class="meta">fiche xyz-rmx · fond gris · 640 x 640 px · rembg + fond uni</span></header>
+  <div class="pair">
+    <figure><div class="card"><img src="avant/xyz/rmx.webp" alt="avant"></div><figcaption>Avant (site actuel)</figcaption></figure>
+    <figure><div class="card"><img src="apres/xyz/rmx.webp" alt="après"></div><figcaption>Après (détouré, fond blanc des cartes)</figcaption></figure>
+  </div>
+  <p class="ind">Pixels distincts du fond effacés : <b>0.2 %</b> (dont sombres 0.0 %) · surface de la machine : 36.1 %</p>
+  <p class="path">Original : <code>frontend-next/public/images/machines/xyz/rmx.webp</code></p>
+  <div class="choix"><label><input type="radio" name="xyz/rmx.webp" value="valide"> Valider</label> <label><input type="radio" name="xyz/rmx.webp" value="refuse"> Refuser</label></div>
+</article>
+<h2>2. Photos à vérifier à l'œil (30, non traitées)</h2>
+<p>Bord non uniforme : fond dégradé, décor, ou machine coupée au bord de l'image. Indiquez celles à détourer.</p>
+<article class="row">
+  <header><strong>cincinnati/perceuse-auto.webp</strong> <span class="b">Non traitée</span><span class="meta">fiche cincinnati-perceuse-automatique-usinage</span></header>
+  <div class="pair one"><figure><div class="card"><img src="../../frontend-next/public/images/machines/cincinnati/perceuse-auto.webp" alt="original"></div><figcaption>Photo actuelle</figcaption></figure></div>
+  <p class="path"><code>frontend-next/public/images/machines/cincinnati/perceuse-auto.webp</code></p>
+  <div class="choix"><label><input type="radio" name="cincinnati/perceuse-auto.webp" value="a-detourer"> À détourer</label> <label><input type="radio" name="cincinnati/perceuse-auto.webp" value="laisser"> Laisser telle quelle</label></div>
+</article><article class="row">
+  <header><strong>cincinnati/perceuse-colonne.webp</strong> <span class="b">Non traitée</span><span class="meta">fiche cincinnati-perceuse-a-colonne-usinage</span></header>
+  <div class="pair one"><figure><div class="card"><img src="../../frontend-next/public/images/machines/cincinnati/perceuse-colonne.webp" alt="original"></div><figcaption>Photo actuelle</figcaption></figure></div>
+  <p class="path"><code>frontend-next/public/images/machines/cincinnati/perceuse-colonne.webp</code></p>
+  <div class="choix"><label><input type="radio" name="cincinnati/perceuse-colonne.webp" value="a-detourer"> À détourer</label> <label><input type="radio" name="cincinnati/perceuse-colonne.webp" value="laisser"> Laisser telle quelle</label></div>
+</article><article class="row">
+  <header><strong>danobat/dbot.webp</strong> <span class="b">Non traitée</span><span class="meta">fiche danobat-dbot</span></header>
+  <div class="pair one"><figure><div class="card"><img src="../../frontend-next/public/images/machines/danobat/dbot.webp" alt="original"></div><figcaption>Photo actuelle</figcaption></figure></div>
+  <p class="path"><code>frontend-next/public/images/machines/danobat/dbot.webp</code></p>
+  <div class="choix"><label><input type="radio" name="danobat/dbot.webp" value="a-detourer"> À détourer</label> <label><input type="radio" name="danobat/dbot.webp" value="laisser"> Laisser telle quelle</label></div>
+</article><article class="row">
+  <header><strong>everising/v.webp</strong> <span class="b">Non traitée</span><span class="meta">fiche everising-v</span></header>
+  <div class="pair one"><figure><div class="card"><img src="../../frontend-next/public/images/machines/everising/v.webp" alt="original"></div><figcaption>Photo actuelle</figcaption></figure></div>
+  <p class="path"><code>frontend-next/public/images/machines/everising/v.webp</code></p>
+  <div class="choix"><label><input type="radio" name="everising/v.webp" value="a-detourer"> À détourer</label> <label><input type="radio" name="everising/v.webp" value="laisser"> Laisser telle quelle</label></div>
+</article><article class="row">
+  <header><strong>geminis/gt5i.webp</strong> <span class="b">Non traitée</span><span class="meta">fiche geminis-gt</span></header>
+  <div class="pair one"><figure><div class="card"><img src="../../frontend-next/public/images/machines/geminis/gt5i.webp" alt="original"></div><figcaption>Photo actuelle</figcaption></figure></div>
+  <p class="path"><code>frontend-next/public/images/machines/geminis/gt5i.webp</code></p>
+  <div class="choix"><label><input type="radio" name="geminis/gt5i.webp" value="a-detourer"> À détourer</label> <label><input type="radio" name="geminis/gt5i.webp" value="laisser"> Laisser telle quelle</label></div>
+</article><article class="row">
+  <header><strong>haco/flex-bend.webp</strong> <span class="b">Non traitée</span><span class="meta">fiche haco-flexbend</span></header>
+  <div class="pair one"><figure><div class="card"><img src="../../frontend-next/public/images/machines/haco/flex-bend.webp" alt="original"></div><figcaption>Photo actuelle</figcaption></figure></div>
+  <p class="path"><code>frontend-next/public/images/machines/haco/flex-bend.webp</code></p>
+  <div class="choix"><label><input type="radio" name="haco/flex-bend.webp" value="a-detourer"> À détourer</label> <label><input type="radio" name="haco/flex-bend.webp" value="laisser"> Laisser telle quelle</label></div>
+</article><article class="row">
+  <header><strong>haco/gsx.webp</strong> <span class="b">Non traitée</span><span class="meta">fiche haco-gsx</span></header>
+  <div class="pair one"><figure><div class="card"><img src="../../frontend-next/public/images/machines/haco/gsx.webp" alt="original"></div><figcaption>Photo actuelle</figcaption></figure></div>
+  <p class="path"><code>frontend-next/public/images/machines/haco/gsx.webp</code></p>
+  <div class="choix"><label><input type="radio" name="haco/gsx.webp" value="a-detourer"> À détourer</label> <label><input type="radio" name="haco/gsx.webp" value="laisser"> Laisser telle quelle</label></div>
+</article><article class="row">
+  <header><strong>kingsland/compact.webp</strong> <span class="b">Non traitée</span><span class="meta">fiche kingsland-compact</span></header>
+  <div class="pair one"><figure><div class="card"><img src="../../frontend-next/public/images/machines/kingsland/compact.webp" alt="original"></div><figcaption>Photo actuelle</figcaption></figure></div>
+  <p class="path"><code>frontend-next/public/images/machines/kingsland/compact.webp</code></p>
+  <div class="choix"><label><input type="radio" name="kingsland/compact.webp" value="a-detourer"> À détourer</label> <label><input type="radio" name="kingsland/compact.webp" value="laisser"> Laisser telle quelle</label></div>
+</article><article class="row">
+  <header><strong>kingsland/multi.webp</strong> <span class="b">Non traitée</span><span class="meta">fiche kingsland-multi</span></header>
+  <div class="pair one"><figure><div class="card"><img src="../../frontend-next/public/images/machines/kingsland/multi.webp" alt="original"></div><figcaption>Photo actuelle</figcaption></figure></div>
+  <p class="path"><code>frontend-next/public/images/machines/kingsland/multi.webp</code></p>
+  <div class="choix"><label><input type="radio" name="kingsland/multi.webp" value="a-detourer"> À détourer</label> <label><input type="radio" name="kingsland/multi.webp" value="laisser"> Laisser telle quelle</label></div>
+</article><article class="row">
+  <header><strong>lasit/bemark.webp</strong> <span class="b">Non traitée</span><span class="meta">fiche lasit-micromark-bemark</span></header>
+  <div class="pair one"><figure><div class="card"><img src="../../frontend-next/public/images/machines/lasit/bemark.webp" alt="original"></div><figcaption>Photo actuelle</figcaption></figure></div>
+  <p class="path"><code>frontend-next/public/images/machines/lasit/bemark.webp</code></p>
+  <div class="choix"><label><input type="radio" name="lasit/bemark.webp" value="a-detourer"> À détourer</label> <label><input type="radio" name="lasit/bemark.webp" value="laisser"> Laisser telle quelle</label></div>
+</article><article class="row">
+  <header><strong>lasit/rotomark.webp</strong> <span class="b">Non traitée</span><span class="meta">fiche lasit-polaris-rotomark</span></header>
+  <div class="pair one"><figure><div class="card"><img src="../../frontend-next/public/images/machines/lasit/rotomark.webp" alt="original"></div><figcaption>Photo actuelle</figcaption></figure></div>
+  <p class="path"><code>frontend-next/public/images/machines/lasit/rotomark.webp</code></p>
+  <div class="choix"><label><input type="radio" name="lasit/rotomark.webp" value="a-detourer"> À détourer</label> <label><input type="radio" name="lasit/rotomark.webp" value="laisser"> Laisser telle quelle</label></div>
+</article><article class="row">
+  <header><strong>lasit/universal.webp</strong> <span class="b">Non traitée</span><span class="meta">fiche lasit-fibre-mopa-co2-uv-pico</span></header>
+  <div class="pair one"><figure><div class="card"><img src="../../frontend-next/public/images/machines/lasit/universal.webp" alt="original"></div><figcaption>Photo actuelle</figcaption></figure></div>
+  <p class="path"><code>frontend-next/public/images/machines/lasit/universal.webp</code></p>
+  <div class="choix"><label><input type="radio" name="lasit/universal.webp" value="a-detourer"> À détourer</label> <label><input type="radio" name="lasit/universal.webp" value="laisser"> Laisser telle quelle</label></div>
+</article><article class="row">
+  <header><strong>logitower/inloader.webp</strong> <span class="b">Non traitée</span><span class="meta">fiche logitower-inloader</span></header>
+  <div class="pair one"><figure><div class="card"><img src="../../frontend-next/public/images/machines/logitower/inloader.webp" alt="original"></div><figcaption>Photo actuelle</figcaption></figure></div>
+  <p class="path"><code>frontend-next/public/images/machines/logitower/inloader.webp</code></p>
+  <div class="choix"><label><input type="radio" name="logitower/inloader.webp" value="a-detourer"> À détourer</label> <label><input type="radio" name="logitower/inloader.webp" value="laisser"> Laisser telle quelle</label></div>
+</article><article class="row">
+  <header><strong>logitower/logicomb.webp</strong> <span class="b">Non traitée</span><span class="meta">fiche logitower-logicomb</span></header>
+  <div class="pair one"><figure><div class="card"><img src="../../frontend-next/public/images/machines/logitower/logicomb.webp" alt="original"></div><figcaption>Photo actuelle</figcaption></figure></div>
+  <p class="path"><code>frontend-next/public/images/machines/logitower/logicomb.webp</code></p>
+  <div class="choix"><label><input type="radio" name="logitower/logicomb.webp" value="a-detourer"> À détourer</label> <label><input type="radio" name="logitower/logicomb.webp" value="laisser"> Laisser telle quelle</label></div>
+</article><article class="row">
+  <header><strong>robojob/pallet-load.webp</strong> <span class="b">Non traitée</span><span class="meta">fiche robojob-pallet-load</span></header>
+  <div class="pair one"><figure><div class="card"><img src="../../frontend-next/public/images/machines/robojob/pallet-load.webp" alt="original"></div><figcaption>Photo actuelle</figcaption></figure></div>
+  <p class="path"><code>frontend-next/public/images/machines/robojob/pallet-load.webp</code></p>
+  <div class="choix"><label><input type="radio" name="robojob/pallet-load.webp" value="a-detourer"> À détourer</label> <label><input type="radio" name="robojob/pallet-load.webp" value="laisser"> Laisser telle quelle</label></div>
+</article><article class="row">
+  <header><strong>spaleck/diabolo.webp</strong> <span class="b">Non traitée</span><span class="meta">fiche spaleck-diabolo-2p-xl</span></header>
+  <div class="pair one"><figure><div class="card"><img src="../../frontend-next/public/images/machines/spaleck/diabolo.webp" alt="original"></div><figcaption>Photo actuelle</figcaption></figure></div>
+  <p class="path"><code>frontend-next/public/images/machines/spaleck/diabolo.webp</code></p>
+  <div class="choix"><label><input type="radio" name="spaleck/diabolo.webp" value="a-detourer"> À détourer</label> <label><input type="radio" name="spaleck/diabolo.webp" value="laisser"> Laisser telle quelle</label></div>
+</article><article class="row">
+  <header><strong>spaleck/labox.webp</strong> <span class="b">Non traitée</span><span class="meta">fiche spaleck-labox</span></header>
+  <div class="pair one"><figure><div class="card"><img src="../../frontend-next/public/images/machines/spaleck/labox.webp" alt="original"></div><figcaption>Photo actuelle</figcaption></figure></div>
+  <p class="path"><code>frontend-next/public/images/machines/spaleck/labox.webp</code></p>
+  <div class="choix"><label><input type="radio" name="spaleck/labox.webp" value="a-detourer"> À détourer</label> <label><input type="radio" name="spaleck/labox.webp" value="laisser"> Laisser telle quelle</label></div>
+</article><article class="row">
+  <header><strong>spaleck/xa.webp</strong> <span class="b">Non traitée</span><span class="meta">fiche spaleck-px300</span></header>
+  <div class="pair one"><figure><div class="card"><img src="../../frontend-next/public/images/machines/spaleck/xa.webp" alt="original"></div><figcaption>Photo actuelle</figcaption></figure></div>
+  <p class="path"><code>frontend-next/public/images/machines/spaleck/xa.webp</code></p>
+  <div class="choix"><label><input type="radio" name="spaleck/xa.webp" value="a-detourer"> À détourer</label> <label><input type="radio" name="spaleck/xa.webp" value="laisser"> Laisser telle quelle</label></div>
+</article><article class="row">
+  <header><strong>spaleck/y.webp</strong> <span class="b">Non traitée</span><span class="meta">fiche spaleck-y</span></header>
+  <div class="pair one"><figure><div class="card"><img src="../../frontend-next/public/images/machines/spaleck/y.webp" alt="original"></div><figcaption>Photo actuelle</figcaption></figure></div>
+  <p class="path"><code>frontend-next/public/images/machines/spaleck/y.webp</code></p>
+  <div class="choix"><label><input type="radio" name="spaleck/y.webp" value="a-detourer"> À détourer</label> <label><input type="radio" name="spaleck/y.webp" value="laisser"> Laisser telle quelle</label></div>
+</article><article class="row">
+  <header><strong>tyro/alumatic.webp</strong> <span class="b">Non traitée</span><span class="meta">fiche tyro-alumatic</span></header>
+  <div class="pair one"><figure><div class="card"><img src="../../frontend-next/public/images/machines/tyro/alumatic.webp" alt="original"></div><figcaption>Photo actuelle</figcaption></figure></div>
+  <p class="path"><code>frontend-next/public/images/machines/tyro/alumatic.webp</code></p>
+  <div class="choix"><label><input type="radio" name="tyro/alumatic.webp" value="a-detourer"> À détourer</label> <label><input type="radio" name="tyro/alumatic.webp" value="laisser"> Laisser telle quelle</label></div>
+</article><article class="row">
+  <header><strong>tyro/aqualab.webp</strong> <span class="b">Non traitée</span><span class="meta">fiche tyro-aqualab</span></header>
+  <div class="pair one"><figure><div class="card"><img src="../../frontend-next/public/images/machines/tyro/aqualab.webp" alt="original"></div><figcaption>Photo actuelle</figcaption></figure></div>
+  <p class="path"><code>frontend-next/public/images/machines/tyro/aqualab.webp</code></p>
+  <div class="choix"><label><input type="radio" name="tyro/aqualab.webp" value="a-detourer"> À détourer</label> <label><input type="radio" name="tyro/aqualab.webp" value="laisser"> Laisser telle quelle</label></div>
+</article><article class="row">
+  <header><strong>tyro/carfer.webp</strong> <span class="b">Non traitée</span><span class="meta">fiche tyro-carfer</span></header>
+  <div class="pair one"><figure><div class="card"><img src="../../frontend-next/public/images/machines/tyro/carfer.webp" alt="original"></div><figcaption>Photo actuelle</figcaption></figure></div>
+  <p class="path"><code>frontend-next/public/images/machines/tyro/carfer.webp</code></p>
+  <div class="choix"><label><input type="radio" name="tyro/carfer.webp" value="a-detourer"> À détourer</label> <label><input type="radio" name="tyro/carfer.webp" value="laisser"> Laisser telle quelle</label></div>
+</article><article class="row">
+  <header><strong>tyro/tp.webp</strong> <span class="b">Non traitée</span><span class="meta">fiche tyro-tp</span></header>
+  <div class="pair one"><figure><div class="card"><img src="../../frontend-next/public/images/machines/tyro/tp.webp" alt="original"></div><figcaption>Photo actuelle</figcaption></figure></div>
+  <p class="path"><code>frontend-next/public/images/machines/tyro/tp.webp</code></p>
+  <div class="choix"><label><input type="radio" name="tyro/tp.webp" value="a-detourer"> À détourer</label> <label><input type="radio" name="tyro/tp.webp" value="laisser"> Laisser telle quelle</label></div>
+</article><article class="row">
+  <header><strong>tyro/trs.webp</strong> <span class="b">Non traitée</span><span class="meta">fiche tyro-guidal</span></header>
+  <div class="pair one"><figure><div class="card"><img src="../../frontend-next/public/images/machines/tyro/trs.webp" alt="original"></div><figcaption>Photo actuelle</figcaption></figure></div>
+  <p class="path"><code>frontend-next/public/images/machines/tyro/trs.webp</code></p>
+  <div class="choix"><label><input type="radio" name="tyro/trs.webp" value="a-detourer"> À détourer</label> <label><input type="radio" name="tyro/trs.webp" value="laisser"> Laisser telle quelle</label></div>
+</article><article class="row">
+  <header><strong>tyro/tyrobut.webp</strong> <span class="b">Non traitée</span><span class="meta">fiche tyro-tyrobut</span></header>
+  <div class="pair one"><figure><div class="card"><img src="../../frontend-next/public/images/machines/tyro/tyrobut.webp" alt="original"></div><figcaption>Photo actuelle</figcaption></figure></div>
+  <p class="path"><code>frontend-next/public/images/machines/tyro/tyrobut.webp</code></p>
+  <div class="choix"><label><input type="radio" name="tyro/tyrobut.webp" value="a-detourer"> À détourer</label> <label><input type="radio" name="tyro/tyrobut.webp" value="laisser"> Laisser telle quelle</label></div>
+</article><article class="row">
+  <header><strong>tyro/visumatic.webp</strong> <span class="b">Non traitée</span><span class="meta">fiche tyro-visumatic</span></header>
+  <div class="pair one"><figure><div class="card"><img src="../../frontend-next/public/images/machines/tyro/visumatic.webp" alt="original"></div><figcaption>Photo actuelle</figcaption></figure></div>
+  <p class="path"><code>frontend-next/public/images/machines/tyro/visumatic.webp</code></p>
+  <div class="choix"><label><input type="radio" name="tyro/visumatic.webp" value="a-detourer"> À détourer</label> <label><input type="radio" name="tyro/visumatic.webp" value="laisser"> Laisser telle quelle</label></div>
+</article><article class="row">
+  <header><strong>unitech/cnc.webp</strong> <span class="b">Non traitée</span><span class="meta">fiche unitech-cnc</span></header>
+  <div class="pair one"><figure><div class="card"><img src="../../frontend-next/public/images/machines/unitech/cnc.webp" alt="original"></div><figcaption>Photo actuelle</figcaption></figure></div>
+  <p class="path"><code>frontend-next/public/images/machines/unitech/cnc.webp</code></p>
+  <div class="choix"><label><input type="radio" name="unitech/cnc.webp" value="a-detourer"> À détourer</label> <label><input type="radio" name="unitech/cnc.webp" value="laisser"> Laisser telle quelle</label></div>
+</article><article class="row">
+  <header><strong>unitech/dr.webp</strong> <span class="b">Non traitée</span><span class="meta">fiche unitech-dr</span></header>
+  <div class="pair one"><figure><div class="card"><img src="../../frontend-next/public/images/machines/unitech/dr.webp" alt="original"></div><figcaption>Photo actuelle</figcaption></figure></div>
+  <p class="path"><code>frontend-next/public/images/machines/unitech/dr.webp</code></p>
+  <div class="choix"><label><input type="radio" name="unitech/dr.webp" value="a-detourer"> À détourer</label> <label><input type="radio" name="unitech/dr.webp" value="laisser"> Laisser telle quelle</label></div>
+</article><article class="row">
+  <header><strong>unitech/tgi.webp</strong> <span class="b">Non traitée</span><span class="meta">fiche unitech-tgi</span></header>
+  <div class="pair one"><figure><div class="card"><img src="../../frontend-next/public/images/machines/unitech/tgi.webp" alt="original"></div><figcaption>Photo actuelle</figcaption></figure></div>
+  <p class="path"><code>frontend-next/public/images/machines/unitech/tgi.webp</code></p>
+  <div class="choix"><label><input type="radio" name="unitech/tgi.webp" value="a-detourer"> À détourer</label> <label><input type="radio" name="unitech/tgi.webp" value="laisser"> Laisser telle quelle</label></div>
+</article><article class="row">
+  <header><strong>wenzel/lh.avif</strong> <span class="b">Non traitée</span><span class="meta">fiche wenzel-lh</span></header>
+  <div class="pair one"><figure><div class="card"><img src="../../frontend-next/public/images/machines/wenzel/lh.avif" alt="original"></div><figcaption>Photo actuelle</figcaption></figure></div>
+  <p class="path"><code>frontend-next/public/images/machines/wenzel/lh.avif</code></p>
+  <div class="choix"><label><input type="radio" name="wenzel/lh.avif" value="a-detourer"> À détourer</label> <label><input type="radio" name="wenzel/lh.avif" value="laisser"> Laisser telle quelle</label></div>
+</article>
+<h2>3. Logos</h2>
+<h3>Logos officiels trouvés sur les sites des constructeurs (3)</h3>
+<article class="row">
+  <header><strong>Logo everising</strong></header>
+  <div class="pair">
+    <figure><div class="card logo"><img src="../../frontend-next/public/images/logos/everising.webp" alt="actuel"></div><figcaption>Actuel : <code>everising.webp</code></figcaption></figure>
+    <figure><div class="card logo"><img src="logos-proposes/everising-officiel.png" alt="proposé"></div><figcaption>Proposé : <code>logos-proposes/everising-officiel.png</code></figcaption></figure>
+  </div>
+  <p class="ind"><em>Version officielle sur fond transparent, lisible sur fond blanc (l&#x27;actuelle est vert foncé sur noir).</em> Source : <a href="https://www.everising.com/images/logo/logo.png">https://www.everising.com/images/logo/logo.png</a></p>
+  <div class="choix"><label><input type="radio" name="logo-everising" value="valide"> Valider</label> <label><input type="radio" name="logo-everising" value="refuse"> Refuser</label></div>
+</article><article class="row">
+  <header><strong>Logo lasit</strong></header>
+  <div class="pair">
+    <figure><div class="card logo"><img src="../../frontend-next/public/images/logos/lasit.webp" alt="actuel"></div><figcaption>Actuel : <code>lasit.webp</code></figcaption></figure>
+    <figure><div class="card logo"><img src="logos-proposes/lasit-officiel.png" alt="proposé"></div><figcaption>Proposé : <code>logos-proposes/lasit-officiel.png</code></figcaption></figure>
+  </div>
+  <p class="ind"><em>Grand format transparent (2560 px) : l&#x27;actuel est minuscule dans un carré blanc.</em> Source : <a href="https://www.lasitlaser.com/wp-content/uploads/2026/03/LASIT_Logo_Colori-scaled-1.png">https://www.lasitlaser.com/wp-content/uploads/2026/03/LASIT_Logo_Colori-scaled-1.png</a></p>
+  <div class="choix"><label><input type="radio" name="logo-lasit" value="valide"> Valider</label> <label><input type="radio" name="logo-lasit" value="refuse"> Refuser</label></div>
+</article><article class="row">
+  <header><strong>Logo robojob</strong></header>
+  <div class="pair">
+    <figure><div class="card logo"><img src="../../frontend-next/public/images/logos/robojob-new.svg" alt="actuel"></div><figcaption>Actuel : <code>robojob-new.svg</code></figcaption></figure>
+    <figure><div class="card logo"><img src="logos-proposes/robojob-officiel.svg" alt="proposé"></div><figcaption>Proposé : <code>logos-proposes/robojob-officiel.svg</code></figcaption></figure>
+  </div>
+  <p class="ind"><em>Logotype complet en SVG : l&#x27;actuel est un carré noir avec un « R » seul.</em> Source : <a href="https://robojob.eu/static/img/logo.07d563c1715c.svg">https://robojob.eu/static/img/logo.07d563c1715c.svg</a></p>
+  <div class="choix"><label><input type="radio" name="logo-robojob" value="valide"> Valider</label> <label><input type="radio" name="logo-robojob" value="refuse"> Refuser</label></div>
+</article>
+<h3>Logos sans meilleure version trouvée</h3>
+<ul>
+<li><b>Logitower</b> : logo quasi invisible sur fond blanc. Sur logitower.eu, le logo est livré en deux morceaux (« Logi » vertical orange et « Tower » gris), sans version d'un seul tenant exploitable. À demander au constructeur.</li>
+<li><b>Axile</b> : gris foncé sur noir. Le site axile.com ne livre pas son logo dans le HTML (chargé par script). À récupérer à la main ou à demander.</li>
+<li><b>Tyro</b> : le logo actuel se lit « ROTY », à vérifier. Le domaine tyro.fr n'est pas celui du constructeur ; site officiel à identifier.</li>
+<li><b>Unitech</b> : carré noir avec une petite marque. Site du constructeur non identifié.</li>
+<li><b>ONA</b> : seule une version blanche existe sur onaedm.com (invisible sur fond blanc). L'actuel, minuscule dans une grande marge, peut être recadré.</li>
+<li><b>IMET</b> : imet.it affiche le logo d'un thème WordPress (« SANAT »), pas celui d'IMET. L'actuel, petit dans une grande marge, peut être recadré.</li>
+<li><b>Akira Seiki</b> et <b>XYZ</b> : le logo officiel du constructeur est identique à celui du site (rectangle gris pour Akira, bloc noir pour XYZ). Rien de mieux disponible.</li>
+<li><b>Hartford</b> : seule une version blanche existe sur le site officiel ; l'actuel (blanc sur noir) est cohérent avec la marque.</li>
+</ul>
+</main>
+<div id="bilan"><button type="button" onclick="bilan()">Générer le bilan</button> <span id="compte"></span>
+<textarea id="out" readonly placeholder="Le bilan s'affiche ici, à copier."></textarea></div>
+<script>
+const KEY = 'alma-d10-choix';
+function save() {
+  const c = {};
+  document.querySelectorAll('input[type=radio]:checked').forEach(i => c[i.name] = i.value);
+  try { localStorage.setItem(KEY, JSON.stringify(c)); } catch (e) {}
+}
+try {
+  const c = JSON.parse(localStorage.getItem(KEY) || '{}');
+  Object.entries(c).forEach(([n, v]) => {
+    const i = document.querySelector('input[name="' + CSS.escape(n) + '"][value="' + v + '"]');
+    if (i) i.checked = true;
+  });
+} catch (e) {}
+document.addEventListener('change', save);
+function bilan() {
+  const g = {};
+  document.querySelectorAll('input[type=radio]:checked').forEach(i => (g[i.value] = g[i.value] || []).push(i.name));
+  const total = document.querySelectorAll('article.row').length;
+  const n = document.querySelectorAll('input[type=radio]:checked').length;
+  document.getElementById('compte').textContent = n + ' / ' + total + ' décidées';
+  document.getElementById('out').value = Object.entries(g).map(([k, v]) => k.toUpperCase() + ' (' + v.length + ') :\n' + v.join('\n')).join('\n\n');
+}
+</script>
+</body></html>
