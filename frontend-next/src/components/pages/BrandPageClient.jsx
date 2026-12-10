@@ -327,6 +327,17 @@ const BrandPage = ({ brandSlug }) => {
         </section>
       )}
 
+      {/* Sections refondues (cahier SEO) : modèles et caractéristiques, pour quels ateliers */}
+      {seo && sectionsAvantCatalogue.length > 0 && (
+        <section className="py-16 bg-white border-t border-gray-100">
+          <div className="container mx-auto px-4">
+            <div className="max-w-4xl mx-auto">
+              {sectionsAvantCatalogue.map((sec, i) => <SeoSection key={sec.titre} sec={sec} first={i === 0} />)}
+            </div>
+          </div>
+        </section>
+      )}
+
       {/* Installation liée (bloc Technidrill pour CMZ, sinon installations de la marque) */}
       {(seoInstallationSection || brandInstallations.length > 0) && (
         <section className="py-16 bg-white border-t border-gray-100">
@@ -355,36 +366,12 @@ const BrandPage = ({ brandSlug }) => {
         </section>
       )}
 
-      {/* Brand Description - SEO Content */}
-      {brandDescription && brandDescription.fullDescription && (
-        <section className="py-16 bg-white">
-          <div className="container mx-auto px-4">
-            <div className="max-w-4xl mx-auto">
-              <h2 className="text-3xl font-bold text-gray-900 mb-8 border-b border-gray-200 pb-4">
-                À propos de {brandInfo.nom}
-              </h2>
-              <div className="prose prose-lg max-w-none
-                prose-headings:font-bold prose-headings:text-gray-900
-                prose-p:text-gray-700 prose-p:leading-relaxed prose-p:mb-6
-                prose-strong:text-gray-900
-              ">
-                {brandDescription.fullDescription.split('\n\n').map((paragraph, idx) => (
-                  <p key={idx} className="text-gray-700 leading-relaxed mb-6">
-                    {paragraph}
-                  </p>
-                ))}
-              </div>
-            </div>
-          </div>
-        </section>
-      )}
-
-      {/* Sections refondues (cahier SEO) : contenus avant le catalogue */}
-      {seo && sectionsAvantCatalogue.length > 0 && (
+      {/* Sections refondues (cahier SEO) : SAV et occasion */}
+      {seo && sectionsApresCatalogue.length > 0 && (
         <section className="py-16 bg-white border-t border-gray-100">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto">
-              {sectionsAvantCatalogue.map((sec, i) => <SeoSection key={sec.titre} sec={sec} first={i === 0} />)}
+              {sectionsApresCatalogue.map((sec, i) => <SeoSection key={sec.titre} sec={sec} first={i === 0} />)}
             </div>
           </div>
         </section>
@@ -420,18 +407,37 @@ const BrandPage = ({ brandSlug }) => {
         </section>
       )}
 
-      {/* Sections refondues (cahier SEO) : SAV, occasion, FAQ */}
-      {seo && (sectionsApresCatalogue.length > 0 || seo.faq) && (
+      {/* Brand Description - SEO Content */}
+      {brandDescription && brandDescription.fullDescription && (
         <section className="py-16 bg-white">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto">
-              {sectionsApresCatalogue.map((sec, i) => <SeoSection key={sec.titre} sec={sec} first={i === 0} />)}
-              {seo.faq && (
-                <div className={sectionsApresCatalogue.length > 0 ? 'mt-16' : ''}>
-                  <h2 className="text-3xl font-bold text-gray-900 mb-6 border-b border-gray-200 pb-4">Questions fréquentes</h2>
-                  <FaqList items={seo.faq} />
-                </div>
-              )}
+              <h2 className="text-3xl font-bold text-gray-900 mb-8 border-b border-gray-200 pb-4">
+                À propos de {brandInfo.nom}
+              </h2>
+              <div className="prose prose-lg max-w-none
+                prose-headings:font-bold prose-headings:text-gray-900
+                prose-p:text-gray-700 prose-p:leading-relaxed prose-p:mb-6
+                prose-strong:text-gray-900
+              ">
+                {brandDescription.fullDescription.split('\n\n').map((paragraph, idx) => (
+                  <p key={idx} className="text-gray-700 leading-relaxed mb-6">
+                    {paragraph}
+                  </p>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* FAQ (cahier SEO), en fin de page */}
+      {seo?.faq && (
+        <section className="py-16 bg-white border-t border-gray-100">
+          <div className="container mx-auto px-4">
+            <div className="max-w-4xl mx-auto">
+              <h2 className="text-3xl font-bold text-gray-900 mb-6 border-b border-gray-200 pb-4">Questions fréquentes</h2>
+              <FaqList items={seo.faq} />
             </div>
           </div>
         </section>
