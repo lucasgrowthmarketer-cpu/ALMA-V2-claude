@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 11,
+      "slug": "machine-mesurer-tridimensionnelle-neuve-comment-choisir",
+      "title": "Machine à mesurer tridimensionnelle neuve : comment la choisir",
+      "excerpt": "Une machine à mesurer tridimensionnelle (MMT, ou CMM) s'achète pour des années. Taille des pièces, type de contrôle, emplacement : les critères qui orientent le choix d'une machine neuve, avec la gamme Wenzel.",
+      "readingTime": 4,
+      "category": "Qualité",
+      "tags": [
+        "métrologie",
+        "MMT",
+        "CMM",
+        "Wenzel",
+        "contrôle qualité"
+      ],
+      "heroImage": "/images/machines/wenzel/lh.avif",
+      "publishedAt": "2026-12-10",
+      "author": "Jean-Baptiste Borron",
+      "brandsMentioned": [
+        "WENZEL"
+      ]
+    },
+    {
       "id": 10,
       "slug": "ebavurage-tonnelage-automatise-spaleck",
       "title": "Ébavurage par tonnelage : et si vous arrêtiez la meuleuse ?",
