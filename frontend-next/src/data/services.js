@@ -171,7 +171,7 @@ export const ernaultFaq = [
   },
   {
     q: "Intervenez-vous sur une machine qui n'a pas été achetée chez ALMA ?",
-    a: "Ernault Services connaît en détail les machines Ernault et assure le SAV des centres Hartford en France. Pour une autre marque, envoyez-nous la marque, le modèle, l'année, la commande numérique et le défaut constaté : nous vous disons si une intervention est possible.",
+    a: "Ernault Services connaît en détail les machines Ernault et assure le SAV des centres Hartford en France. Pour une autre machine, contactez-nous en précisant la marque, le modèle, l'année, la commande numérique et le défaut constaté : nous étudions votre demande au cas par cas.",
   },
   {
     q: 'Pouvez-vous fournir des pièces détachées ?',

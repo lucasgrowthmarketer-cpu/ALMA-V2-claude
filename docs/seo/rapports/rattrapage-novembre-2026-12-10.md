@@ -20,13 +20,14 @@ Règle suivie : aucun nouveau design. Les blocs ajoutés reprennent les classes 
 ## 2. Ce qui a été ajouté, point par point
 
 ### Point 1 · `/ernault-services` (cahier 3.7), commit `8d6f353`
+- Section « Machines d'autres marques » rendue prudente (relecture du 10/12) : seuls restent les faits sourcés (savoir-faire Ernault, SAV Hartford), puis « Contactez-nous en précisant la marque, le modèle, l'année, la commande numérique et le défaut constaté : nous étudions votre demande au cas par cas. » Même formulation dans la FAQ.
 - H2 : Qui est Ernault Services (Rocheservière, avril 2007, reprise des services clients d'Ernault SA à Cholet, 1892, SAV exclusif Arcane, SAV exclusif Hartford en France depuis septembre 2010 selon ernault.com) · Ce qui est couvert (liste existante + hotline + formations, liens vers les 3 pages services) · Comment se passe une intervention dans le Sud (3 étapes, sans délai chiffré) · Machines d'autres marques : que pouvons-nous faire ? · Notre équipe · Questions fréquentes sur le SAV.
 - FAQ de 5 questions (zone PACA et Occitanie, y compris Île-de-France pour la requête « ernault service ile de france », hotline, machines non achetées chez ALMA, pièces détachées, formations) + balisage `FAQPage`.
 - **Équipe dé-chiffrée** : « 7 techniciens », « 3 chargés d'affaires », etc. sont devenus des rôles sans nombre, puisque le cahier interdit de publier un effectif avant que JB tranche entre 7 + 3 et 10.
 - Données de la FAQ dans `src/data/services.js` (`ernaultFaq`). Composant `src/components/FaqList.jsx` (details/summary, classes existantes, fonction `faqJsonLd`).
 
 ### Point 2 · Zone d'intervention, commit `5f4e121`
-- Texte : « Basés à Marseille, nous intervenons en Provence-Alpes-Côte d'Azur et en Languedoc (Occitanie) : Bouches-du-Rhône, Var, Vaucluse, Alpes-Maritimes, Alpes-de-Haute-Provence, Hautes-Alpes, Gard, Hérault et Corse. Partout ailleurs en France, sur demande, avec le réseau Arcane Group et les techniciens d'Ernault Services. »
+- Texte : « Basés à Marseille, nous intervenons en Provence-Alpes-Côte d'Azur et en Languedoc (Occitanie) : Bouches-du-Rhône, Var, Vaucluse, Alpes-Maritimes, Alpes-de-Haute-Provence, Hautes-Alpes, Gard, Hérault et Corse. France entière sur demande, avec le réseau Arcane Group et les techniciens d'Ernault Services. » (vérifié dans le HTML de /a-propos, /services et /ernault-services)
 - Départements lus sur la carte Arcane existante (ALMA : 2A, 2B, 04, 05, 06, 13, 30, 34, 83, 84). Les Pyrénées-Orientales (66) sont attribuées à Recmis sur cette carte.
 - Le bloc de /a-propos est factorisé dans `src/components/ZoneInterventionSection.jsx` (même balisage, mêmes classes). Les pastilles de villes renvoient maintenant vers les pages villes, et Nîmes et Montpellier ont été ajoutées.
 - Repris avec la carte `arcane-map-france.webp` (même rendu que sur /arcane-group) sur `/services` et `/ernault-services`.
@@ -35,7 +36,7 @@ Règle suivie : aucun nouveau design. Les blocs ajoutés reprennent les classes 
 ### Point 3 · Article CMM, commit `262595a`
 - Format identique aux 10 articles : entrée en tête de `blogData.json` (id 11, catégorie Qualité, 784 mots, 4 min) + corps markdown dans `blogContent.json`. Champ `author: "Jean-Baptiste Borron"` ajouté (prêt pour le `BlogPosting` du lot 0) et signature visible en tête d'article. Date : 10/12/2026.
 - Données Wenzel tirées uniquement de `machines.json` : Xo, LH, KMG, GT, exaCT, WM-MMA (volumes de mesure). Aucun prix, aucun délai.
-- Liens : `/marque/wenzel` (2 fois), les 6 fiches Wenzel, l'article sur le contrôle dimensionnel d'occasion (présenté comme « l'autre démarche »), `/contact`.
+- Liens : `/marque/wenzel` (2 fois), les 6 fiches Wenzel, `/services/installation-intervention`, `/contact`. Le lien vers l'article sur l'occasion a été retiré (relecture du 10/12) : la section « Neuf ou occasion » est devenue « Une machine neuve, configurée autour de vos pièces », et l'article ne mentionne plus l'occasion.
 - Statut Wenzel non confirmé : formulation « ALMA vous accompagne sur les machines Wenzel ». Jamais « distributeur ».
 - FAQ de 3 questions (MMT ou CMM, MMT pour petites pièces, contrôle interne par tomographie).
 - Visuel : `/images/machines/wenzel/lh.avif` (photo produit 900 px, déjà sur le site).
@@ -56,9 +57,10 @@ Règle suivie : aucun nouveau design. Les blocs ajoutés reprennent les classes 
 - **Délais d'intervention SAV** et **machines les plus demandées à Marseille** : rien publié, en attente de JB.
 - **Zones industrielles autour de Marseille** : le paragraphe existant « L'industrie à Marseille » (Vitrolles-Marignane, Château-Gombert, Airbus Helicopters, Fos) est conservé tel quel. Il n'a pas été validé par JB (cahier 3.8).
 - **Hors périmètre, à traiter au lot 0** : le `<title>` des articles de blog est encore le slug (« machine mesurer tridimensionnelle neuve comment choisir | Alma Machines-Outils ») ; aucun article de blog n'est dans `sitemap.js` ; la méta globale parle de « 27 marques partenaires en PACA » ; le JSON-LD global limite `areaServed` à 8 départements (sans la Corse) ; la méta de /a-propos annonce « plus de 10 ans d'expertise » (chiffre non sourcé, le kit dit « 15+ ans d'expérience cumulée »).
-- **Repéré au passage** : `/machines-outils/perpignan` a un contenu dans le gabarit mais pas de route (404), alors que le kit la cite parmi les pages villes. Le CTA de /arcane-group dit encore « votre interlocuteur en région PACA ». L'article robotisation contient un tiret demi-cadratin. L'article sur le contrôle dimensionnel d'occasion présente ALMA comme vendeur d'occasion, ce qui contredit la décision du 10/12 (lot 5). Les gammes vides Tôlerie et Menuiserie sont encore dans le footer.
+- **Repéré au passage** : `/machines-outils/perpignan` a un contenu dans le gabarit mais pas de route (404). Vérifié le 10/12 : aucun lien interne ni entrée de sitemap ne pointe vers cette URL, donc rien à retirer. **À l'inverse, le sitemap liste `/machines-outils/cannes` et `/machines-outils/digne-les-bains`, qui répondent 200 avec le titre « Ville non trouvée »** (route déclarée, mais pas de contenu dans le gabarit) : pages vides indexables, à corriger au lot 0 ou 3 (retrait du sitemap + 301, ou contenu). Le CTA de /arcane-group dit encore « votre interlocuteur en région PACA ». L'article robotisation contient un tiret demi-cadratin. L'article sur le contrôle dimensionnel d'occasion présente ALMA comme vendeur d'occasion, ce qui contredit la décision du 10/12 (lot 5). Les gammes vides Tôlerie et Menuiserie sont encore dans le footer.
 
 ## 4. À fournir par JB
+- **[À CONFIRMER] Corse** dans la zone d'intervention : elle est attribuée à ALMA (2A, 2B) sur la carte Arcane et maintenue dans le texte, mais elle ne figure pas dans la formule validée « PACA et Languedoc ».
 - Délais réels d'intervention SAV dans le Sud et organisation des interventions.
 - Effectif Ernault à publier : 7 + 3, ou 10.
 - Machines d'autres marques : jusqu'où Ernault Services intervient-il ? Pour l'instant, le texte invite à envoyer marque, modèle, année, CN et défaut.

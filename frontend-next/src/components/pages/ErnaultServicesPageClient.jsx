@@ -184,13 +184,12 @@ const ErnaultServicesPageClient = () => {
             <h2 className="text-3xl font-bold text-gray-900 mb-4">Machines d'autres marques : que pouvons-nous faire ?</h2>
             <p className="text-gray-700 leading-relaxed mb-4">
               Ernault Services garde de l'histoire d'Ernault un savoir-faire sur ses machines-outils et assure le SAV
-              des centres d'usinage Hartford en France. Ses techniciens interviennent sur les tours, centres d'usinage
-              et scies : maintenance préventive et curative, géométrie, contrôle ballbar, rénovation, déménagement.
+              des centres d'usinage Hartford en France.
             </p>
             <p className="text-gray-700 leading-relaxed">
-              Votre machine n'a pas été achetée chez ALMA ? Envoyez-nous la marque, le modèle, l'année, la commande
-              numérique et le défaut constaté. Nous vous disons rapidement si une intervention est possible et sous
-              quelle forme.
+              Votre machine est d'une autre marque, ou n'a pas été achetée chez ALMA ? Contactez-nous en précisant la
+              marque, le modèle, l'année, la commande numérique et le défaut constaté : nous étudions votre demande au
+              cas par cas.
             </p>
           </div>
         </div>

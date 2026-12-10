@@ -24,8 +24,7 @@ const ZoneInterventionSection = ({ withMap = false }) => (
         <p className="text-lg text-gray-700 mb-8">
           Basés à Marseille, nous intervenons en Provence-Alpes-Côte d'Azur et en Languedoc (Occitanie) :
           Bouches-du-Rhône, Var, Vaucluse, Alpes-Maritimes, Alpes-de-Haute-Provence, Hautes-Alpes, Gard, Hérault et
-          Corse. Partout ailleurs en France, sur demande, avec le réseau Arcane Group et les techniciens d'Ernault
-          Services.
+          Corse. France entière sur demande, avec le réseau Arcane Group et les techniciens d'Ernault Services.
         </p>
         <div className="flex flex-wrap justify-center gap-3">
           {VILLES.map((v) => (
