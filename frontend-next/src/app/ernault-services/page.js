@@ -1,13 +1,24 @@
 export const dynamic = "force-dynamic";
 import ErnaultServicesPageClient from '@/components/pages/ErnaultServicesPageClient';
+import { faqJsonLd } from '@/components/FaqList';
+import { ernaultFaq } from '@/data/services';
+
+const title = 'Ernault Services : SAV machines-outils dans le Sud | ALMA';
+const description =
+  "Ernault Services assure le SAV des machines-outils vendues par ALMA : installation, hotline, réparation, pièces détachées. Intervention en PACA et Occitanie.";
 
 export const metadata = {
-  title: 'Ernault Services : le SAV machines-outils du réseau Arcane Group',
-  description:
-    "Héritier de la maison Ernault (depuis 1892), Ernault Services est le SAV exclusif du réseau Arcane Group : installation, réparation, intervention sur site, options, robotisation et pièces détachées.",
+  title: { absolute: title },
+  description,
   alternates: { canonical: '/ernault-services' },
+  openGraph: { title, description, url: '/ernault-services' },
 };
 
 export default function ErnaultServicesPage() {
-  return <ErnaultServicesPageClient />;
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd(ernaultFaq)) }} />
+      <ErnaultServicesPageClient />
+    </>
+  );
 }

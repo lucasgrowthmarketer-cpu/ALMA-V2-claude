@@ -6,6 +6,9 @@
 export const services = [
   {
     slug: 'installation-intervention',
+    seoTitle: 'Installation et maintenance de machines-outils en PACA | ALMA',
+    seoDescription:
+      "Installation, mise en service et maintenance de machines-outils en PACA et Occitanie : préparation en atelier, intervention sur site, diagnostic et dépannage.",
     menuLabel: 'Installation & intervention',
     title: 'Installation & intervention sur site',
     tagline: "De la réception en atelier à la mise en route sur site, partout en France.",
@@ -152,6 +155,31 @@ export const services = [
         ],
       },
     ],
+  },
+];
+
+// FAQ de la page /ernault-services (affichée sur la page et balisée en FAQPage).
+// Uniquement des faits déjà publiés sur le site ou sourcés dans le cahier SEO.
+export const ernaultFaq = [
+  {
+    q: 'Intervenez-vous en PACA et en Occitanie ?',
+    a: "Oui. ALMA Machines-Outils couvre la région Provence-Alpes-Côte d'Azur, le Gard, l'Hérault et la Corse. Les techniciens itinérants d'Ernault Services interviennent sur site dans tous les départements, y compris en Île-de-France : la couverture est nationale.",
+  },
+  {
+    q: 'Comment joindre la hotline ?',
+    a: "La hotline clients d'Ernault Services est gratuite. Un technicien vous pose des questions, établit un premier diagnostic à distance et résout le problème sans déplacement quand c'est possible. Vous pouvez aussi appeler ALMA au +33 6 03 31 56 88.",
+  },
+  {
+    q: "Intervenez-vous sur une machine qui n'a pas été achetée chez ALMA ?",
+    a: "Ernault Services connaît en détail les machines Ernault et assure le SAV des centres Hartford en France. Pour une autre marque, envoyez-nous la marque, le modèle, l'année, la commande numérique et le défaut constaté : nous vous disons si une intervention est possible.",
+  },
+  {
+    q: 'Pouvez-vous fournir des pièces détachées ?',
+    a: "Oui. Ernault Services gère 100 000 références de pièces détachées, dont 12 000 en stock : pièces hydrauliques, pneumatiques, électroniques, électriques et mécaniques.",
+  },
+  {
+    q: 'Proposez-vous des formations ?',
+    a: "Oui. À l'issue d'une installation ou sur simple demande, une formation est organisée pour la prise en main de la machine et de ses options par vos opérateurs.",
   },
 ];
 
