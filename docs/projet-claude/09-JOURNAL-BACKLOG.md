@@ -10,9 +10,9 @@
 Base : requêtes Search Console à forte impression sur 28 jours (au 24/10) : CMZ, tour CMZ, CMZ machine, tour Geminis, Ernault Services, CMM, usinage CNC machine Marseille.
 1. Pôle CMZ : page marque + fiches tours CMZ (titres, métas, contenu, FAQ, maillage vers l'installation Technidrill).
 2. Tours Geminis : page marque + fiches.
-3. Ernault Services et maintenance : page SAV dédiée (demandes de maintenance, y compris via ChatGPT).
-4. Contenu d'appui : article machines à mesurer tridimensionnelles (CMM), lien vers Wenzel.
-5. Usinage CNC à Marseille : page ville enrichie + maillage avec les installations du 13 (Territoire Métallerie, AMP).
+3. Ernault Services et maintenance : page SAV dédiée (demandes de maintenance, y compris via ChatGPT). **Fait le 10/12 sur `seo/rattrapage-novembre`, à fusionner** (`/ernault-services` enrichie, pas de nouvelle URL).
+4. Contenu d'appui : article machines à mesurer tridimensionnelles (CMM), lien vers Wenzel. **Fait le 10/12 sur `seo/rattrapage-novembre`, à fusionner.**
+5. Usinage CNC à Marseille : page ville enrichie + maillage avec les installations du 13 (Territoire Métallerie, AMP). **Fait le 10/12 sur `seo/rattrapage-novembre`, à fusionner.**
 6. Backlinks constructeurs : envoi des 4 emailings + suivi.
 7. Google Business : optimisation + campagne d'avis.
 8. Reporting fin novembre : comparaison Search Console avant / après sur ces requêtes.
@@ -61,6 +61,7 @@ Objectif d'octobre : solder les chantiers vendus sur la facture de septembre (vo
 - Données des marques Kent, Kasto, Garboli, Zopf, Thoman ? Photo HD récente ? Origine à afficher pour Spaleck ?
 
 ## 3. Journal (du plus récent au plus ancien)
+- **10/12/2026 (rattrapage novembre)** · Branche `seo/rattrapage-novembre`, 5 commits, build OK, non fusionnée : `/ernault-services` enrichie (cahier 3.7, FAQ, effectifs dé-chiffrés), zone « PACA et Languedoc / Occitanie, France entière sur demande » sur /a-propos, /services et /ernault-services avec la carte Arcane, article « Machine à mesurer tridimensionnelle neuve : comment la choisir », `/machines-outils/marseille` enrichie (cahier 3.8), footer (zone, tiret cadratin). Menu Installations du footer : libellés présents, lignes vides du copier-coller dues au menu fermé. Rapport : `docs/seo/rapports/rattrapage-novembre-2026-12-10.md`.
 - **10/12/2026** · Décision : l'occasion n'est pas développée (JB ne met pas son stock en ligne, et ça dessert le « neuf »). `/occasion` devient l'angle reprise de l'ancienne machine lors d'un achat neuf. Arcane : fiche ALMA déjà faite. Posts LinkedIn avec lien CMZ : déjà publiés.
 - **10/12/2026** · Analyse Search Console sur 3 mois (`docs/reporting/2026-12/`) : 4 744 impressions et 35 clics sur les requêtes listées, 1 039 impressions et 31 clics dans les réponses IA de Google. Premiers leviers : méta descriptions propres à chaque page (absentes), pôle CMZ (688 impressions), tournage et décolletage, Ernault Services, tôlerie. Commande `/alma-optim-gsc` créée pour un travail de nuit sur une branche.
 - **24/10/2026** · Pas de retour de JB depuis le 15/10, call prévu lundi 19/10 non tenu. Émission de la facture d'octobre (en retard : due le 5/10) et passage à un fonctionnement par défaut : point mensuel fixe (1er mardi du mois), et sans retour sous 5 jours ouvrés sur une demande, Lucas avance avec l'option par défaut proposée.
