@@ -107,7 +107,9 @@ cd .. && git add -A && git commit -m "..." && git push origin main
 - **Contrôle au build** : `npm run build` lance d'abord `scripts/check-seo.mjs` (title 40 à 65, description 140 à 160, aucun doublon, aucun tiret cadratin ou demi-cadratin dans `src/` et `public/`). S'il échoue, corriger, ne pas le contourner. Seul : `npm run check-seo`.
 - **Nouvelle page** = une entrée dans le registre (sinon pas de méta et pas de sitemap).
 - **Sitemap** : généré depuis le registre. `lastmod` réel dans `src/content/seo/dates.js` : un lot qui modifie une page met sa date à jour. Articles : champs `publishedAt` et `updatedAt` de `blogData.json`.
-- **Blog** : lu côté serveur (`src/lib/blog.js`), HTML complet. `updatedAt` facultatif affiche « Mis à jour le ».
+- **Blog** : lu côté serveur (`src/lib/blog.js`), HTML complet. `publishedAt` seulement si la date est vérifiable (sinon « Publié le » et `datePublished` sont omis) ; `updatedAt` = date réelle de la dernière modification, affichée « Mis à jour le ». Jamais de date inventée.
+- **Redirections** : les nouvelles se déclarent avec `statusCode: 301` (`permanent: true` donne une 308).
+- **Une machine dans deux gammes** = une seule fiche, `categories: ["Usinage", "Chaudronnerie"]`, listée dans les deux gammes de `categories.json` avec le même slug. Ne plus créer de fiche suffixée par gamme.
 - **JSON-LD** : un seul Organization + LocalBusiness (`@id` `https://www.alma-machines-outils.fr/#organisation`, `src/content/seo/site.js`), référencé par `ORG_REF`. Fiches : Product sans `offers`. Fil d'Ariane : `<FilAriane items={[...]} />` (`visible={false}` si la page a déjà le sien).
 - **IndexNow** : clé `public/6dff08f33f889682792384e372291f06.txt`. Après déploiement uniquement : `npm run indexnow -- /chemin1 /chemin2` ou `npm run indexnow -- --depuis AAAA-MM-JJ` (ajouter `--simulation` pour voir la liste). 200 ou 202 = reçu, pas indexé.
 - `/llms.txt` est servi par `src/app/llms.txt/route.js` (plus de fichier dans `public/`).
