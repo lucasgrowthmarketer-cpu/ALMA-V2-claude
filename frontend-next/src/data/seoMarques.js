@@ -639,6 +639,113 @@ export const seoMarques = {
       FAQ_SAV('Tyro'),
     ],
   },
+
+  // Extension D11 du 11/12 : Hartford (compacts LG et 5A, grandes capacités et portiques).
+  hartford: {
+    title: "Centres d'usinage Hartford : compacts LG, 5A et portiques | ALMA",
+    description:
+      "Centres d'usinage Hartford LG et 5A, centre HCMC et portiques HSA, SW et HSA-EA. SAV Ernault Services, exclusif Hartford en France. PACA et Occitanie.",
+    h1: "Centres d'usinage Hartford : du centre compact au portique",
+    intro:
+      "Hartford est un constructeur taïwanais de centres d'usinage, des modèles compacts aux portiques de grande capacité. ALMA vous accompagne du choix de la machine à sa mise en service, avec le SAV Ernault Services.",
+    sections: [
+      {
+        titre: 'Les séries et leurs usages',
+        intro:
+          "Deux centres compacts, le LG et le 5A, pour la plupart des ateliers. Pour les grandes pièces, un centre à fort enlèvement de copeaux et trois portiques.",
+        sousSections: [
+          {
+            titre: 'Hartford LG : centre compact 3 ou 4 axes',
+            slug: 'hartford-lg',
+            capacite: true,
+            texte:
+              "Un centre d'usinage agile, à la structure rigide, dans un encombrement maîtrisé. Pour la mécanique générale, la sous-traitance et les pièces unitaires ou en petites séries.",
+          },
+          {
+            titre: 'Hartford 5A : centre compact 5 axes',
+            slug: 'hartford-5a',
+            capacite: true,
+            texte:
+              "Pour les pièces complexes usinées en un seul serrage, avec des temps de cycle réduits. Mécanique de précision, aéronautique, médical, pièces techniques à forte valeur ajoutée.",
+          },
+          {
+            titre: 'Hartford HCMC : grande capacité, fort enlèvement de copeaux',
+            slug: 'hartford-hcmc',
+            capacite: true,
+            texte:
+              "Pour les efforts de coupe importants et les cadences élevées, avec une stabilité mécanique renforcée : mécanique lourde, équipement industriel, énergie.",
+          },
+          {
+            titre: "Hartford HSA : portique d'usinage agile",
+            slug: 'hartford-hsa',
+            capacite: true,
+            texte:
+              "Un portique de grandes dimensions qui garde une bonne dynamique, pour les pièces volumineuses : mécanique lourde, structures, énergie, industries de process.",
+          },
+          {
+            titre: 'Hartford SW : portique à fort enlèvement de copeaux',
+            slug: 'hartford-sw',
+            capacite: true,
+            texte:
+              "Pour le fraisage intensif de pièces lourdes et massives, avec une bonne tenue géométrique sous de fortes contraintes.",
+          },
+          {
+            titre: "Hartford HSA-EA : portique d'usinage 5 axes",
+            slug: 'hartford-hsa-ea',
+            capacite: true,
+            texte:
+              "L'usinage complet de pièces complexes et volumineuses en un nombre réduit de montages : aéronautique, énergie, mécanique lourde de précision.",
+          },
+        ],
+      },
+      {
+        titre: 'Pour quels ateliers',
+        liste: [
+          "La mécanique générale et la sous-traitance qui veulent un centre d'usinage polyvalent dans un encombrement maîtrisé (LG).",
+          'La mécanique de précision, l\'aéronautique et le médical, pour des pièces complexes en un seul serrage (5A).',
+          'La mécanique lourde, l\'énergie et la fabrication de structures, pour les pièces lourdes et volumineuses (HCMC et portiques).',
+        ],
+      },
+      {
+        titre: 'Un centre Hartford LG1000 dans le Var (83)',
+        installation: 'var-centre-usinage-hartford-lg1000',
+        paragraphes: [
+          "Un fabricant de pompes et d'actionneurs pour la pétrochimie, dans le Var (83), travaillait déjà depuis des années avec Ernault Services pour la maintenance de son centre d'usinage horizontal. Pour sa nouvelle machine, ALMA a proposé un centre Hartford LG1000 : la confiance déjà construite avec le SAV du réseau Arcane Group a fait pencher la balance.",
+        ],
+      },
+      {
+        titre: 'SAV Hartford et reprise',
+        apresCatalogue: true,
+        paragraphes: [
+          "Ernault Services est le SAV exclusif en France des centres d'usinage Hartford depuis septembre 2010 (source : ernault.com). C'est aussi le SAV exclusif du réseau Arcane Group dont ALMA est membre : hotline, intervention sur site, réparation et pièces détachées, en Provence-Alpes-Côte d'Azur, en Occitanie et en Corse, et partout en France sur demande.",
+          "Vous remplacez une machine ? Nous étudions la reprise de l'ancienne lors de l'achat de la neuve. ALMA ne vend pas de machines d'occasion. Des solutions de financement sont aussi possibles.",
+        ],
+        liens: [
+          { href: '/ernault-services', label: 'Le SAV Ernault Services en détail' },
+          { href: '/occasion', label: 'Demander une étude de reprise' },
+          { href: '/services/financement', label: 'Financement' },
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Quel centre d'usinage Hartford pour un petit atelier ?",
+        a: "Le Hartford LG, centre 3 ou 4 axes agile : table jusqu'à 1 600 x 700 mm et charge jusqu'à 1 000 kg, dans un encombrement maîtrisé. Pour des pièces complexes en un seul serrage, le 5A. Le choix s'affine selon vos pièces : envoyez-nous un plan.",
+      },
+      {
+        q: 'Hartford LG ou Hartford 5A ?',
+        a: "Le LG usine en 3 ou 4 axes sur une table jusqu'à 1 600 x 700 mm : c'est le centre polyvalent de la mécanique générale. Le 5A usine en 5 axes, sur un plateau jusqu'à 800 mm de diamètre et 850 kg, pour des pièces complexes en un seul serrage.",
+      },
+      {
+        q: "Portique ou centre d'usinage ?",
+        a: "Les centres LG, 5A et HCMC couvrent les pièces jusqu'à 2 250 x 1 200 mm de table et 3 000 kg (HCMC). Les portiques prennent le relais pour les pièces très grandes ou très lourdes : jusqu'à 8 000 x 3 000 mm et 30 000 kg sur les HSA et HSA-EA.",
+      },
+      {
+        q: 'Qui assure le SAV Hartford dans le Sud ?',
+        a: "Ernault Services, SAV exclusif en France des centres Hartford depuis septembre 2010, et SAV exclusif du réseau Arcane Group dont ALMA est membre. Il intervient en Provence-Alpes-Côte d'Azur, en Occitanie et en Corse, et partout en France sur demande.",
+      },
+    ],
+  },
 };
 
 export const getSeoMarque = (slug) => seoMarques[slug] || null;
