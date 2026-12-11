@@ -24,7 +24,7 @@ Objectif d'octobre : solder les chantiers vendus sur la facture de septembre (vo
 ### Cahier SEO 2026-12 · avancement des lots
 | Lot | Statut |
 |---|---|
-| 0 · Technique | **Fait le 11/12 sur `seo/lot-0-technique`, à relire et fusionner** (rapport `docs/seo/rapports/lot-0-2026-12-11.md`) |
+| 0 · Technique | **Fait et fusionné le 11/12** (`e22fdf5`, rapport `docs/seo/rapports/lot-0-2026-12-11.md`) |
 | 1 à 5 | à faire (`/alma-lot 1` ensuite) |
 
 ### Décembre 2026 · retours de Lucas après vérification locale (10/12)
@@ -154,6 +154,7 @@ Objectif d'octobre : solder les chantiers vendus sur la facture de septembre (vo
 - Données des marques Kent, Kasto, Garboli, Zopf, Thoman ? Photo HD récente ? Origine à afficher pour Spaleck ?
 
 ## 3. Journal (du plus récent au plus ancien)
+- **11/12/2026 (fusion lot 0)** · `seo/lot-0-technique` fusionnée dans `main` (`e22fdf5`) après validation de Lucas. En ligne vérifié : clé IndexNow 200, 301 des fiches suffixées et de Cannes / Digne, sitemap 220 URL, nouveaux titles, dates du blog. Reste à faire par Lucas : `npm run indexnow -- --depuis 2026-12-11` + les 14 anciennes adresses, renvoi du sitemap dans Search Console et Bing.
 - **11/12/2026 (lot 0, corrections avant fusion)** · Sur `seo/lot-0-technique`, après relecture de Lucas : dates de publication non vérifiables retirées de 10 articles (dates du 15/01 au 25/02 présentes dès le premier commit, Spaleck contredit par git), remplacées par la date réelle de dernière modification ; seul l'article CMM garde « Publié le 10/12/2026 ». 12 fiches en double (9 Thiel `-chaudronnerie`, 3 Cincinnati `-usinage`) fusionnées dans la fiche sans suffixe, visibles dans les deux gammes, 301 dans `next.config.js` ; compteurs Thiel, Cincinnati et Spaleck corrigés. 301 Cannes → Nice, Digne → Aix-en-Provence. `sameAs` Arcane ajouté. Sitemap : 220 URL. Toujours non fusionnée.
 - **11/12/2026 (lot 0 SEO technique)** · Branche `seo/lot-0-technique`, 4 commits, build vert, **non fusionnée**. Blog rendu côté serveur (11 articles dans le sitemap, auteur et dates visibles, BlogPosting, 404 propre), registre SEO `src/content/seo/` (236 titles et descriptions uniques, générées depuis les données pour marques et fiches), contrôle `scripts/check-seo.mjs` avant chaque build, JSON-LD Organization + LocalBusiness global, fiches sans `offers` InStock, fil d'Ariane + BreadcrumbList partout, nombre de marques calculé, désambiguïsation accueil et /a-propos, coquilles (Spaleck Y, « CMZneuves ») et 57 lignes de tirets cadratins, IndexNow (clé + `npm run indexnow`). Cannes et Digne (« Ville non trouvée ») passées en noindex. Points à trancher : 301 Cannes / Digne, canonical des 12 fiches en double, coquilles des types machines, vocabulaire d'occasion des descriptions de marques, ancienneté affichée (10, 15 ou 20 ans). Rapport : `docs/seo/rapports/lot-0-2026-12-11.md` (+ annexe des métas).
 - **10/12/2026 (fusion D10)** · `seo/d10-photos` fusionnée dans `main` (`68c8f4e`) après vérification locale de Lucas. Backlog D12 à D17 ajouté (retours de Lucas : alignement du bloc accessibles de l'accueil, logos Axile et Logitower, aération de l'article CMM, lien et compteur du filtre accessibles, liens sortants partenaires, accès aux pages Services depuis le header).
