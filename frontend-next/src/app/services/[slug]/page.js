@@ -2,6 +2,9 @@ export const dynamic = "force-dynamic";
 import { notFound } from 'next/navigation';
 import { services, getService } from '@/data/services';
 import ServiceDetailPageClient from '@/components/pages/ServiceDetailPageClient';
+import FilAriane from '@/components/FilAriane';
+import { metaPour } from '@/lib/seo';
+import { ORG_REF } from '@/content/seo/site';
 
 export function generateStaticParams() {
   return services.map((s) => ({ slug: s.slug }));
@@ -11,11 +14,7 @@ export async function generateMetadata({ params: p }) {
   const params = await p;
   const service = getService(params.slug);
   if (!service) return {};
-  return {
-    title: service.seoTitle ? { absolute: service.seoTitle } : `${service.title} | Services ALMA`,
-    description: service.seoDescription || service.excerpt,
-    alternates: { canonical: `/services/${service.slug}` },
-  };
+  return metaPour(`/services/${service.slug}`, { image: service.heroImage });
 }
 
 export default async function ServiceDetailPage({ params: p }) {
@@ -28,14 +27,17 @@ export default async function ServiceDetailPage({ params: p }) {
     "@type": "Service",
     "name": service.title,
     "description": service.excerpt,
-    "provider": { "@type": "Organization", "name": "Ernault Services", "parentOrganization": "Arcane Group" },
+    "provider": [
+      ORG_REF,
+      { "@type": "Organization", "name": "Ernault Services", "memberOf": { "@type": "Organization", "name": "Arcane Group" } },
+    ],
     "areaServed": "FR",
-    "brand": { "@type": "Brand", "name": "Alma Machines-Outils" },
   };
 
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <FilAriane items={[{ nom: 'Services', href: '/services' }, { nom: service.title, href: `/services/${service.slug}` }]} />
       <ServiceDetailPageClient service={service} />
     </>
   );

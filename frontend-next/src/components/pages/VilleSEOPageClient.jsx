@@ -6,6 +6,10 @@ import { Button } from '@/components/ui/button';
 import { siteConfig, brandsData } from '@/data/machinesData';
 import { installations, lieuInstallation } from '@/data/installations';
 import FaqList from '@/components/FaqList';
+import brandsSimple from '@/data/brands_simple.json';
+
+// Nombre de marques calculé depuis les données (jamais écrit en dur).
+const NB_MARQUES = brandsSimple.length;
 
 
 const cities = {
@@ -16,11 +20,7 @@ const cities = {
     industries: ['Aéronautique (Airbus Helicopters)', 'Construction navale', 'Pétrochimie (Fos-sur-Mer)', 'Mécanique de précision', 'Métallurgie'],
     proximite: 'Siège social Alma : 6 Rue d\'Oran, 13005 Marseille',
     // Champs optionnels du gabarit ville (affichés seulement s'ils existent)
-    seo: {
-      title: 'Machines-outils à Marseille : usinage CNC, tôlerie, SAV | ALMA',
-      description:
-        "ALMA Machines-Outils, à Marseille : machines-outils neuves en direct constructeur pour les ateliers des Bouches-du-Rhône. Usinage, tôlerie, installation et SAV.",
-    },
+    // Title et méta description : src/content/seo/pages.js (villes)
     h1: 'Machines-outils neuves à Marseille et dans les Bouches-du-Rhône',
     intro:
       "ALMA Machines-Outils est installée au 6 rue d'Oran, dans le 5e arrondissement de Marseille. Nous accompagnons les ateliers des Bouches-du-Rhône dans l'achat de machines-outils neuves, en direct constructeur, de l'audit du besoin à la mise en production.",
@@ -47,7 +47,7 @@ const cities = {
       },
       {
         q: 'Quelles machines pouvez-vous proposer à un atelier marseillais ?',
-        a: "Plus de 160 machines de 28 marques sont présentées sur notre site, en usinage (tournage, fraisage, rectification, électroérosion, marquage laser, contrôle dimensionnel) et en chaudronnerie (cisaillage, pliage, découpe laser, plasma et jet d'eau, poinçonnage, stockage).",
+        a: `Plus de 160 machines de ${NB_MARQUES} marques sont présentées sur notre site, en usinage (tournage, fraisage, rectification, électroérosion, marquage laser, contrôle dimensionnel) et en chaudronnerie (cisaillage, pliage, découpe laser, plasma et jet d'eau, poinçonnage, stockage).`,
       },
       {
         q: "Qui assure le SAV après l'installation ?",
@@ -280,7 +280,7 @@ const VilleSEOPageClient = ({ ville }) => {
 
               <Card className="bg-gray-900 text-white">
                 <CardContent className="p-6">
-                  <h3 className="font-bold text-lg mb-3">28 marques partenaires</h3>
+                  <h3 className="font-bold text-lg mb-3">{NB_MARQUES} marques partenaires</h3>
                   <p className="text-gray-400 text-sm mb-4">
                     CMZ, Hartford, Haco, Danobat, Soraluce, RoboJob et plus encore.
                   </p>

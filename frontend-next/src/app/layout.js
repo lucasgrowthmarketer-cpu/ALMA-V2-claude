@@ -3,29 +3,21 @@ import Script from 'next/script';
 import HeaderWrapper from '@/components/pages/HeaderWrapper';
 import FooterWrapper from '@/components/pages/FooterWrapper';
 import SiteCursor from '@/components/SiteCursor';
+import brandsSimple from '@/data/brands_simple.json';
+import { organisationJsonLd, BASE_URL, SITE_NAME } from '@/content/seo/site';
+
+// Chaque page définit ses propres title, description et canonical (src/lib/seo.js).
 export const metadata = {
-  metadataBase: new URL('https://www.alma-machines-outils.fr'),
+  metadataBase: new URL(BASE_URL),
   title: {
-    default: 'Alma Machines-Outils | Machines industrielles neuves en PACA',
-    template: '%s | Alma Machines-Outils',
+    default: 'Machines-outils neuves à Marseille, PACA et Occitanie | ALMA',
+    template: '%s | ALMA',
   },
-  description: 'Machines-outils industrielles neuves. 27 marques partenaires en PACA.',
-  openGraph: { type: 'website', locale: 'fr_FR', siteName: 'Alma Machines-Outils' },
+  openGraph: { type: 'website', locale: 'fr_FR', siteName: SITE_NAME },
   robots: { index: true, follow: true },
 };
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": ["Organization", "LocalBusiness"],
-  "name": "Alma Machines-Outils",
-  "url": "https://www.alma-machines-outils.fr",
-  "logo": "https://www.alma-machines-outils.fr/images/alma-logo.png",
-  "description": "Revendeur de machines-outils industrielles neuves en region PACA. 28 constructeurs partenaires.",
-  "address": { "@type": "PostalAddress", "streetAddress": "6 Rue d Oran", "addressLocality": "Marseille", "postalCode": "13005", "addressCountry": "FR" },
-  "telephone": "+33603315688",
-  "email": "jean-baptiste@alma-machines-outils.fr",
-  "areaServed": ["FR-04","FR-05","FR-06","FR-13","FR-30","FR-34","FR-83","FR-84"],
-  "sameAs": ["https://www.linkedin.com/company/alma-machines-outils"]
-};
+// Bloc Organization + LocalBusiness global (@id stable, référencé par les autres pages).
+const jsonLd = organisationJsonLd({ nbMarques: brandsSimple.length });
 export default function RootLayout({ children }) {
   return (
     <html lang="fr">

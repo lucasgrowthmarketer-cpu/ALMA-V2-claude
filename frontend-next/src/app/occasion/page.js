@@ -1,4 +1,15 @@
 export const dynamic = "force-dynamic";
 import OccasionPageClient from '@/components/pages/OccasionPageClient';
-export const metadata = { title: "Machines d'occasion", description: "Machines-outils d'occasion révisées disponibles chez Alma en PACA.", alternates: { canonical: '/occasion' } };
-export default function OccasionPage() { return <OccasionPageClient />; }
+import FilAriane from '@/components/FilAriane';
+import { metaPour } from '@/lib/seo';
+
+export const metadata = metaPour('/occasion');
+
+export default function OccasionPage() {
+  return (
+    <>
+      <FilAriane items={[{ nom: "Reprise de votre machine", href: '/occasion' }]} />
+      <OccasionPageClient />
+    </>
+  );
+}

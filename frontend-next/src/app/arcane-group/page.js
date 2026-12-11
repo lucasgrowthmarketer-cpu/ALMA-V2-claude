@@ -1,4 +1,15 @@
 export const dynamic = "force-dynamic";
 import ArcaneGroupClient from '@/components/pages/ArcaneGroupClient';
-export const metadata = { title: 'Arcane Group — Réseau national machines-outils', description: "Alma est membre d'Arcane Group, réseau national de vente de machines-outils.", alternates: { canonical: '/arcane-group' } };
-export default function ArcaneGroupPage() { return <ArcaneGroupClient />; }
+import FilAriane from '@/components/FilAriane';
+import { metaPour } from '@/lib/seo';
+
+export const metadata = metaPour('/arcane-group');
+
+export default function ArcaneGroupPage() {
+  return (
+    <>
+      <FilAriane items={[{ nom: "Arcane Group", href: '/arcane-group' }]} />
+      <ArcaneGroupClient />
+    </>
+  );
+}
