@@ -402,3 +402,21 @@ select {
 }
 
 
+
+/* Corps des articles du blog (D14). Le plugin typography n'est pas installé : les classes
+   prose-* du gabarit sont sans effet, ces règles donnent l'espacement prévu. */
+@layer components {
+  .article-contenu > :first-child { @apply mt-0; }
+  .article-contenu h2 { @apply text-2xl md:text-3xl font-bold text-gray-900 mt-14 mb-6 pb-4 border-b border-gray-200; }
+  .article-contenu h3 { @apply text-xl font-bold text-gray-900 mt-10 mb-4; }
+  .article-contenu p { @apply text-lg text-gray-700 leading-relaxed mb-6; }
+  .article-contenu ul { @apply list-disc pl-6 my-6 space-y-3; }
+  .article-contenu ol { @apply list-decimal pl-6 my-6 space-y-3; }
+  .article-contenu li { @apply text-lg text-gray-700 leading-relaxed pl-1; }
+  .article-contenu li > p { @apply mb-0; }
+  .article-contenu blockquote { @apply border-l-4 border-[#ef6110] bg-orange-50 py-5 px-6 my-10 italic text-gray-700; }
+  .article-contenu blockquote p { @apply mb-0; }
+  .article-contenu a { @apply text-[#ef6110] hover:underline; }
+  .article-contenu strong { @apply font-semibold text-gray-900; }
+  .article-contenu em { @apply italic; }
+}
