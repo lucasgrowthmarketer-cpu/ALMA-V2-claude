@@ -212,6 +212,11 @@ export const installations = {
 
 // Articles du blog : title proche du vrai titre (raccourci s'il dépasse 65 caractères), description propre.
 export const articles = {
+  'machines-outils-accessibles-equiper-atelier-sans-surinvestir': {
+    title: 'Machines-outils accessibles : équiper un atelier sans surinvestir',
+    description:
+      "Perçage Akira Seiki, tournage ZMM et XYZ, scies Everising, IMET et Tyro : des machines-outils accessibles pour équiper un atelier, avec le même SAV Ernault.",
+  },
   'machine-mesurer-tridimensionnelle-neuve-comment-choisir': {
     title: 'Machine à mesurer tridimensionnelle neuve : comment la choisir',
     description:
