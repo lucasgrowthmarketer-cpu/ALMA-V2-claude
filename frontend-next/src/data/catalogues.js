@@ -1,4 +1,8 @@
 import brandsSimple from './brands_simple.json';
+import { nbMachines, compteGamme } from './compteurs';
+
+const USINAGE = compteGamme('usinage');
+const CHAUDRONNERIE = compteGamme('chaudronnerie');
 
 // Slugs des marques disposant d'un catalogue PDF (fichiers dans /public/catalogues/).
 // Les marques absentes de cette liste n'ont pas (encore) de catalogue et n'afficheront
@@ -16,7 +20,7 @@ export const plaquettes = [
     title: 'Catalogue Général Alma',
     category: 'Général',
     description:
-      `L'ensemble de notre offre de machines-outils industrielles neuves : ${brandsSimple.length} constructeurs partenaires et plus de 160 machines couvrant l'usinage et la chaudronnerie.`,
+      `L'ensemble de notre offre de machines-outils industrielles neuves : ${brandsSimple.length} constructeurs partenaires et ${nbMachines} machines couvrant l'usinage et la chaudronnerie.`,
     file: '/catalogues/plaquette-alma-generale.pdf',
     color: 'from-gray-800 to-gray-900',
   },
@@ -25,7 +29,7 @@ export const plaquettes = [
     title: 'Programme de vente 2026 · Usinage',
     category: 'Usinage',
     description:
-      "21 marques partenaires, 96 machines : tournage, fraisage, rectification, électroérosion, marquage laser, robotisation et contrôle dimensionnel.",
+      `${USINAGE.marques} marques partenaires, ${USINAGE.machines} machines : tournage, fraisage, rectification, électroérosion, marquage laser, robotisation et contrôle dimensionnel.`,
     file: '/catalogues/plaquette-alma-usinage.pdf',
     color: 'from-[#ef6110] to-[#d45510]',
   },
@@ -34,7 +38,7 @@ export const plaquettes = [
     title: 'Programme de vente 2026 · Chaudronnerie',
     category: 'Chaudronnerie',
     description:
-      "12 marques partenaires, 65 machines : cisaillage, pliage, découpe laser, plasma et jet d'eau, roulage, poinçonnage, débit et stockage.",
+      `${CHAUDRONNERIE.marques} marques partenaires, ${CHAUDRONNERIE.machines} machines : cisaillage, pliage, découpe laser, plasma et jet d'eau, roulage, poinçonnage, débit et stockage.`,
     file: '/catalogues/plaquette-alma-chaudronnerie.pdf',
     color: 'from-blue-900 to-blue-950',
   },

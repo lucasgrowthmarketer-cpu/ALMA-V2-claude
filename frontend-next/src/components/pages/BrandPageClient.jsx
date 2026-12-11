@@ -14,34 +14,47 @@ import FaqList from '@/components/FaqList';
 import { getSeoMarque } from '@/data/seoMarques';
 import { installations, lieuInstallation } from '@/data/installations';
 
-// Une section de contenu refondu (cahier SEO) : titre, intro, sous-sections, liste, paragraphes, lien.
+// Une section de contenu refondu (cahier SEO) : titre, intro, sous-sections, liste, paragraphes, liens.
+// Sous-section : capacite: true affiche la capacité de la fiche mot pour mot (D11) ; sans slug, pas de lien.
 const SeoSection = ({ sec, first }) => (
   <div className={first ? '' : 'mt-16'}>
     <h2 className="text-3xl font-bold text-gray-900 mb-6 border-b border-gray-200 pb-4">{sec.titre}</h2>
     {sec.intro && <p className="text-gray-700 leading-relaxed mb-6">{sec.intro}</p>}
-    {sec.sousSections?.map((ss) => (
-      <div key={ss.titre} className="mt-8">
-        <h3 className="text-xl font-bold text-gray-900 mb-3">
-          <Link href={'/machine/' + ss.slug} className="hover:text-[#ef6110] transition-colors">{ss.titre}</Link>
-        </h3>
-        <p className="text-gray-700 leading-relaxed mb-4">{ss.texte}</p>
-        {ss.specs && (
-          <table className="w-full text-sm mb-4">
-            <tbody>
-              {ss.specs.map(([label, value]) => (
-                <tr key={label} className="border-b border-gray-100">
-                  <th scope="row" className="py-2 pr-4 text-left font-semibold text-gray-900">{label}</th>
-                  <td className="py-2 text-gray-700">{value}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        )}
-        <Link href={'/machine/' + ss.slug} className="text-[#ef6110] hover:underline text-sm font-semibold">
-          Voir la fiche →
-        </Link>
-      </div>
-    ))}
+    {sec.sousSections?.map((ss) => {
+      const capacite = ss.capacite && ss.slug ? machinesData.find((m) => m.slug === ss.slug)?.capacite : null;
+      return (
+        <div key={ss.titre} className="mt-8">
+          <h3 className="text-xl font-bold text-gray-900 mb-3">
+            {ss.slug ? (
+              <Link href={'/machine/' + ss.slug} className="hover:text-[#ef6110] transition-colors">{ss.titre}</Link>
+            ) : ss.titre}
+          </h3>
+          <p className="text-gray-700 leading-relaxed mb-4">{ss.texte}</p>
+          {capacite && (
+            <p className="text-sm text-gray-700 mb-4">
+              <span className="font-semibold text-gray-900">Capacité : </span>{capacite}
+            </p>
+          )}
+          {ss.specs && (
+            <table className="w-full text-sm mb-4">
+              <tbody>
+                {ss.specs.map(([label, value]) => (
+                  <tr key={label} className="border-b border-gray-100">
+                    <th scope="row" className="py-2 pr-4 text-left font-semibold text-gray-900">{label}</th>
+                    <td className="py-2 text-gray-700">{value}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          )}
+          {ss.slug && (
+            <Link href={'/machine/' + ss.slug} className="text-[#ef6110] hover:underline text-sm font-semibold">
+              Voir la fiche →
+            </Link>
+          )}
+        </div>
+      );
+    })}
     {sec.liste && (
       <ul className="space-y-3">
         {sec.liste.map((item) => (
@@ -55,15 +68,18 @@ const SeoSection = ({ sec, first }) => (
     {sec.paragraphes?.map((p) => (
       <p key={p} className="text-gray-700 leading-relaxed mb-4">{p}</p>
     ))}
-    {sec.lien && (
-      <Link href={sec.lien.href} className="text-[#ef6110] hover:underline text-sm font-semibold">
-        {sec.lien.label} →
-      </Link>
+    {[sec.lien, ...(sec.liens || [])].filter(Boolean).length > 0 && (
+      <div className="flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-6">
+        {[sec.lien, ...(sec.liens || [])].filter(Boolean).map((l) => (
+          <Link key={l.href} href={l.href} className="text-[#ef6110] hover:underline text-sm font-semibold">
+            {l.label} →
+          </Link>
+        ))}
+      </div>
     )}
   </div>
 );
 
-// descriptionInitiale : fiche de brandDescriptions.json lue par la page serveur (HTML complet sans JavaScript).
 const BrandPage = ({ brandSlug, descriptionInitiale = null }) => {
   // brandSlug from props
   const brandInfo = brandsSimple.find(b => b.slug === brandSlug);

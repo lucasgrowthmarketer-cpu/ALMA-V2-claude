@@ -1,6 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, MapPin } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
 import { mainCategories, accessibleMachines } from '@/data/machinesData';
@@ -11,12 +11,15 @@ import { images } from '@/data/images';
 import BrandLogo from '@/components/BrandLogo';
 import ReviewCards from '@/components/ReviewCards';
 import { DESAMBIGUISATION } from '@/content/seo/site';
+import { installations, lieuInstallation } from '@/data/installations';
+import { accueilIntro, accueilSav, accueilReprise, accueilFaq } from '@/data/accueil';
+import FaqList from '@/components/FaqList';
 
 import { FadeIn } from '@/hooks/useScrollAnimation';
 
 
-// nbMarques : calculé par la page serveur depuis brands_simple.json (jamais écrit en dur).
-const HomeClient = ({ nbMarques }) => {
+// nbMarques et nbMachines : calculés par la page serveur depuis les données (jamais écrits en dur).
+const HomeClient = ({ nbMarques, nbMachines }) => {
   const featuredBrands = brandsSimple.slice(0, 8);
   const homeAccessibles = HOME_ACCESSIBLE_SLUGS
     .map((slug) => accessibleMachines.find((m) => m.slug === slug))
@@ -42,10 +45,12 @@ const HomeClient = ({ nbMarques }) => {
         {/* Hero Content */}
         <div className="relative h-full flex items-center justify-center text-center px-4 sm:px-6">
           <div className="max-w-5xl mx-auto">
-            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold text-white mb-4 sm:mb-6 leading-tight">
-              L'Excellence Industrielle
-              <br />
-              <span className="text-[#ef6110]">à Portée de Main</span>
+            <p className="text-sm sm:text-base font-semibold uppercase tracking-wide text-[#ef6110] mb-3 sm:mb-4">
+              L'Excellence Industrielle à Portée de Main
+            </p>
+            {/* H1 du cahier SEO 3.1 */}
+            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-4 sm:mb-6 leading-tight">
+              Machines-outils industrielles neuves à Marseille, en PACA et en Occitanie
             </h1>
             <p className="text-base sm:text-lg md:text-xl lg:text-2xl text-gray-200 mb-8 sm:mb-12 max-w-3xl mx-auto leading-relaxed px-4">
               Machines-outils industrielles de qualité supérieure.
@@ -83,12 +88,23 @@ const HomeClient = ({ nbMarques }) => {
           {/* Section intro */}
           <FadeIn>
           <div className="text-center mb-10 sm:mb-16">
+            <p className="text-sm font-semibold uppercase tracking-wide text-[#ef6110] mb-2">Notre expertise</p>
             <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-3 sm:mb-4">
-              Notre Expertise
+              Nos gammes
             </h2>
             <p className="text-base sm:text-lg lg:text-xl text-gray-600 max-w-2xl mx-auto px-4">
               Des solutions complètes pour tous vos besoins en machines industrielles
             </p>
+            <div className="max-w-3xl mx-auto mt-6 space-y-4 text-left sm:text-center text-gray-700 leading-relaxed px-4">
+              {accueilIntro.map((p) => <p key={p}>{p}</p>)}
+              <p>
+                Notre bureau est à{' '}
+                <Link href="/machines-outils/marseille" className="text-[#ef6110] font-semibold hover:underline">Marseille</Link>.
+                Les catalogues des constructeurs sont sur la page{' '}
+                <Link href="/brochures" className="text-[#ef6110] font-semibold hover:underline">Brochures</Link>, et notre marque la plus demandée,{' '}
+                <Link href="/marque/cmz" className="text-[#ef6110] font-semibold hover:underline">CMZ</Link>, a sa page dédiée aux tours CNC.
+              </p>
+            </div>
           </div>
           </FadeIn>
 
@@ -222,7 +238,7 @@ const HomeClient = ({ nbMarques }) => {
                 </p>
               </div>
               <div className="text-center">
-                <div className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#ef6110] mb-2 sm:mb-4">150+</div>
+                <div className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#ef6110] mb-2 sm:mb-4">{nbMachines}</div>
                 <h3 className="text-base sm:text-lg lg:text-xl font-bold text-gray-900 mb-1 sm:mb-2">Machines</h3>
                 <p className="text-xs sm:text-sm lg:text-base text-gray-600 hidden sm:block">
                   Un large choix pour tous vos besoins
@@ -256,8 +272,9 @@ const HomeClient = ({ nbMarques }) => {
         <div className="container mx-auto px-4 sm:px-6">
           <FadeIn>
           <div className="text-center mb-8 sm:mb-12 max-w-3xl mx-auto">
+            <p className="text-sm font-semibold uppercase tracking-wide text-[#ef6110] mb-2">Machines accessibles, livrées rapidement</p>
             <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-3 sm:mb-4">
-              Machines accessibles, livrées rapidement
+              Équiper un petit atelier
             </h2>
             <p className="text-base sm:text-lg text-gray-600">
               Réintégrer des opérations sous-traitées, libérer une grosse machine des petites séries : des machines
@@ -272,20 +289,84 @@ const HomeClient = ({ nbMarques }) => {
               </FadeIn>
             ))}
           </div>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mt-10 sm:mt-12">
-            <Link href="/contact">
+          {/* D12 : liens en inline-flex de même hauteur que le bouton, pour un alignement exact */}
+          <div className="flex flex-col sm:flex-row gap-4 sm:gap-8 justify-center items-center mt-10 sm:mt-12">
+            <Link href="/contact" className="inline-flex">
               <Button size="lg" className="bg-[#ef6110] hover:bg-[#d45510] text-white font-semibold rounded-full shadow-xl">
                 Demander une sélection adaptée à votre budget
                 <ArrowRight className="ml-2" size={18} />
               </Button>
             </Link>
-            <Link href="/gamme/usinage#machines-accessibles" className="text-[#ef6110] font-semibold hover:underline">
+            <Link href="/gamme/usinage#machines-accessibles" className="inline-flex items-center h-10 text-[#ef6110] font-semibold hover:underline">
               Toutes les machines accessibles
             </Link>
           </div>
         </div>
       </section>
       )}
+
+      {/* Installations récentes (cahier SEO 3.1) */}
+      <section className="py-12 sm:py-16 lg:py-20 bg-gray-50">
+        <div className="container mx-auto px-4 sm:px-6">
+          <FadeIn>
+          <div className="text-center mb-8 sm:mb-12 max-w-3xl mx-auto">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-3 sm:mb-4">
+              Installations récentes chez nos clients
+            </h2>
+            <p className="text-base sm:text-lg text-gray-600">
+              Le besoin de départ, la machine choisie, la mise en service : des projets livrés dans le Sud.
+            </p>
+          </div>
+          </FadeIn>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
+            {installations.slice(0, 5).map((inst) => {
+              const photo = inst.photos?.[0];
+              return (
+                <Link key={inst.slug} href={'/installations/' + inst.slug} className="group block bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow">
+                  {photo && (
+                    <div className="h-48 bg-gray-100 overflow-hidden">
+                      <img src={photo.src} alt={photo.alt} loading="lazy" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                    </div>
+                  )}
+                  <div className="p-5">
+                    <div className="flex items-center gap-2 text-sm text-gray-600 mb-1">
+                      <MapPin size={14} className="text-[#ef6110] flex-shrink-0" />
+                      <span>{[inst.client, lieuInstallation(inst)].filter(Boolean).join(' · ')}</span>
+                    </div>
+                    <h3 className="font-bold text-gray-900 group-hover:text-[#ef6110] transition-colors">{inst.titre}</h3>
+                  </div>
+                </Link>
+              );
+            })}
+          </div>
+          <div className="text-center mt-10">
+            <Link href="/installations" className="text-[#ef6110] font-semibold hover:underline">
+              Toutes les installations →
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* SAV et reprise (cahier SEO 3.1) */}
+      <section className="py-12 sm:py-16 lg:py-20 bg-white">
+        <div className="container mx-auto px-4 sm:px-6">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 max-w-6xl mx-auto">
+            <div>
+              <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Un SAV national, un interlocuteur local</h2>
+              {accueilSav.map((p) => <p key={p} className="text-gray-700 leading-relaxed mb-4">{p}</p>)}
+              <div className="flex flex-col sm:flex-row gap-3 sm:gap-6 text-sm font-semibold">
+                <Link href="/ernault-services" className="text-[#ef6110] hover:underline">Le SAV Ernault Services →</Link>
+                <Link href="/arcane-group" className="text-gray-600 hover:text-[#ef6110] transition-colors">Le réseau Arcane Group →</Link>
+              </div>
+            </div>
+            <div>
+              <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Reprise de votre ancienne machine</h2>
+              {accueilReprise.map((p) => <p key={p} className="text-gray-700 leading-relaxed mb-4">{p}</p>)}
+              <Link href="/occasion" className="text-[#ef6110] text-sm font-semibold hover:underline">Demander une étude de reprise →</Link>
+            </div>
+          </div>
+        </div>
+      </section>
 
       {/* Client Reviews + Stats Section */}
       <section className="relative py-12 sm:py-16 lg:py-20 overflow-hidden">
@@ -334,6 +415,16 @@ const HomeClient = ({ nbMarques }) => {
             </div>
           </div>
 
+        </div>
+      </section>
+
+      {/* Questions fréquentes (cahier SEO 3.1), balisage FAQPage dans src/app/page.js */}
+      <section className="py-12 sm:py-16 lg:py-20 bg-gray-50">
+        <div className="container mx-auto px-4 sm:px-6">
+          <div className="max-w-4xl mx-auto">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-6 sm:mb-8 text-center">Questions fréquentes</h2>
+            <FaqList items={accueilFaq(nbMarques)} />
+          </div>
         </div>
       </section>
 

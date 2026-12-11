@@ -1,7 +1,7 @@
 # 07 · Bibliothèque de contenus validés
 
 > Textes déjà validés ou publiés, réutilisables tels quels ou comme base. Les textes complets sont dans les annexes.
-> Mis à jour le 14 octobre 2026.
+> Mis à jour le 11 décembre 2026.
 
 ## 1. Blocs validés (emailing catalogue 2026, envoyé le 16/09)
 - **Eyebrow + titre** : « PROGRAMME DE VENTE 2026 » / « Le catalogue complet est disponible. »
@@ -50,6 +50,9 @@ Liens internes à privilégier dans un nouvel article : pages marque `/marque/<s
 - Visuels d'emailing hébergés sur Sellsy : `alma-catalogue-2026.png` (catalogue détouré), `alma-site-devices.png` (site sur ordinateur et mobile), `jb-borron-rond.png` (photo ronde de JB).
 - Carte de France des partenaires 2026 (réseau Arcane).
 - Images des services (installation, hotline, options, financement) dans le repo.
+
+## 5 ter. Engagements chiffrés validés pour le site
+- **« Devis sous 48 h après analyse du besoin »** : confirmé par Lucas le 11/12/2026 pour le site (page `/machines-outils/marseille`, article « Machine à mesurer tridimensionnelle neuve : comment la choisir »). Déjà présent dans les chiffres de l'emailing catalogue (§1). Formulation à garder telle quelle : le délai court après l'analyse du besoin, pas après le premier contact.
 
 ## 5 bis. Avis clients de l'accueil
 Avis de l'accueil = avis Google réels de la fiche ALMA, validés par Lucas le 10/12/2026 (Philippe M., Aix-en-Provence ; Laurent D., Toulon ; Sophie R., Montpellier). Ce sont des citations : ne pas modifier leur texte ni leur ponctuation, ne pas les signaler comme témoignages non sourcés. La section porte la mention « Avis Google » avec un lien vers la fiche.

@@ -13,7 +13,8 @@ import { getArticles } from '@/lib/blog';
 import { construireRegistre } from '@/content/seo/registre';
 import { BASE_URL, SITE_NAME } from '@/content/seo/site';
 
-export const nbMarques = brandsSimple.length;
+// Nombres calculés depuis les données (src/data/compteurs.js).
+export { nbMarques, nbMachines } from '@/data/compteurs';
 
 export const getRegistre = () =>
   construireRegistre({

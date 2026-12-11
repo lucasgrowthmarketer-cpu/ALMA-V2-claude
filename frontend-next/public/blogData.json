@@ -1,6 +1,33 @@
 {
   "articles": [
     {
+      "id": 12,
+      "slug": "machines-outils-accessibles-equiper-atelier-sans-surinvestir",
+      "title": "Machines-outils accessibles : comment équiper un atelier sans surinvestir",
+      "excerpt": "Une machine accessible, simple à prendre en main et livrée vite, peut rapporter plus tôt qu'une grosse machine. Perçage, tournage, fraisage, débit : les modèles à regarder, et ce qui ne change pas.",
+      "readingTime": 5,
+      "category": "Équipement",
+      "tags": [
+        "machines accessibles",
+        "mécanique générale",
+        "Akira Seiki",
+        "ZMM",
+        "XYZ",
+        "débit"
+      ],
+      "heroImage": "/images/machines/xyz/rmx.webp",
+      "publishedAt": "2026-12-11",
+      "author": "Jean-Baptiste Borron",
+      "brandsMentioned": [
+        "AKIRA",
+        "ZMM",
+        "XYZ",
+        "EVERISING",
+        "IMET",
+        "TYRO"
+      ]
+    },
+    {
       "id": 11,
       "slug": "machine-mesurer-tridimensionnelle-neuve-comment-choisir",
       "title": "Machine à mesurer tridimensionnelle neuve : comment la choisir",
@@ -16,6 +43,7 @@
       ],
       "heroImage": "/images/machines/wenzel/lh.avif",
       "publishedAt": "2026-12-10",
+      "updatedAt": "2026-12-11",
       "author": "Jean-Baptiste Borron",
       "brandsMentioned": [
         "WENZEL"

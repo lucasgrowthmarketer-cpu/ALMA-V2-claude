@@ -6,10 +6,9 @@ import { Button } from '@/components/ui/button';
 import { siteConfig, brandsData } from '@/data/machinesData';
 import { installations, lieuInstallation } from '@/data/installations';
 import FaqList from '@/components/FaqList';
-import brandsSimple from '@/data/brands_simple.json';
+import { nbMarques as NB_MARQUES, nbMachines as NB_MACHINES } from '@/data/compteurs';
 
-// Nombre de marques calculé depuis les données (jamais écrit en dur).
-const NB_MARQUES = brandsSimple.length;
+// Nombres de marques et de machines calculés depuis les données (jamais écrits en dur).
 
 
 const cities = {
@@ -47,7 +46,7 @@ const cities = {
       },
       {
         q: 'Quelles machines pouvez-vous proposer à un atelier marseillais ?',
-        a: `Plus de 160 machines de ${NB_MARQUES} marques sont présentées sur notre site, en usinage (tournage, fraisage, rectification, électroérosion, marquage laser, contrôle dimensionnel) et en chaudronnerie (cisaillage, pliage, découpe laser, plasma et jet d'eau, poinçonnage, stockage).`,
+        a: `${NB_MACHINES} machines de ${NB_MARQUES} marques sont présentées sur notre site, en usinage (tournage, fraisage, rectification, électroérosion, marquage laser, contrôle dimensionnel) et en chaudronnerie (cisaillage, pliage, découpe laser, plasma et jet d'eau, poinçonnage, stockage).`,
       },
       {
         q: "Qui assure le SAV après l'installation ?",
