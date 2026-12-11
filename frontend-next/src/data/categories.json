@@ -31,7 +31,10 @@
         "type": "Tour numérique à banc incliné de petite et moyenne dimension",
         "capacite": "Ømaxi usinable 460mm, Lg banc 400mm / 640mm / 1.100mm",
         "description": "Tour numérique à banc incliné de petite et moyenne dimension\n\nLes tours CNC CMZ de la gamme TA sont conçus pour les applications de tournage de précision sur pièces de petite et moyenne dimension. Leur architecture à banc incliné assure une excellente évacuation des copeaux, une bonne ergonomie opérateur et une stabilité mécanique adaptée aux environnements de production industrielle.\n\nAvec un diamètre maximal usinable de 460 mm et différentes longueurs de banc disponibles (400 mm, 640 mm et jusqu’à 1 100 mm), ces machines offrent une grande polyvalence pour la fabrication de pièces unitaires, de petites séries ou de séries moyennes. Elles sont particulièrement adaptées aux ateliers de mécanique générale, de sous-traitance industrielle et aux entreprises recherchant un tour CNC fiable et compact.\n\nChez Alma, les tours CMZ TA sont très appréciés pour leur longévité, leur rigidité mécanique et leur capacité à conserver une précision constante dans le temps, ce qui en fait un excellent investissement industriel.",
-        "photo": "/images/machines/cmz/ta.webp"
+        "photo": "/images/machines/cmz/ta.webp",
+        "etiquettes": [
+          "accessible"
+        ]
       },
       {
         "slug": "cmz-td",
@@ -293,7 +296,10 @@
         "type": "Centre d'usinage 3 ou 4 axes agile",
         "capacite": "Dimensions tables maxi 1.600 x 700mm, charge maxi 1.000 kg",
         "description": "Centre d’usinage CNC 3 ou 4 axes agile\n\nLes centres d’usinage HARTFORD de la gamme LG sont conçus pour offrir une grande agilité en usinage, tout en conservant une structure rigide adaptée aux contraintes industrielles. Ces machines sont idéales pour les ateliers recherchant polyvalence, précision et fiabilité dans un encombrement maîtrisé.\n\nAvec des dimensions de table pouvant atteindre 1 600 x 700 mm et une capacité de charge jusqu’à 1 000 kg, la gamme LG convient parfaitement aux applications de mécanique générale, de sous-traitance industrielle et de fabrication de pièces unitaires ou de petites séries.\n\nChez Alma, les HARTFORD LG sont très appréciés pour leur facilité d’intégration, leur robustesse et leur excellent rapport performance / investissement.",
-        "photo": "/images/machines/hartford/lg.webp"
+        "photo": "/images/machines/hartford/lg.webp",
+        "etiquettes": [
+          "accessible"
+        ]
       },
       {
         "slug": "hartford-hcmc",
@@ -325,7 +331,10 @@
         "type": "Centre d'usinage 5 axes",
         "capacite": "Ømaxi plateau 800mm, charge maxi 850 kg",
         "description": "Centre d’usinage CNC 5 axes\n\nLes centres d’usinage HARTFORD 5A sont conçus pour les applications multi-axes, nécessitant une grande précision et la capacité à produire des pièces complexes en un seul serrage. Cette gamme permet de réduire les temps de cycle et d’améliorer la qualité globale des pièces usinées.\n\nAvec un diamètre de plateau pouvant atteindre 800 mm et une charge maximale de 850 kg, ces machines sont particulièrement adaptées aux secteurs de la mécanique de précision, de l’aéronautique, du médical et des pièces techniques à forte valeur ajoutée.\n\nChez Alma, les HARTFORD 5 axes offrent un accès maîtrisé à l’usinage complexe, avec une excellente fiabilité industrielle.",
-        "photo": "/images/machines/hartford/5a.webp"
+        "photo": "/images/machines/hartford/5a.webp",
+        "etiquettes": [
+          "accessible"
+        ]
       },
       {
         "slug": "hartford-hsa",
@@ -1039,7 +1048,10 @@
         "type": "Tonneau d'ébavurage",
         "capacite": "Cuve de diamètre de 360mm, et longueur jusqu'à 1.750mm",
         "description": "Tonneaux d’ébavurage\n\nLes tonneaux d’ébavurage SPALECK Diabolo, 2P et XL s’appuient sur plus de cinquante ans de développement continu, offrant une solution fiable pour l’ébavurage, l’adoucissage et l’homogénéisation de pièces métalliques. Leur conception robuste et simple en fait des machines particulièrement adaptées aux ateliers de chaudronnerie et de mécanique.\n\nAvec des cuves de 360 mm de diamètre et des longueurs jusqu’à 1 750 mm, ces équipements conviennent au traitement de lots variés, en petites et moyennes séries.\nChez Alma, ils sont recherchés pour leur durabilité, leur facilité d’exploitation et leur qualité de finition constante.",
-        "photo": "/images/machines/spaleck/diabolo.webp"
+        "photo": "/images/machines/spaleck/diabolo.webp",
+        "etiquettes": [
+          "accessible"
+        ]
       },
       {
         "slug": "spaleck-xa",
@@ -1627,7 +1639,10 @@
         "type": "Cisaille gamme standard",
         "capacite": "Largeur de coupe jusqu'à 3000mm, épaisseur de coupe jusqu'à 12mm",
         "description": "Cisaille, gamme standard\n\nLes cisailles HACO de la gamme TS(X) sont conçues pour les opérations de cisailage en tôlerie industrielle, avec une approche axée sur la simplicité, la robustesse et la précision de coupe. Elles répondent parfaitement aux besoins des ateliers réalisant des découpes droites régulières sur tôles acier ou alliages.\n\nAdaptées aux environnements de chaudronnerie, de mécanique générale et de sous-traitance, ces machines offrent une excellente stabilité et une qualité de coupe constante.\nChez Alma, les TS(X) sont recherchées pour leur longévité, leur fiabilité et leur facilité de maintenance.",
-        "photo": "/images/machines/haco/tsx.webp"
+        "photo": "/images/machines/haco/tsx.webp",
+        "etiquettes": [
+          "accessible"
+        ]
       },
       {
         "slug": "haco-gsx",
@@ -1675,7 +1690,10 @@
         "type": "Plieuse gamme standard",
         "capacite": "Longueur de pliage jusqu'à 4.000mm, et puissance jusqu'à 250T",
         "description": "Plieuse, gamme standard\n\nLes presses plieuses HACO OptiForm sont conçues pour le pliage polyvalent en tôlerie industrielle. Elles offrent un excellent compromis entre précision, simplicité d’utilisation et fiabilité, pour des applications variées.\n\nCes machines sont largement utilisées en chaudronnerie, sous-traitance tôlerie et fabrication de pièces pliées.\nChez Alma, les OptiForm sont appréciées pour leur longévité et leur facilité d’exploitation.",
-        "photo": "/images/machines/haco/optiform.webp"
+        "photo": "/images/machines/haco/optiform.webp",
+        "etiquettes": [
+          "accessible"
+        ]
       },
       {
         "slug": "haco-synchromaster",
@@ -2375,7 +2393,10 @@
         "type": "Tonneau d'ébavurage",
         "capacite": "Cuve de diamètre de 360mm, et longueur jusqu'à 1.750mm",
         "description": "Tonneaux d’ébavurage\n\nLes tonneaux d’ébavurage SPALECK Diabolo, 2P et XL s’appuient sur plus de cinquante ans de développement continu, offrant une solution fiable pour l’ébavurage, l’adoucissage et l’homogénéisation de pièces métalliques. Leur conception robuste et simple en fait des machines particulièrement adaptées aux ateliers de chaudronnerie et de mécanique.\n\nAvec des cuves de 360 mm de diamètre et des longueurs jusqu’à 1 750 mm, ces équipements conviennent au traitement de lots variés, en petites et moyennes séries.\nChez Alma, ils sont recherchés pour leur durabilité, leur facilité d’exploitation et leur qualité de finition constante.",
-        "photo": "/images/machines/spaleck/diabolo.webp"
+        "photo": "/images/machines/spaleck/diabolo.webp",
+        "etiquettes": [
+          "accessible"
+        ]
       },
       {
         "slug": "spaleck-mdl-400",
