@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 import { services, getService } from '@/data/services';
 import ServiceDetailPageClient from '@/components/pages/ServiceDetailPageClient';
 import FilAriane from '@/components/FilAriane';
+import { faqJsonLd } from '@/components/FaqList';
 import { metaPour } from '@/lib/seo';
 import { ORG_REF } from '@/content/seo/site';
 
@@ -37,6 +38,9 @@ export default async function ServiceDetailPage({ params: p }) {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      {service.faq && (
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd(service.faq)) }} />
+      )}
       <FilAriane items={[{ nom: 'Services', href: '/services' }, { nom: service.title, href: `/services/${service.slug}` }]} />
       <ServiceDetailPageClient service={service} />
     </>

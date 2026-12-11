@@ -11,6 +11,8 @@ export const services = [
       "Installation, mise en service et maintenance de machines-outils en PACA et Occitanie : préparation en atelier, intervention sur site, diagnostic et dépannage.",
     menuLabel: 'Installation & intervention',
     title: 'Installation & intervention sur site',
+    // H1 aligné sur le title SEO (cahier 3.7) ; le titre court reste en surtitre.
+    h1: 'Installation et maintenance de machines-outils en PACA et en Occitanie',
     tagline: "De la réception en atelier à la mise en route sur site, partout en France.",
     excerpt:
       "Préparation, installation et mise en service de vos machines-outils, puis intervention sur site partout en France par nos techniciens itinérants.",
@@ -24,11 +26,15 @@ export const services = [
     sections: [
       {
         title: 'Préparation et installation, un processus complet',
+        text: ["Les étapes d'une installation, de l'étude de l'atelier à la mise en production :"],
+        ordered: true,
         items: [
+          "Étude de l'implantation : avant la livraison, ALMA prépare avec vous l'emplacement de la machine, les accès et, si la machine l'exige, les fondations.",
           "Réception et contrôle complet : vérification de tous les éléments mécaniques, électriques et électroniques.",
           "Préparation en atelier : optimisation, réglages, tests, et ajout d'options si nécessaire (diviseur, palpeurs, porte automatique…).",
           "Expédition et installation : acheminement puis mise en place dans l'implantation définitive sur site client.",
           "Mise en route et paramétrages finaux : derniers contrôles, prise en main client, et formation si besoin.",
+          "Suivi en production : la hotline et les techniciens itinérants d'Ernault Services prennent le relais, pour le diagnostic à distance et l'intervention sur site.",
         ],
       },
       {
@@ -41,6 +47,47 @@ export const services = [
           "Couverture nationale : tous les départements sont couverts par un technicien formé et compétent.",
           "Service complet : recherche de panne, réparation, tests de fonctionnement, vérifications de sécurité et mise en route finale.",
         ],
+      },
+      {
+        title: 'Ernault Services, le SAV qui prend le relais',
+        text: [
+          "L'installation et la maintenance sont assurées par Ernault Services, le SAV exclusif du réseau Arcane Group dont ALMA est membre, héritier de la maison Ernault (1892).",
+          "Ernault Services intervient sur toutes les marques : une machine que vous n'avez pas achetée chez ALMA peut aussi être installée, déménagée ou dépannée.",
+        ],
+        links: [
+          { href: '/ernault-services', label: 'Le SAV Ernault Services en détail' },
+          { href: '/services/hotline-formations', label: 'Hotline et formations' },
+        ],
+      },
+      {
+        title: "Zone d'intervention",
+        text: [
+          "Basés à Marseille, nous intervenons en Provence-Alpes-Côte d'Azur, en Languedoc (Occitanie) et en Corse, et partout en France sur demande. Les techniciens itinérants d'Ernault Services couvrent tous les départements.",
+        ],
+        links: [
+          { href: '#zone-intervention', label: "Départements et villes couverts" },
+          { href: '/ernault-services#zone-intervention', label: 'La carte du réseau' },
+        ],
+      },
+    ],
+    // Section « Notre zone d'intervention » affichée sous le contenu (ancre #zone-intervention).
+    zone: true,
+    faq: [
+      {
+        q: 'Qui installe et met en service la machine ?',
+        a: "ALMA organise le projet, de l'étude de l'implantation à la mise en production. La préparation, l'installation et la mise en route sont assurées par les techniciens d'Ernault Services, le SAV exclusif du réseau Arcane Group.",
+      },
+      {
+        q: 'Intervenez-vous en PACA et en Occitanie ?',
+        a: "Oui. Nous couvrons la Provence-Alpes-Côte d'Azur, le Languedoc (Gard, Hérault) et la Corse. Ailleurs en France, sur demande : les techniciens itinérants d'Ernault Services couvrent tous les départements.",
+      },
+      {
+        q: "Intervenez-vous sur une machine qui n'a pas été achetée chez ALMA ?",
+        a: "Oui. Ernault Services intervient sur toutes les marques : installation, déménagement, maintenance préventive ou curative, dépannage.",
+      },
+      {
+        q: 'Que comprend la mise en route ?',
+        a: "Les derniers contrôles et paramétrages, la prise en main par vos équipes et, si besoin, une formation. Ensuite, la hotline et les techniciens itinérants prennent le relais pour le diagnostic et l'intervention sur site.",
       },
     ],
   },
