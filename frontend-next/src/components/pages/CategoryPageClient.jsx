@@ -263,18 +263,26 @@ const CategoryPageClient = ({ category }) => {
         </div>
       </section>
 
-      {/* Machines accessibles (cahier SEO section 6) : uniquement sur /gamme/usinage */}
-      {category === 'usinage' && showAccessibleFilter && (
+      {/* Machines accessibles (cahier SEO section 6) : /gamme/usinage et /gamme/chaudronnerie */}
+      {(category === 'usinage' || category === 'chaudronnerie') && showAccessibleFilter && (
         <section id="machines-accessibles" className="py-16 bg-white border-t border-gray-100 scroll-mt-32">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto">
               <span className="text-sm font-semibold text-[#ef6110] uppercase tracking-wide">Équiper un petit atelier</span>
               <h2 className="text-3xl font-bold text-gray-900 mt-2 mb-4">Machines accessibles et compactes</h2>
-              <p className="text-gray-700 leading-relaxed mb-8">
-                Centre de perçage, centre d'usinage vertical, tour et fraiseuse par apprentissage, tour conventionnel,
-                scies de débit : {accessibleCount} machines accessibles de notre gamme usinage, pour un atelier qui
-                démarre, une TPE ou un service maintenance. Ce qu'elles changent dans un atelier :
-              </p>
+              {category === 'usinage' ? (
+                <p className="text-gray-700 leading-relaxed mb-8">
+                  Centre de perçage, centre d'usinage vertical, tour et fraiseuse par apprentissage, tour conventionnel,
+                  scies de débit : {accessibleCount} machines accessibles de notre gamme usinage, pour un atelier qui
+                  démarre, une TPE ou un service maintenance. Ce qu'elles changent dans un atelier :
+                </p>
+              ) : (
+                <p className="text-gray-700 leading-relaxed mb-8">
+                  Plieuse, cisaille, tonneau d'ébavurage, scies de débit pour l'acier et l'aluminium : {accessibleCount} machines
+                  accessibles de notre gamme chaudronnerie, pour un atelier de chaudronnerie, de métallerie ou de serrurerie
+                  qui veut s'équiper sans surinvestir. Ce qu'elles changent dans un atelier :
+                </p>
+              )}
               <div className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-5 mb-10">
                 {ACCESSIBLE_ARGUMENTS.map((a) => (
                   <div key={a.title} className="flex items-start gap-3">
