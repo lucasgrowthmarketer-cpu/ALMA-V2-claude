@@ -53,11 +53,11 @@ const PolitiqueConfidentialiteClient = () => {
                 via notre formulaire de contact ou de demande de brochures, à savoir :
               </p>
               <p className="text-gray-700 mt-3 leading-relaxed">
-                — Nom et prénom<br />
-                — Adresse email<br />
-                — Numéro de téléphone (facultatif)<br />
-                — Nom de l'entreprise (facultatif)<br />
-                — Le contenu de votre message
+                · Nom et prénom<br />
+                · Adresse email<br />
+                · Numéro de téléphone (facultatif)<br />
+                · Nom de l'entreprise (facultatif)<br />
+                · Le contenu de votre message
               </p>
             </div>
 
@@ -102,12 +102,12 @@ const PolitiqueConfidentialiteClient = () => {
                 Conformément au RGPD, vous disposez des droits suivants concernant vos données personnelles :
               </p>
               <p className="text-gray-700 mt-3 leading-relaxed">
-                — <strong>Droit d'accès :</strong> obtenir une copie de vos données<br />
-                — <strong>Droit de rectification :</strong> corriger des données inexactes<br />
-                — <strong>Droit à l'effacement :</strong> demander la suppression de vos données<br />
-                — <strong>Droit à la portabilité :</strong> recevoir vos données dans un format structuré<br />
-                — <strong>Droit d'opposition :</strong> vous opposer au traitement de vos données<br />
-                — <strong>Droit à la limitation :</strong> restreindre le traitement de vos données
+                · <strong>Droit d'accès :</strong> obtenir une copie de vos données<br />
+                · <strong>Droit de rectification :</strong> corriger des données inexactes<br />
+                · <strong>Droit à l'effacement :</strong> demander la suppression de vos données<br />
+                · <strong>Droit à la portabilité :</strong> recevoir vos données dans un format structuré<br />
+                · <strong>Droit d'opposition :</strong> vous opposer au traitement de vos données<br />
+                · <strong>Droit à la limitation :</strong> restreindre le traitement de vos données
               </p>
               <p className="text-gray-700 mt-3 leading-relaxed">
                 Pour exercer ces droits, contactez-nous à : <a href={'mailto:' + siteConfig.email} className="text-[#ef6110] hover:underline">{siteConfig.email}</a>

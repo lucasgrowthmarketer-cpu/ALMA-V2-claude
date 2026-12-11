@@ -148,7 +148,7 @@ const ArcaneGroupClient = () => {
           <div className="max-w-4xl mx-auto">
             <div className="flex items-center gap-3 mb-6">
               <Shield size={28} className="text-[#ef6110]" />
-              <h2 className="text-3xl font-bold text-gray-900">SAV — ERNAULT SERVICES</h2>
+              <h2 className="text-3xl font-bold text-gray-900">SAV · ERNAULT SERVICES</h2>
             </div>
             <p className="text-lg text-gray-700 leading-relaxed mb-8">
               Avec <strong>ERNAULT SERVICES</strong>, ARCANE GROUP vous assure une installation, un SAV et un centre technique 

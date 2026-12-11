@@ -38,7 +38,7 @@ const MentionsLegalesClient = () => {
                 Téléphone : <a href={siteConfig.whatsappLink} className="text-[#ef6110] hover:underline">{siteConfig.whatsapp}</a>
               </p>
               <p className="text-gray-700 mt-3 leading-relaxed">
-                Directeur de la publication : Jean-Baptiste — Gérant
+                Directeur de la publication : Jean-Baptiste, Gérant
               </p>
             </div>
 

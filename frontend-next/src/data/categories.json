@@ -877,7 +877,7 @@
         "sous_categorie": "ELECTROEROSION",
         "type": "Machine de découpe fil par éléctroérosion série compacte",
         "capacite": "Courses jusqu'à 600mm par 400mm par 400mm",
-        "description": "Machine de découpe fil par électroérosion – série compacte\n\nLes machines ONA de la gamme AD sont des machines de découpe fil par électroérosion compactes, conçues pour les applications nécessitant précision, fiabilité et encombrement maîtrisé. Elles sont particulièrement adaptées aux ateliers d’outillage et de moules travaillant sur des pièces de taille moyenne.\n\nAvec des courses allant jusqu’à 600 x 400 x 400 mm, ces machines permettent la réalisation de découpes complexes avec une grande finesse, notamment pour la fabrication de matrices, poinçons et composants techniques. Leur conception assure une excellente stabilité de process et une qualité de coupe constante.\n\nChez Alma, les ONA AD sont recherchées pour leur polyvalence, leur facilité d’intégration et leur excellent rapport performance / investissement.",
+        "description": "Machine de découpe fil par électroérosion, série compacte\n\nLes machines ONA de la gamme AD sont des machines de découpe fil par électroérosion compactes, conçues pour les applications nécessitant précision, fiabilité et encombrement maîtrisé. Elles sont particulièrement adaptées aux ateliers d’outillage et de moules travaillant sur des pièces de taille moyenne.\n\nAvec des courses allant jusqu’à 600 x 400 x 400 mm, ces machines permettent la réalisation de découpes complexes avec une grande finesse, notamment pour la fabrication de matrices, poinçons et composants techniques. Leur conception assure une excellente stabilité de process et une qualité de coupe constante.\n\nChez Alma, les ONA AD sont recherchées pour leur polyvalence, leur facilité d’intégration et leur excellent rapport performance / investissement.",
         "photo": "/images/machines/ona/ad.webp"
       },
       {
@@ -893,7 +893,7 @@
         "sous_categorie": "ELECTROEROSION",
         "type": "Machine de découpe fil par éléctroérosion série performance",
         "capacite": "Courses jusqu'à 2.000mm par 1.300mm par 800mm",
-        "description": "Machine de découpe fil par électroérosion – série performance\n\nLa gamme AV de ONA regroupe des machines de découpe fil par électroérosion haute performance, destinées aux applications nécessitant de grandes courses et une productivité accrue. Ces machines sont conçues pour répondre aux besoins des ateliers traitant des pièces de grandes dimensions ou de forte valeur ajoutée.\n\nAvec des courses pouvant atteindre 2 000 x 1 300 x 800 mm, les ONA AV sont utilisées dans les secteurs de l’outillage, de la mécanique de précision, de l’aéronautique et de la fabrication de moules complexes. Elles offrent une excellente qualité de coupe, même sur des matériaux difficiles.\n\nChez Alma, ces machines constituent une solution industrielle performante, permettant d’accéder à des capacités de découpe fil avancées tout en maîtrisant l’investissement.",
+        "description": "Machine de découpe fil par électroérosion, série performance\n\nLa gamme AV de ONA regroupe des machines de découpe fil par électroérosion haute performance, destinées aux applications nécessitant de grandes courses et une productivité accrue. Ces machines sont conçues pour répondre aux besoins des ateliers traitant des pièces de grandes dimensions ou de forte valeur ajoutée.\n\nAvec des courses pouvant atteindre 2 000 x 1 300 x 800 mm, les ONA AV sont utilisées dans les secteurs de l’outillage, de la mécanique de précision, de l’aéronautique et de la fabrication de moules complexes. Elles offrent une excellente qualité de coupe, même sur des matériaux difficiles.\n\nChez Alma, ces machines constituent une solution industrielle performante, permettant d’accéder à des capacités de découpe fil avancées tout en maîtrisant l’investissement.",
         "photo": "/images/machines/ona/av.webp"
       },
       {
@@ -1203,7 +1203,7 @@
         "sous_categorie": "CONTRÔLE DIMENSIONNEL",
         "type": "Machine de contrôle tridimensionnel série compacte",
         "capacite": "Mesure jusqu'à une hauteur de 700mm, Largeur jusqu'à 1.000mm",
-        "description": "Machine de contrôle tridimensionnel – série compacte\n\nLes machines de mesure tridimensionnelle WENZEL de la gamme Xo sont conçues pour le contrôle dimensionnel précis de pièces de petite à moyenne dimension. Leur format compact permet une intégration facile dans les ateliers tout en garantissant une excellente stabilité de mesure.\n\nAvec des capacités de mesure jusqu’à 700 mm en hauteur et 1 000 mm en largeur, ces MMT sont particulièrement adaptées aux ateliers de mécanique générale, de sous-traitance industrielle et de contrôle qualité intégré à la production.\n\nChez Alma, les WENZEL Xo sont appréciées pour leur fiabilité, leur précision et leur excellent rapport performance / investissement.",
+        "description": "Machine de contrôle tridimensionnel, série compacte\n\nLes machines de mesure tridimensionnelle WENZEL de la gamme Xo sont conçues pour le contrôle dimensionnel précis de pièces de petite à moyenne dimension. Leur format compact permet une intégration facile dans les ateliers tout en garantissant une excellente stabilité de mesure.\n\nAvec des capacités de mesure jusqu’à 700 mm en hauteur et 1 000 mm en largeur, ces MMT sont particulièrement adaptées aux ateliers de mécanique générale, de sous-traitance industrielle et de contrôle qualité intégré à la production.\n\nChez Alma, les WENZEL Xo sont appréciées pour leur fiabilité, leur précision et leur excellent rapport performance / investissement.",
         "photo": "/images/machines/wenzel/xo.avif"
       },
       {
@@ -1585,7 +1585,7 @@
         "sous_categorie": "ROBOTISATION",
         "type": "Systèmes de stockage modulaire associé à plusieurs robots de chargement/déchargement pour tours ou centres d'usinage",
         "capacite": "",
-        "description": "Système de stockage modulaire associé à plusieurs robots pour chargement/déchargement de tours ou centres d'usinage\nLe RoboJob Wall est une solution d’automatisation axée sur la centralisation des ressources (outils, systèmes de serrage, pièces, etc.) pour plusieurs machines CNC – tournage, fraisage ou combinaisons tournage‑fraisage.\nIl se compose de modules empilables, d’un stockeur multi directionnel qui va pouvoir alimenter d'une manière efficace et sécurisée les différentes machines, elle mêmes équipées de leur propre robot.",
+        "description": "Système de stockage modulaire associé à plusieurs robots pour chargement/déchargement de tours ou centres d'usinage\nLe RoboJob Wall est une solution d’automatisation axée sur la centralisation des ressources (outils, systèmes de serrage, pièces, etc.) pour plusieurs machines CNC : tournage, fraisage ou combinaisons tournage‑fraisage.\nIl se compose de modules empilables, d’un stockeur multi directionnel qui va pouvoir alimenter d'une manière efficace et sécurisée les différentes machines, elle mêmes équipées de leur propre robot.",
         "photo": "/images/machines/robojob/wall.webp",
         "site_constructeur": "https://robojob.eu/fr/produits/wall/"
       }
@@ -1622,7 +1622,7 @@
         "sous_categorie": "CISAILLAGE",
         "type": "Cisaille gamme standard",
         "capacite": "Largeur de coupe jusqu'à 3000mm, épaisseur de coupe jusqu'à 12mm",
-        "description": "Cisaille – gamme standard\n\nLes cisailles HACO de la gamme TS(X) sont conçues pour les opérations de cisailage en tôlerie industrielle, avec une approche axée sur la simplicité, la robustesse et la précision de coupe. Elles répondent parfaitement aux besoins des ateliers réalisant des découpes droites régulières sur tôles acier ou alliages.\n\nAdaptées aux environnements de chaudronnerie, de mécanique générale et de sous-traitance, ces machines offrent une excellente stabilité et une qualité de coupe constante.\nChez Alma, les TS(X) sont recherchées pour leur longévité, leur fiabilité et leur facilité de maintenance.",
+        "description": "Cisaille, gamme standard\n\nLes cisailles HACO de la gamme TS(X) sont conçues pour les opérations de cisailage en tôlerie industrielle, avec une approche axée sur la simplicité, la robustesse et la précision de coupe. Elles répondent parfaitement aux besoins des ateliers réalisant des découpes droites régulières sur tôles acier ou alliages.\n\nAdaptées aux environnements de chaudronnerie, de mécanique générale et de sous-traitance, ces machines offrent une excellente stabilité et une qualité de coupe constante.\nChez Alma, les TS(X) sont recherchées pour leur longévité, leur fiabilité et leur facilité de maintenance.",
         "photo": "/images/machines/haco/tsx.webp"
       },
       {
@@ -1638,7 +1638,7 @@
         "sous_categorie": "CISAILLAGE",
         "type": "Cisaille gamme production",
         "capacite": "Largeur de coupe jusqu'à 4.000mm, épaisseur de coupe jusqu'à 13mm",
-        "description": "Cisaille – gamme production\n\nLa gamme GSX regroupe des cisailles orientées production, conçues pour des cadences plus élevées et une utilisation intensive. Leur conception robuste permet d’enchaîner les cycles de coupe tout en conservant une excellente régularité.\n\nCes machines sont utilisées dans les ateliers de tôlerie industrielle, de production en série et de chaudronnerie, où la productivité et la répétabilité sont essentielles.\nSur le marché de la, les GSX conservent une forte valeur industrielle, grâce à leur endurance et leur fiabilité.",
+        "description": "Cisaille, gamme production\n\nLa gamme GSX regroupe des cisailles orientées production, conçues pour des cadences plus élevées et une utilisation intensive. Leur conception robuste permet d’enchaîner les cycles de coupe tout en conservant une excellente régularité.\n\nCes machines sont utilisées dans les ateliers de tôlerie industrielle, de production en série et de chaudronnerie, où la productivité et la répétabilité sont essentielles.\nSur le marché de la, les GSX conservent une forte valeur industrielle, grâce à leur endurance et leur fiabilité.",
         "photo": "/images/machines/haco/gsx.webp"
       },
       {
@@ -1654,7 +1654,7 @@
         "sous_categorie": "PLIAGE",
         "type": "Cisaille gamme grandes dimensions",
         "capacite": "Largeur de coupe jusqu'à 8.000mm, épaisseur de coupe jusqu'à 32mm",
-        "description": "Cisaille – gamme grandes dimensions\n\nLes cisailles HACO HSLX sont destinées au cisailage de tôles de grande largeur et forte épaisseur, dans des environnements industriels lourds. Elles sont conçues pour absorber des efforts importants tout en garantissant une coupe précise.\n\nElles sont particulièrement utilisées dans la chaudronnerie lourde, la construction métallique et les ateliers travaillant sur de grandes tôles.\nChez Alma, les HSLX restent des références robustes, idéales pour les applications exigeantes.",
+        "description": "Cisaille, gamme grandes dimensions\n\nLes cisailles HACO HSLX sont destinées au cisailage de tôles de grande largeur et forte épaisseur, dans des environnements industriels lourds. Elles sont conçues pour absorber des efforts importants tout en garantissant une coupe précise.\n\nElles sont particulièrement utilisées dans la chaudronnerie lourde, la construction métallique et les ateliers travaillant sur de grandes tôles.\nChez Alma, les HSLX restent des références robustes, idéales pour les applications exigeantes.",
         "photo": "/images/machines/haco/hslx.webp"
       },
       {
@@ -1670,7 +1670,7 @@
         "sous_categorie": "PLIAGE",
         "type": "Plieuse gamme standard",
         "capacite": "Longueur de pliage jusqu'à 4.000mm, et puissance jusqu'à 250T",
-        "description": "Plieuse – gamme standard\n\nLes presses plieuses HACO OptiForm sont conçues pour le pliage polyvalent en tôlerie industrielle. Elles offrent un excellent compromis entre précision, simplicité d’utilisation et fiabilité, pour des applications variées.\n\nCes machines sont largement utilisées en chaudronnerie, sous-traitance tôlerie et fabrication de pièces pliées.\nChez Alma, les OptiForm sont appréciées pour leur longévité et leur facilité d’exploitation.",
+        "description": "Plieuse, gamme standard\n\nLes presses plieuses HACO OptiForm sont conçues pour le pliage polyvalent en tôlerie industrielle. Elles offrent un excellent compromis entre précision, simplicité d’utilisation et fiabilité, pour des applications variées.\n\nCes machines sont largement utilisées en chaudronnerie, sous-traitance tôlerie et fabrication de pièces pliées.\nChez Alma, les OptiForm sont appréciées pour leur longévité et leur facilité d’exploitation.",
         "photo": "/images/machines/haco/optiform.webp"
       },
       {
@@ -1702,7 +1702,7 @@
         "sous_categorie": "PLIAGE",
         "type": "Plieuse gamme production",
         "capacite": "Longueur de pliage jusqu'à 6.000mm, et puissance jusqu'à 400T",
-        "description": "Plieuse – gamme production\n\nLes presses plieuses Euromaster S sont destinées aux environnements de production intensive, avec des besoins élevés en cadence et en répétabilité. Leur conception robuste permet une utilisation continue tout en conservant une grande précision.\n\nElles sont très présentes en tôlerie industrielle, chaudronnerie et production en série.\nEn, elles offrent une excellente performance industrielle à coût maîtrisé.",
+        "description": "Plieuse, gamme production\n\nLes presses plieuses Euromaster S sont destinées aux environnements de production intensive, avec des besoins élevés en cadence et en répétabilité. Leur conception robuste permet une utilisation continue tout en conservant une grande précision.\n\nElles sont très présentes en tôlerie industrielle, chaudronnerie et production en série.\nEn, elles offrent une excellente performance industrielle à coût maîtrisé.",
         "photo": "/images/machines/haco/euromaster-s.webp"
       },
       {
@@ -1718,7 +1718,7 @@
         "sous_categorie": "PLIAGE",
         "type": "Plieuse gamme performance",
         "capacite": "Longueur de pliage jusqu'à 4.300mm, et puissance jusqu'à 250T",
-        "description": "Plieuse – gamme performance\n\nLa gamme Pressmaster est orientée performance et précision, pour des applications de pliage nécessitant une grande maîtrise du process. Ces machines sont adaptées aux pièces techniques et aux tolérances serrées.\n\nChez Alma, les Pressmaster sont recherchées pour leur stabilité, leur qualité de pliage et leur fiabilité long terme.",
+        "description": "Plieuse, gamme performance\n\nLa gamme Pressmaster est orientée performance et précision, pour des applications de pliage nécessitant une grande maîtrise du process. Ces machines sont adaptées aux pièces techniques et aux tolérances serrées.\n\nChez Alma, les Pressmaster sont recherchées pour leur stabilité, leur qualité de pliage et leur fiabilité long terme.",
         "photo": "/images/machines/haco/pressmaster.webp"
       },
       {
@@ -1734,7 +1734,7 @@
         "sous_categorie": "PLIAGE",
         "type": "Plieuse gamme grande capacité",
         "capacite": "En tandem ou tridem, puissance de 400T à 1.200T",
-        "description": "Plieuse – grande capacité (tandem / tridem)\n\nLes presses plieuses HACO HDSY sont conçues pour le pliage de très grandes pièces, avec des configurations en tandem ou tridem. Elles répondent aux besoins de la chaudronnerie lourde et des applications industrielles de grande envergure.\n\nEn, ces machines représentent une solution stratégique pour accéder à de très fortes capacités de pliage avec un investissement optimisé.",
+        "description": "Plieuse, grande capacité (tandem / tridem)\n\nLes presses plieuses HACO HDSY sont conçues pour le pliage de très grandes pièces, avec des configurations en tandem ou tridem. Elles répondent aux besoins de la chaudronnerie lourde et des applications industrielles de grande envergure.\n\nEn, ces machines représentent une solution stratégique pour accéder à de très fortes capacités de pliage avec un investissement optimisé.",
         "photo": "/images/machines/haco/hdsy.webp"
       },
       {
@@ -1798,7 +1798,7 @@
         "sous_categorie": "DECOUPE LASER",
         "type": "Machine de découpe laser fibre tôle monotable",
         "capacite": "Pour format jusqu'à 1.500 x 3.000mm, puissance jusqu'à 6kW",
-        "description": "Machine de découpe laser fibre tôle – monotable\n\nLes machines HFL C sont conçues pour la découpe laser fibre de tôles, avec une intégration simple et une grande fiabilité. Elles conviennent aux ateliers souhaitant intégrer le laser fibre pour des formats standards.\n\nChez Alma, elles offrent un accès maîtrisé à la découpe laser fibre, avec un excellent rendement industriel.",
+        "description": "Machine de découpe laser fibre tôle, monotable\n\nLes machines HFL C sont conçues pour la découpe laser fibre de tôles, avec une intégration simple et une grande fiabilité. Elles conviennent aux ateliers souhaitant intégrer le laser fibre pour des formats standards.\n\nChez Alma, elles offrent un accès maîtrisé à la découpe laser fibre, avec un excellent rendement industriel.",
         "photo": "/images/machines/haco/hlf-c.webp"
       },
       {
@@ -1814,7 +1814,7 @@
         "sous_categorie": "DECOUPE LASER",
         "type": "Machine de découpe laser fibre tôle double table",
         "capacite": "Pour format jusqu'à 2.500 x 6.000mm, puissance jusqu'à 12kW",
-        "description": "Machine de découpe laser fibre tôle – double table\n\nLa gamme HFL CEW est destinée à la production laser fibre à cadence élevée, grâce à une configuration double table optimisant les temps de chargement et déchargement.\n\nCes machines sont très utilisées en tôlerie industrielle et en production série.\nEn, elles conservent une forte valeur technologique.",
+        "description": "Machine de découpe laser fibre tôle, double table\n\nLa gamme HFL CEW est destinée à la production laser fibre à cadence élevée, grâce à une configuration double table optimisant les temps de chargement et déchargement.\n\nCes machines sont très utilisées en tôlerie industrielle et en production série.\nEn, elles conservent une forte valeur technologique.",
         "photo": "/images/machines/haco/hfl-cew.webp"
       },
       {
@@ -2414,7 +2414,7 @@
         "sous_categorie": "EBAVURAGE",
         "type": "Tonneau d'ébavurage de très grande capacité à chargement automatique",
         "capacite": "Cuve de diamètre de 700mm, et longueur jusqu'à 1.300mm",
-        "description": "Tonneau d’ébavurage de très grande capacité à chargement automatique\n\nLa gamme Y représente le haut de capacité chez SPALECK, avec un chargement automatique destiné aux applications industrielles lourdes. Ces machines sont conçues pour traiter de grands volumes avec une constance de finition élevée.\n\nAvec une cuve de 700 mm de diamètre et une longueur jusqu’à 1 300 mm, elles sont utilisées en chaudronnerie lourde, production série et process industriels intégrés.\nEn, les SPALECK Y constituent une solution stratégique pour les ateliers souhaitant industrialiser l’ébavurage tout en maîtrisant l’investissement.",
+        "description": "Tonneau d’ébavurage de très grande capacité à chargement automatique\n\nLa gamme Y représente le haut de capacité chez SPALECK, avec un chargement automatique destiné aux applications industrielles lourdes. Ces machines sont conçues pour traiter de grands volumes avec une constance de finition élevée.\n\nAvec une cuve de 700 mm de diamètre et une longueur jusqu’à 1 300 mm, elles sont utilisées en chaudronnerie lourde, production série et process industriels intégrés.\nLes SPALECK Y constituent une solution stratégique pour les ateliers souhaitant industrialiser l’ébavurage tout en maîtrisant l’investissement.",
         "photo": "/images/machines/spaleck/y.webp"
       },
       {
