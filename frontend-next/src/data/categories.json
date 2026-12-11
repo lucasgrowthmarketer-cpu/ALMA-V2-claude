@@ -126,7 +126,7 @@
         "sous_categorie": "TOURNAGE",
         "type": "Tour multiprocess de grandes capacités",
         "capacite": "Ømaxi usinable 2.500 mm / poids pièce 80.000 kg / Lg banc 24.000mm",
-        "description": "Tours CNC multiprocess de grandes capacités\n\nLa gamme GEMINIS GM regroupe des tours CNC multiprocess conçus pour répondre à des besoins d’usinage complexes sur des pièces lourdes et de grandes dimensions. Ces machines permettent de combiner plusieurs opérations d’usinage sur une seule plateforme, réduisant ainsi les temps de manutention et améliorant la productivité globale.\n\nAvec un diamètre maximal usinable de 2 500 mm, une capacité de charge jusqu’à 80 000 kg et des longueurs de banc pouvant atteindre 24 000 mm, les tours GEMINIS GM sont particulièrement adaptés aux pièces techniques à forte valeur ajoutée, utilisées dans les secteurs de l’énergie, de l’aéronautique, de la mécanique lourde et des équipements industriels spécifiques.\n\nEn, les machines GEMINIS GM offrent un excellent compromis entre polyvalence et capacité, permettant aux industriels d’accéder à des solutions d’usinage multiprocess haut de gamme tout en maîtrisant leur investissement. Leur fiabilité et leur rigidité structurelle garantissent une performance durable, même dans des conditions de production intensives.",
+        "description": "Tours CNC multiprocess de grandes capacités\n\nLa gamme GEMINIS GM regroupe des tours CNC multiprocess conçus pour répondre à des besoins d’usinage complexes sur des pièces lourdes et de grandes dimensions. Ces machines permettent de combiner plusieurs opérations d’usinage sur une seule plateforme, réduisant ainsi les temps de manutention et améliorant la productivité globale.\n\nAvec un diamètre maximal usinable de 2 500 mm, une capacité de charge jusqu’à 80 000 kg et des longueurs de banc pouvant atteindre 24 000 mm, les tours GEMINIS GM sont particulièrement adaptés aux pièces techniques à forte valeur ajoutée, utilisées dans les secteurs de l’énergie, de l’aéronautique, de la mécanique lourde et des équipements industriels spécifiques.\n\nLes machines GEMINIS GM offrent un excellent compromis entre polyvalence et capacité, permettant aux industriels d’accéder à des solutions d’usinage multiprocess haut de gamme tout en maîtrisant leur investissement. Leur fiabilité et leur rigidité structurelle garantissent une performance durable, même dans des conditions de production intensives.",
         "photo": "/images/machines/geminis/gm7.webp"
       },
       {
@@ -161,7 +161,7 @@
         "sous_categorie": "TOURNAGE",
         "type": "Tour conventionnel à variateur de vitesses",
         "capacite": "Ømaxi usinable 940 mm / Lg banc 10.000mm",
-        "description": "Tour conventionnel à variateur de vitesses\n\nLa gamme ZMM CUXXRD regroupe des tours conventionnels équipés d’un variateur de vitesses, offrant une plus grande souplesse d’utilisation et un meilleur contrôle des conditions de coupe. Cette configuration permet d’adapter précisément la vitesse aux matériaux usinés et aux dimensions des pièces.\n\nAvec un diamètre maximal usinable de 940 mm et une longueur de banc allant jusqu’à 10 000 mm, ces machines sont particulièrement adaptées à l’usinage de pièces longues et lourdes, dans des secteurs comme la mécanique lourde, la maintenance industrielle, l’énergie ou les ateliers de réparation spécialisés.\n\nEn, les ZMM CUXXRD offrent un excellent compromis entre performance et simplicité, tout en conservant une grande robustesse structurelle, gage de fiabilité sur le long terme.",
+        "description": "Tour conventionnel à variateur de vitesses\n\nLa gamme ZMM CUXXRD regroupe des tours conventionnels équipés d’un variateur de vitesses, offrant une plus grande souplesse d’utilisation et un meilleur contrôle des conditions de coupe. Cette configuration permet d’adapter précisément la vitesse aux matériaux usinés et aux dimensions des pièces.\n\nAvec un diamètre maximal usinable de 940 mm et une longueur de banc allant jusqu’à 10 000 mm, ces machines sont particulièrement adaptées à l’usinage de pièces longues et lourdes, dans des secteurs comme la mécanique lourde, la maintenance industrielle, l’énergie ou les ateliers de réparation spécialisés.\n\nLes ZMM CUXXRD offrent un excellent compromis entre performance et simplicité, tout en conservant une grande robustesse structurelle, gage de fiabilité sur le long terme.",
         "photo": "/images/machines/zmm/cuxxrd.webp"
       },
       {
@@ -554,7 +554,7 @@
         "sous_categorie": "FRAISAGE",
         "type": "Fraiseuse à banc fixe (table mobile)",
         "capacite": "Course verticale 1.600mm, course bélier jusqu'à 1.500mm",
-        "description": "Fraiseuse à banc fixe (table mobile)\n\nLes fraiseuses SORALUCE de la gamme T sont conçues pour l’usinage précis de pièces lourdes sur des machines à banc fixe avec table mobile, offrant une excellente stabilité géométrique. Cette configuration est particulièrement adaptée aux opérations nécessitant une grande précision tout en conservant une bonne flexibilité d’usinage.\n\nAvec une course verticale de 1 600 mm et une course de bélier pouvant atteindre 1 500 mm, ces machines sont utilisées dans la mécanique lourde, la fabrication de pièces industrielles, l’énergie et les ateliers de sous-traitance spécialisés.\n\nEn, les SORALUCE T restent des machines de référence, reconnues pour leur robustesse, leur longévité et leur capacité à maintenir des tolérances serrées sur des pièces de grande dimension.",
+        "description": "Fraiseuse à banc fixe (table mobile)\n\nLes fraiseuses SORALUCE de la gamme T sont conçues pour l’usinage précis de pièces lourdes sur des machines à banc fixe avec table mobile, offrant une excellente stabilité géométrique. Cette configuration est particulièrement adaptée aux opérations nécessitant une grande précision tout en conservant une bonne flexibilité d’usinage.\n\nAvec une course verticale de 1 600 mm et une course de bélier pouvant atteindre 1 500 mm, ces machines sont utilisées dans la mécanique lourde, la fabrication de pièces industrielles, l’énergie et les ateliers de sous-traitance spécialisés.\n\nLes SORALUCE T restent des machines de référence, reconnues pour leur robustesse, leur longévité et leur capacité à maintenir des tolérances serrées sur des pièces de grande dimension.",
         "photo": "/images/machines/soraluce/serie-t.webp"
       },
       {
@@ -586,7 +586,7 @@
         "sous_categorie": "FRAISAGE",
         "type": "Fraiseuse à colonne mobile de grandes dimensions",
         "capacite": "Course verticale jusqu'à 8.000mm, course bélier 2.200mm",
-        "description": "Fraiseuse à colonne mobile de grandes dimensions\n\nLes fraiseuses SORALUCE de la gamme F sont destinées à l’usinage de très grandes pièces, avec des besoins importants en course verticale et en capacité d’usinage. Cette gamme est conçue pour les applications industrielles les plus exigeantes en termes de dimensions et de stabilité.\n\nAvec une course verticale pouvant atteindre 8 000 mm et une course de bélier de 2 200 mm, ces machines sont utilisées dans les secteurs de la mécanique lourde, de l’énergie, de l’aéronautique lourde, de la construction industrielle et des grandes structures mécaniques.\n\nEn, les SORALUCE F sont considérées comme des investissements industriels stratégiques, offrant une capacité d’usinage exceptionnelle tout en conservant une excellente précision sur le long terme.",
+        "description": "Fraiseuse à colonne mobile de grandes dimensions\n\nLes fraiseuses SORALUCE de la gamme F sont destinées à l’usinage de très grandes pièces, avec des besoins importants en course verticale et en capacité d’usinage. Cette gamme est conçue pour les applications industrielles les plus exigeantes en termes de dimensions et de stabilité.\n\nAvec une course verticale pouvant atteindre 8 000 mm et une course de bélier de 2 200 mm, ces machines sont utilisées dans les secteurs de la mécanique lourde, de l’énergie, de l’aéronautique lourde, de la construction industrielle et des grandes structures mécaniques.\n\nLes SORALUCE F sont considérées comme des investissements industriels stratégiques, offrant une capacité d’usinage exceptionnelle tout en conservant une excellente précision sur le long terme.",
         "photo": "/images/machines/soraluce/serie-f.webp"
       },
       {
@@ -618,7 +618,7 @@
         "sous_categorie": "FRAISAGE",
         "type": "Fraiseuse à portique à grand dynanisme",
         "capacite": "Course transversale en Z jusqu'à 5.000mm, course bélier jusqu'à 2.500mm",
-        "description": "Fraiseuse à portique à grand dynamisme\n\nLes fraiseuses SORALUCE de la gamme H sont conçues pour allier grandes dimensions et haut dynamisme d’usinage. Elles permettent de maintenir des vitesses d’usinage élevées tout en conservant une excellente précision, même sur des pièces massives.\n\nAvec une course transversale en Z pouvant atteindre 5 000 mm et une course de bélier jusqu’à 2 500 mm, ces machines sont utilisées dans les secteurs de l’aéronautique, de l’énergie, de la mécanique lourde de précision et des structures complexes.\n\nEn, les SORALUCE H offrent une solution industrielle haut de gamme, combinant capacité, dynamisme et fiabilité, idéale pour les ateliers spécialisés dans les grandes pièces à forte valeur ajoutée.",
+        "description": "Fraiseuse à portique à grand dynamisme\n\nLes fraiseuses SORALUCE de la gamme H sont conçues pour allier grandes dimensions et haut dynamisme d’usinage. Elles permettent de maintenir des vitesses d’usinage élevées tout en conservant une excellente précision, même sur des pièces massives.\n\nAvec une course transversale en Z pouvant atteindre 5 000 mm et une course de bélier jusqu’à 2 500 mm, ces machines sont utilisées dans les secteurs de l’aéronautique, de l’énergie, de la mécanique lourde de précision et des structures complexes.\n\nLes SORALUCE H offrent une solution industrielle haut de gamme, combinant capacité, dynamisme et fiabilité, idéale pour les ateliers spécialisés dans les grandes pièces à forte valeur ajoutée.",
         "photo": "/images/machines/soraluce/serie-f.webp"
       },
       {
@@ -765,7 +765,7 @@
         "sous_categorie": "RECTIFICATION",
         "type": "Machine de rectification cylindrique exterieure",
         "capacite": "Ømaxi rectifiable 1.560mm, Lg jusqu'à 10.000mm, charge maxi 15.000kg",
-        "description": "Machine de rectification cylindrique extérieure\n\nLes machines DANOBAT de la gamme xG sont conçues pour la rectification cylindrique extérieure de très grande capacité, avec un niveau élevé de précision, de rigidité et de stabilité thermique. Elles s’adressent aux applications industrielles les plus exigeantes, notamment pour les pièces longues et lourdes.\n\nCapables de rectifier des pièces jusqu’à 1 560 mm de diamètre, 10 000 mm de longueur et 15 000 kg, ces machines sont utilisées dans les secteurs de l’énergie, de l’aéronautique, de la mécanique lourde et des composants critiques.\nEn, les xG conservent un positionnement premium, offrant une solution de rectification lourde de très haut niveau avec un investissement optimisé.",
+        "description": "Machine de rectification cylindrique extérieure\n\nLes machines DANOBAT de la gamme xG sont conçues pour la rectification cylindrique extérieure de très grande capacité, avec un niveau élevé de précision, de rigidité et de stabilité thermique. Elles s’adressent aux applications industrielles les plus exigeantes, notamment pour les pièces longues et lourdes.\n\nCapables de rectifier des pièces jusqu’à 1 560 mm de diamètre, 10 000 mm de longueur et 15 000 kg, ces machines sont utilisées dans les secteurs de l’énergie, de l’aéronautique, de la mécanique lourde et des composants critiques.\nLes xG conservent un positionnement premium, offrant une solution de rectification lourde de très haut niveau avec un investissement optimisé.",
         "photo": "/images/machines/danobat/xg.webp"
       },
       {
@@ -1284,7 +1284,7 @@
         "sous_categorie": "CONTRÔLE DIMENSIONNEL",
         "type": "Bras de mesure",
         "capacite": "Avec des bras jusqu'à 4.500mm d'envergure",
-        "description": "Bras de mesure\n\nLes bras de mesure WENZEL de la gamme WM-MMA offrent une solution de contrôle dimensionnel mobile, idéale pour les inspections directement en atelier ou sur des pièces difficilement déplaçables.\n\nAvec des bras pouvant atteindre 4 500 mm d’envergure, ces équipements sont utilisés pour le contrôle rapide, la validation de pièces, la maintenance industrielle et le contrôle en production.\n\nEn, les bras de mesure WENZEL WM-MMA constituent une solution flexible et économique, complémentaire aux MMT fixes pour renforcer le contrôle qualité industriel.",
+        "description": "Bras de mesure\n\nLes bras de mesure WENZEL de la gamme WM-MMA offrent une solution de contrôle dimensionnel mobile, idéale pour les inspections directement en atelier ou sur des pièces difficilement déplaçables.\n\nAvec des bras pouvant atteindre 4 500 mm d’envergure, ces équipements sont utilisés pour le contrôle rapide, la validation de pièces, la maintenance industrielle et le contrôle en production.\n\nLes bras de mesure WENZEL WM-MMA constituent une solution flexible et économique, complémentaire aux MMT fixes pour renforcer le contrôle qualité industriel.",
         "photo": "/images/machines/wenzel/wm-mma.avif"
       },
       {
@@ -1706,7 +1706,7 @@
         "sous_categorie": "PLIAGE",
         "type": "Plieuse gamme production",
         "capacite": "Longueur de pliage jusqu'à 6.000mm, et puissance jusqu'à 400T",
-        "description": "Plieuse, gamme production\n\nLes presses plieuses Euromaster S sont destinées aux environnements de production intensive, avec des besoins élevés en cadence et en répétabilité. Leur conception robuste permet une utilisation continue tout en conservant une grande précision.\n\nElles sont très présentes en tôlerie industrielle, chaudronnerie et production en série.\nEn, elles offrent une excellente performance industrielle à coût maîtrisé.",
+        "description": "Plieuse, gamme production\n\nLes presses plieuses Euromaster S sont destinées aux environnements de production intensive, avec des besoins élevés en cadence et en répétabilité. Leur conception robuste permet une utilisation continue tout en conservant une grande précision.\n\nElles sont très présentes en tôlerie industrielle, chaudronnerie et production en série.\nElles offrent une excellente performance industrielle à coût maîtrisé.",
         "photo": "/images/machines/haco/euromaster-s.webp"
       },
       {
@@ -1738,7 +1738,7 @@
         "sous_categorie": "PLIAGE",
         "type": "Plieuse gamme grande capacité",
         "capacite": "En tandem ou tridem, puissance de 400T à 1.200T",
-        "description": "Plieuse, grande capacité (tandem / tridem)\n\nLes presses plieuses HACO HDSY sont conçues pour le pliage de très grandes pièces, avec des configurations en tandem ou tridem. Elles répondent aux besoins de la chaudronnerie lourde et des applications industrielles de grande envergure.\n\nEn, ces machines représentent une solution stratégique pour accéder à de très fortes capacités de pliage avec un investissement optimisé.",
+        "description": "Plieuse, grande capacité (tandem / tridem)\n\nLes presses plieuses HACO HDSY sont conçues pour le pliage de très grandes pièces, avec des configurations en tandem ou tridem. Elles répondent aux besoins de la chaudronnerie lourde et des applications industrielles de grande envergure.\n\nCes machines représentent une solution stratégique pour accéder à de très fortes capacités de pliage avec un investissement optimisé.",
         "photo": "/images/machines/haco/hdsy.webp"
       },
       {
@@ -1786,7 +1786,7 @@
         "sous_categorie": "ROULAGE",
         "type": "Rouleuse 4 rouleaux",
         "capacite": "Rouleuse hydraulique 4 rouleaux, pré-cintrage automatique, forte épaisseur",
-        "description": "Rouleuse 4 rouleaux\n\nLes rouleuses HACO 4HBR offrent une plus grande précision et répétabilité dans les opérations de roulage. Elles sont adaptées aux ateliers recherchant une meilleure maîtrise des géométries et une productivité accrue.\n\nEn, elles constituent une solution performante pour le roulage industriel.",
+        "description": "Rouleuse 4 rouleaux\n\nLes rouleuses HACO 4HBR offrent une plus grande précision et répétabilité dans les opérations de roulage. Elles sont adaptées aux ateliers recherchant une meilleure maîtrise des géométries et une productivité accrue.\n\nElles constituent une solution performante pour le roulage industriel.",
         "photo": "/images/machines/haco/4hbr.webp"
       },
       {
@@ -1818,7 +1818,7 @@
         "sous_categorie": "DECOUPE LASER",
         "type": "Machine de découpe laser fibre tôle double table",
         "capacite": "Pour format jusqu'à 2.500 x 6.000mm, puissance jusqu'à 12kW",
-        "description": "Machine de découpe laser fibre tôle, double table\n\nLa gamme HFL CEW est destinée à la production laser fibre à cadence élevée, grâce à une configuration double table optimisant les temps de chargement et déchargement.\n\nCes machines sont très utilisées en tôlerie industrielle et en production série.\nEn, elles conservent une forte valeur technologique.",
+        "description": "Machine de découpe laser fibre tôle, double table\n\nLa gamme HFL CEW est destinée à la production laser fibre à cadence élevée, grâce à une configuration double table optimisant les temps de chargement et déchargement.\n\nCes machines sont très utilisées en tôlerie industrielle et en production série.\nElles conservent une forte valeur technologique.",
         "photo": "/images/machines/haco/hfl-cew.webp"
       },
       {
@@ -2000,7 +2000,7 @@
         "sous_categorie": "DEBIT",
         "type": "Scie circulaire d'atelier",
         "capacite": "Pour Ømaxi 120mm, ouverture d'étau 200mm",
-        "description": "Scie circulaire d’atelier\n\nLes scies circulaires IMET SIRIO sont destinées aux applications de débit précis en atelier, notamment pour les petites sections et les pièces nécessitant une bonne qualité de coupe. Leur conception compacte permet une intégration facile dans les ateliers.\n\nAvec une capacité jusqu’à 120 mm de diamètre et une ouverture d’étau de 200 mm, ces machines sont utilisées en mécanique générale, maintenance, fabrication de petites séries et ateliers polyvalents.\nEn, les IMET SIRIO sont appréciées pour leur précision, leur fiabilité et leur simplicité d’utilisation.",
+        "description": "Scie circulaire d’atelier\n\nLes scies circulaires IMET SIRIO sont destinées aux applications de débit précis en atelier, notamment pour les petites sections et les pièces nécessitant une bonne qualité de coupe. Leur conception compacte permet une intégration facile dans les ateliers.\n\nAvec une capacité jusqu’à 120 mm de diamètre et une ouverture d’étau de 200 mm, ces machines sont utilisées en mécanique générale, maintenance, fabrication de petites séries et ateliers polyvalents.\nLes IMET SIRIO sont appréciées pour leur précision, leur fiabilité et leur simplicité d’utilisation.",
         "photo": "/images/machines/imet/sirio.webp",
         "etiquettes": [
           "accessible"
@@ -2258,7 +2258,7 @@
         "sous_categorie": "DEBIT",
         "type": "Scie circulaire abrasive semi-automatique pour acier sous arrosage",
         "capacite": "Pour Ømaxi 100mm, pour Ømaxi en tube 140mm , ouverture d'étau 180mm",
-        "description": "Scie circulaire abrasive semi-automatique pour acier sous arrosage\n\nLes machines TYRO Aqualab sont conçues pour le débit acier sous arrosage, permettant une meilleure maîtrise thermique et une qualité de coupe améliorée par rapport aux solutions abrasives classiques.\n\nElles sont utilisées dans les ateliers nécessitant un meilleur confort d’utilisation, une réduction de l’échauffement et une coupe plus régulière.\nEn, les Aqualab représentent une solution fiable et durable, adaptée aux usages intensifs.",
+        "description": "Scie circulaire abrasive semi-automatique pour acier sous arrosage\n\nLes machines TYRO Aqualab sont conçues pour le débit acier sous arrosage, permettant une meilleure maîtrise thermique et une qualité de coupe améliorée par rapport aux solutions abrasives classiques.\n\nElles sont utilisées dans les ateliers nécessitant un meilleur confort d’utilisation, une réduction de l’échauffement et une coupe plus régulière.\nLes Aqualab représentent une solution fiable et durable, adaptée aux usages intensifs.",
         "photo": "/images/machines/tyro/aqualab.webp",
         "etiquettes": [
           "accessible"
@@ -2293,7 +2293,7 @@
         "sous_categorie": "AMENAGE",
         "type": "Table à rouleaux lourde pour scie à ruban, perçeuses, poinçonneuse",
         "capacite": "Longueur utile jusqu'à 12 000 mm ; Largeur utile : 300 mm à 1 200 mm ; Charge utile jusquà 250kg/m",
-        "description": "Table à rouleaux lourde\n\nLa gamme TRS regroupe des tables à rouleaux lourdes, destinées à la manutention de profilés et pièces longues et lourdes. Elles sont conçues pour supporter des charges élevées tout en assurant un guidage fluide.\n\nTrès utilisées en charpente métallique et chaudronnerie lourde, elles conservent une forte valeur d’usage en.",
+        "description": "Table à rouleaux lourde\n\nLa gamme TRS regroupe des tables à rouleaux lourdes, destinées à la manutention de profilés et pièces longues et lourdes. Elles sont conçues pour supporter des charges élevées tout en assurant un guidage fluide.\n\nTrès utilisées en charpente métallique et chaudronnerie lourde, elles conservent une forte valeur d’usage.",
         "photo": "/images/machines/tyro/trs.webp"
       },
       {
@@ -2325,7 +2325,7 @@
         "sous_categorie": "AMENAGE",
         "type": "Butée de mesure à déplacement volant adaptable sur scie ou poinçonneuse",
         "capacite": "Pour largeur 200mm ou 400mm, pour longueur jusquà 6.000mm en standard.",
-        "description": "Butée de mesure à déplacement manuel\n\nLa VISIONIC est une butée de mesure adaptable, offrant un positionnement précis par déplacement au volant. Elle est idéale pour les ateliers recherchant une solution flexible et robuste.\n\nElle est largement utilisée en débit acier et aluminium, sur machines existantes.\nEn, elle constitue une solution simple et durable.",
+        "description": "Butée de mesure à déplacement manuel\n\nLa VISIONIC est une butée de mesure adaptable, offrant un positionnement précis par déplacement au volant. Elle est idéale pour les ateliers recherchant une solution flexible et robuste.\n\nElle est largement utilisée en débit acier et aluminium, sur machines existantes.\nElle constitue une solution simple et durable.",
         "photo": "/images/machines/tyro/visionic.webp"
       },
       {
@@ -2357,7 +2357,7 @@
         "sous_categorie": "AMENAGE",
         "type": "Butée de mesure automatique adaptable sur scie ou poinçonneuse",
         "capacite": "Pour 40kg/m ou 150kg/m, et jusqu'à 8.000mm en standard.",
-        "description": "Butée de mesure automatique\n\nLa VISUMATIC est une butée de mesure automatique conçue pour les environnements de production, avec des exigences élevées en cadence et précision. Elle permet d’optimiser les flux et de réduire les erreurs opérateur.\n\nTrès recherchée en, elle constitue une brique clé d’automatisation légère pour les ateliers de chaudronnerie et de débit.",
+        "description": "Butée de mesure automatique\n\nLa VISUMATIC est une butée de mesure automatique conçue pour les environnements de production, avec des exigences élevées en cadence et précision. Elle permet d’optimiser les flux et de réduire les erreurs opérateur.\n\nTrès recherchée, elle constitue une brique clé d’automatisation légère pour les ateliers de chaudronnerie et de débit.",
         "photo": "/images/machines/tyro/visumatic.webp"
       },
       {
@@ -2486,7 +2486,7 @@
         "sous_categorie": "STOCKAGE",
         "type": "Système de stockage en nid d'abeille pour tôles ou barres",
         "capacite": "Hauteur jusqu'à 20 mètres, Longueur des casiers jusqu'à 12 mètres, charge jusqu'à 8 tonnes.",
-        "description": "Système de stockage en nid d’abeille pour tôles ou barres\n\nLe LogiComb repose sur une architecture en nid d’abeille, permettant un stockage horizontal organisé et une excellente visibilité des matières. Cette solution est particulièrement adaptée aux ateliers recherchant une approche simple et efficace pour le rangement des tôles et barres.\n\nUtilisé en chaudronnerie, serrurerie industrielle et tôlerie, le LogiComb facilite l’identification des références et réduit les temps de recherche matière.\nEn, il constitue une solution robuste et rationnelle, très appréciée pour sa simplicité d’exploitation.",
+        "description": "Système de stockage en nid d’abeille pour tôles ou barres\n\nLe LogiComb repose sur une architecture en nid d’abeille, permettant un stockage horizontal organisé et une excellente visibilité des matières. Cette solution est particulièrement adaptée aux ateliers recherchant une approche simple et efficace pour le rangement des tôles et barres.\n\nUtilisé en chaudronnerie, serrurerie industrielle et tôlerie, le LogiComb facilite l’identification des références et réduit les temps de recherche matière.\nIl constitue une solution robuste et rationnelle, très appréciée pour sa simplicité d’exploitation.",
         "photo": "/images/machines/logitower/logicomb.webp"
       },
       {
