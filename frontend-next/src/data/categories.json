@@ -1032,7 +1032,8 @@
         "modele": "diabolo / 2P / XL",
         "categorie": "Usinage",
         "categories": [
-          "Usinage"
+          "Usinage",
+          "Chaudronnerie"
         ],
         "sous_categorie": "EBAVURAGE",
         "type": "Tonneau d'ébavurage",
@@ -1440,13 +1441,14 @@
         "photo": "/images/machines/thiel/traco.webp"
       },
       {
-        "slug": "cincinnati-perceuse-a-colonne-usinage",
+        "slug": "cincinnati-perceuse-a-colonne",
         "designation": "CINCINNATI VR Perceuse à colonne",
         "fabricant": "CINCINNATI VR",
         "fabricant_slug": "cincinnati",
         "modele": "Perceuse à colonne",
         "categorie": "Usinage",
         "categories": [
+          "Usinage",
           "Chaudronnerie"
         ],
         "sous_categorie": "PERCAGE",
@@ -1456,13 +1458,14 @@
         "photo": "/images/machines/cincinnati/perceuse-colonne.webp"
       },
       {
-        "slug": "cincinnati-perceuse-automatique-usinage",
+        "slug": "cincinnati-perceuse-automatique",
         "designation": "CINCINNATI VR Perceuse automatique",
         "fabricant": "CINCINNATI VR",
         "fabricant_slug": "cincinnati",
         "modele": "Perceuse automatique",
         "categorie": "Usinage",
         "categories": [
+          "Usinage",
           "Chaudronnerie"
         ],
         "sous_categorie": "PERCAGE",
@@ -1472,13 +1475,14 @@
         "photo": "/images/machines/cincinnati/perceuse-auto.webp"
       },
       {
-        "slug": "cincinnati-perceuse-d-etabli-usinage",
+        "slug": "cincinnati-perceuse-d-etabli",
         "designation": "CINCINNATI VR Perceuse d'établi",
         "fabricant": "CINCINNATI VR",
         "fabricant_slug": "cincinnati",
         "modele": "Perceuse d'établi",
         "categorie": "Usinage",
         "categories": [
+          "Usinage",
           "Chaudronnerie"
         ],
         "sous_categorie": "PERCAGE",
@@ -2093,6 +2097,7 @@
         "modele": "Perceuse à colonne",
         "categorie": "Chaudronnerie",
         "categories": [
+          "Usinage",
           "Chaudronnerie"
         ],
         "sous_categorie": "PERCAGE",
@@ -2109,6 +2114,7 @@
         "modele": "Perceuse automatique",
         "categorie": "Chaudronnerie",
         "categories": [
+          "Usinage",
           "Chaudronnerie"
         ],
         "sous_categorie": "PERCAGE",
@@ -2125,6 +2131,7 @@
         "modele": "Perceuse d'établi",
         "categorie": "Chaudronnerie",
         "categories": [
+          "Usinage",
           "Chaudronnerie"
         ],
         "sous_categorie": "PERCAGE",
@@ -2361,6 +2368,7 @@
         "modele": "diabolo / 2P / XL",
         "categorie": "Chaudronnerie",
         "categories": [
+          "Usinage",
           "Chaudronnerie"
         ],
         "sous_categorie": "EBAVURAGE",
@@ -2514,7 +2522,7 @@
         "photo": "/images/machines/logitower/inloader.webp"
       },
       {
-        "slug": "thiel-multi-chaudronnerie",
+        "slug": "thiel-multi",
         "designation": "THIEL Multi",
         "fabricant": "THIEL",
         "fabricant_slug": "thiel",
@@ -2531,7 +2539,7 @@
         "photo": "/images/machines/thiel/multi.webp"
       },
       {
-        "slug": "thiel-jumbo-chaudronnerie",
+        "slug": "thiel-jumbo",
         "designation": "THIEL Jumbo",
         "fabricant": "THIEL",
         "fabricant_slug": "thiel",
@@ -2548,7 +2556,7 @@
         "photo": "/images/machines/thiel/jumbo.webp"
       },
       {
-        "slug": "thiel-modul-chaudronnerie",
+        "slug": "thiel-modul",
         "designation": "THIEL Modul",
         "fabricant": "THIEL",
         "fabricant_slug": "thiel",
@@ -2565,7 +2573,7 @@
         "photo": "/images/machines/thiel/modul.webp"
       },
       {
-        "slug": "thiel-resto-chaudronnerie",
+        "slug": "thiel-resto",
         "designation": "THIEL Resto",
         "fabricant": "THIEL",
         "fabricant_slug": "thiel",
@@ -2582,7 +2590,7 @@
         "photo": "/images/machines/thiel/resto.webp"
       },
       {
-        "slug": "thiel-plato-chaudronnerie",
+        "slug": "thiel-plato",
         "designation": "THIEL Plato",
         "fabricant": "THIEL",
         "fabricant_slug": "thiel",
@@ -2599,7 +2607,7 @@
         "photo": "/images/machines/thiel/plato.webp"
       },
       {
-        "slug": "thiel-ultra-chaudronnerie",
+        "slug": "thiel-ultra",
         "designation": "THIEL Ultra",
         "fabricant": "THIEL",
         "fabricant_slug": "thiel",
@@ -2616,7 +2624,7 @@
         "photo": "/images/machines/thiel/ultra.webp"
       },
       {
-        "slug": "thiel-combi-chaudronnerie",
+        "slug": "thiel-combi",
         "designation": "THIEL Combi",
         "fabricant": "THIEL",
         "fabricant_slug": "thiel",
@@ -2633,7 +2641,7 @@
         "photo": "/images/machines/thiel/combi.webp"
       },
       {
-        "slug": "thiel-verto-chaudronnerie",
+        "slug": "thiel-verto",
         "designation": "THIEL Verto",
         "fabricant": "THIEL",
         "fabricant_slug": "thiel",
@@ -2650,7 +2658,7 @@
         "photo": "/images/machines/thiel/verto.webp"
       },
       {
-        "slug": "thiel-traco-chaudronnerie",
+        "slug": "thiel-traco",
         "designation": "THIEL Traco",
         "fabricant": "THIEL",
         "fabricant_slug": "thiel",

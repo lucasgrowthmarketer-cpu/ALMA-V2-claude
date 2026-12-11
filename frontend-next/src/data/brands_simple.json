@@ -34,7 +34,7 @@
       "PERCAGE"
     ],
     "description": "Fabricant français de perceuses industrielles de haute qualité.",
-    "machine_count": 6
+    "machine_count": 3
   },
   {
     "slug": "cmz",
@@ -234,7 +234,7 @@
       "EBAVURAGE"
     ],
     "description": "Fabricant français de solutions d'ébavurage innovantes pour l'industrie.",
-    "machine_count": 7
+    "machine_count": 6
   },
   {
     "slug": "thiel",
@@ -247,7 +247,7 @@
       "STOCKAGE"
     ],
     "description": "Thiel est un fabricant Hollandais qui a developpé une gamme de système de rangement manuel innovant pour gagner de la place et améliorer le rangement.",
-    "machine_count": 18
+    "machine_count": 9
   },
   {
     "slug": "tornos",

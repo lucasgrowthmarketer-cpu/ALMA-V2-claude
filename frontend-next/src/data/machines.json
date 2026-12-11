@@ -1014,7 +1014,8 @@
     "modele": "diabolo / 2P / XL",
     "categorie": "Usinage",
     "categories": [
-      "Usinage"
+      "Usinage",
+      "Chaudronnerie"
     ],
     "sous_categorie": "EBAVURAGE",
     "type": "Tonneau d'ébavurage",
@@ -1752,6 +1753,7 @@
     "modele": "Perceuse à colonne",
     "categorie": "Chaudronnerie",
     "categories": [
+      "Usinage",
       "Chaudronnerie"
     ],
     "sous_categorie": "PERCAGE",
@@ -1768,6 +1770,7 @@
     "modele": "Perceuse automatique",
     "categorie": "Chaudronnerie",
     "categories": [
+      "Usinage",
       "Chaudronnerie"
     ],
     "sous_categorie": "PERCAGE",
@@ -1784,6 +1787,7 @@
     "modele": "Perceuse d'établi",
     "categorie": "Chaudronnerie",
     "categories": [
+      "Usinage",
       "Chaudronnerie"
     ],
     "sous_categorie": "PERCAGE",
@@ -2013,22 +2017,6 @@
     "photo": "/images/machines/tyro/visumatic.webp"
   },
   {
-    "slug": "spaleck-diabolo-2p-xl",
-    "designation": "SPALECK diabolo / 2P / XL",
-    "fabricant": "SPALECK",
-    "fabricant_slug": "spaleck",
-    "modele": "diabolo / 2P / XL",
-    "categorie": "Chaudronnerie",
-    "categories": [
-      "Chaudronnerie"
-    ],
-    "sous_categorie": "EBAVURAGE",
-    "type": "Tonneau d'ébavurage",
-    "capacite": "Cuve de diamètre de 360mm, et longueur jusqu'à 1.750mm",
-    "description": "Tonneaux d’ébavurage\n\nLes tonneaux d’ébavurage SPALECK Diabolo, 2P et XL s’appuient sur plus de cinquante ans de développement continu, offrant une solution fiable pour l’ébavurage, l’adoucissage et l’homogénéisation de pièces métalliques. Leur conception robuste et simple en fait des machines particulièrement adaptées aux ateliers de chaudronnerie et de mécanique.\n\nAvec des cuves de 360 mm de diamètre et des longueurs jusqu’à 1 750 mm, ces équipements conviennent au traitement de lots variés, en petites et moyennes séries.\nChez Alma, ils sont recherchés pour leur durabilité, leur facilité d’exploitation et leur qualité de finition constante.",
-    "photo": "/images/machines/spaleck/diabolo.webp"
-  },
-  {
     "slug": "spaleck-mdl-400",
     "designation": "SPALECK MDL 400",
     "fabricant": "SPALECK",
@@ -2190,46 +2178,12 @@
     "photo": "/images/machines/thiel/multi.webp"
   },
   {
-    "slug": "thiel-multi-chaudronnerie",
-    "designation": "THIEL Multi",
-    "fabricant": "THIEL",
-    "fabricant_slug": "thiel",
-    "modele": "Multi",
-    "categorie": "Chaudronnerie",
-    "categories": [
-      "Usinage",
-      "Chaudronnerie"
-    ],
-    "sous_categorie": "STOCKAGE",
-    "type": "Système de rangement de barres à tiroir simple ou double face",
-    "capacite": "Longueur jusqu'à 6.000mm, charge par tiroir jusqu'à 1T",
-    "description": "Rayonnage double à déroulement <1000 kg. Rayonnage double à déroulement permettant un gain de place considérable pour le stockage de produits longs et divers produits. Les bras porteurs se retirent facilement à la main, à 100% et en toute sécurité. Construction stable, soudée et démontable. Les bras porteurs sont pourvus de roulements INA lubrifiés à vie et équipés d’une épaisse bague extérieure supplémentaire. Les matériaux courts et flexibles peuvent éventuellement être placés dans des cassettes.",
-    "photo": "/images/machines/thiel/multi.webp"
-  },
-  {
     "slug": "thiel-jumbo",
     "designation": "THIEL Jumbo",
     "fabricant": "THIEL",
     "fabricant_slug": "thiel",
     "modele": "Jumbo",
     "categorie": "Usinage",
-    "categories": [
-      "Usinage",
-      "Chaudronnerie"
-    ],
-    "sous_categorie": "STOCKAGE",
-    "type": "Système de rangement de barres à tiroir simple ou double face pour charges lourdes",
-    "capacite": "Longueur jusqu'à 12.000mm, charge par tiroir jusqu'à 7,5T",
-    "description": "Rayonnage double à déroulement <7500 kg Rayonnage double à déroulement permettant un gain de place considérable pour le stockage de divers produits devant être facilement et rapidement accessibles. Les bras porteurs qui peuvent être déroulés à 100% et qui sont manipulés à l’aide d’un levier manuel reposent sur des rouleaux en acier trempé et sont pourvus de roulements INA lubrifiés à vie. Des matériaux courts et flexibles peuvent éventuellement être placés dans des cassettes. Les bras conviennent pour une répartition des compartiments variable à l’aide de broches réglables.",
-    "photo": "/images/machines/thiel/jumbo.webp"
-  },
-  {
-    "slug": "thiel-jumbo-chaudronnerie",
-    "designation": "THIEL Jumbo",
-    "fabricant": "THIEL",
-    "fabricant_slug": "thiel",
-    "modele": "Jumbo",
-    "categorie": "Chaudronnerie",
     "categories": [
       "Usinage",
       "Chaudronnerie"
@@ -2258,46 +2212,12 @@
     "photo": "/images/machines/thiel/modul.webp"
   },
   {
-    "slug": "thiel-modul-chaudronnerie",
-    "designation": "THIEL Modul",
-    "fabricant": "THIEL",
-    "fabricant_slug": "thiel",
-    "modele": "Modul",
-    "categorie": "Chaudronnerie",
-    "categories": [
-      "Usinage",
-      "Chaudronnerie"
-    ],
-    "sous_categorie": "STOCKAGE",
-    "type": "Système de rangement de barres type nid d'abeille",
-    "capacite": "Longueur jusqu'à 6.000mm, charge par tiroir jusqu'à 1,5T",
-    "description": "Système de roulement à cassettes pour produits longs <1500 kg\n\nSystème de roulement à cassettes modulaire pour le stockage de divers produits. La cassette est retirée manuellement, après soulèvement du verrouillage, jusqu’à environ 25%, après quoi le support sur roues prend la cassette qui peut alors être tirée jusqu’à environ 95%. Les cassettes sont automatiquement verrouillées en position enroulée. Construction avec toit disponible en option. Les cassettes conviennent pour une répartition de compartiment variable à l’aide de broches réglables.",
-    "photo": "/images/machines/thiel/modul.webp"
-  },
-  {
     "slug": "thiel-resto",
     "designation": "THIEL Resto",
     "fabricant": "THIEL",
     "fabricant_slug": "thiel",
     "modele": "Resto",
     "categorie": "Usinage",
-    "categories": [
-      "Usinage",
-      "Chaudronnerie"
-    ],
-    "sous_categorie": "STOCKAGE",
-    "type": "Système de rangement de barres diverses dans un minimum de place",
-    "capacite": "Longueur jusqu'à 6.000mm, et jusqu'à 128 compartiments",
-    "description": "Armoire à compartiments\nArmoire à compartiments pour stockage compact de matériel maniable. Le système convient parfaitement pour le stockage de matériaux légers et de pièces restantes. La pose et l’enlèvement s’effectuent manuellement.",
-    "photo": "/images/machines/thiel/resto.webp"
-  },
-  {
-    "slug": "thiel-resto-chaudronnerie",
-    "designation": "THIEL Resto",
-    "fabricant": "THIEL",
-    "fabricant_slug": "thiel",
-    "modele": "Resto",
-    "categorie": "Chaudronnerie",
     "categories": [
       "Usinage",
       "Chaudronnerie"
@@ -2326,46 +2246,12 @@
     "photo": "/images/machines/thiel/plato.webp"
   },
   {
-    "slug": "thiel-plato-chaudronnerie",
-    "designation": "THIEL Plato",
-    "fabricant": "THIEL",
-    "fabricant_slug": "thiel",
-    "modele": "Plato",
-    "categorie": "Chaudronnerie",
-    "categories": [
-      "Usinage",
-      "Chaudronnerie"
-    ],
-    "sous_categorie": "STOCKAGE",
-    "type": "Système de rangement de paquets de tôles avec manipulation par charriot élévateur",
-    "capacite": "Pour des formats jusqu'à 1.500 x 4.000mm et une charge jusqu'à 3T",
-    "description": "Système de stockage à cassettes <3000 kg\nEntrepôt à cassettes très stable pour le stockage de plaques principalement. Les cassettes peuvent être entièrement enlevées à l’aide d’un chariot élévateur à fourche. Construction stable, soudée et démontable dans laquelle les paquets peuvent être stockés en toute sécurité sans les palettes en bois habituelles. Autour, des broches amovibles garantissent un transport sûr de et vers la machine de traitement.",
-    "photo": "/images/machines/thiel/plato.webp"
-  },
-  {
     "slug": "thiel-ultra",
     "designation": "THIEL Ultra",
     "fabricant": "THIEL",
     "fabricant_slug": "thiel",
     "modele": "Ultra",
     "categorie": "Usinage",
-    "categories": [
-      "Usinage",
-      "Chaudronnerie"
-    ],
-    "sous_categorie": "STOCKAGE",
-    "type": "Système de rangement de paquets de tôles par tiroirs",
-    "capacite": "Pour des formats jusqu'à 1.500 x 4.000mm et une charge jusqu'à 1T",
-    "description": "Système à tiroir <1000 kg\nSystème à tiroir pour le stockage de plaques, d’outillage et de produits plats. Construction stable, soudée et démontable sur laquelle sont fixés les rails. Les tiroirs sont pourvus de roulements INA lubrifiés à vie dotés d’une bague extérieure épaisse supplémentaire. Les tiroirs se retirent facilement et en toute sécurité à la main. Les tiroirs présentent en standard un fond ouvert mais peuvent également être réalisés en option avec une plaque de fond en acier ou en bois. Le système peut également être pourvu d’un toit.",
-    "photo": "/images/machines/thiel/ultra.webp"
-  },
-  {
-    "slug": "thiel-ultra-chaudronnerie",
-    "designation": "THIEL Ultra",
-    "fabricant": "THIEL",
-    "fabricant_slug": "thiel",
-    "modele": "Ultra",
-    "categorie": "Chaudronnerie",
     "categories": [
       "Usinage",
       "Chaudronnerie"
@@ -2394,46 +2280,12 @@
     "photo": "/images/machines/thiel/combi.webp"
   },
   {
-    "slug": "thiel-combi-chaudronnerie",
-    "designation": "THIEL Combi",
-    "fabricant": "THIEL",
-    "fabricant_slug": "thiel",
-    "modele": "Combi",
-    "categorie": "Chaudronnerie",
-    "categories": [
-      "Usinage",
-      "Chaudronnerie"
-    ],
-    "sous_categorie": "STOCKAGE",
-    "type": "Système de rangement de paquets de tôles par tiroirs pour charges lourdes avec supports latéraux",
-    "capacite": "Pour des formats jusqu'à 2.000 x 6.000mm et une charge jusqu'à 3T",
-    "description": "Système à tiroir pour le stockage de plaques, d’outillage et d’autres produits. Les tiroirs se retirent 100% facilement et en toute sécurité à la main. Construction stable, soudée et démontable sur laquelle sont fixés les rails qui sont réglables en hauteur (grille 47 mm). Eventuellement, un ou deux côtés peuvent être réalisés avec un avant-corps rabattable avec blocage. Les tiroirs sont pourvus de roulements INA lubrifiés à vie dotés d’une bague extérieure épaisse supplémentaire. Les tiroirs présentent en standard un fond ouvert mais peuvent également être réalisés en option avec une plaque de fond en acier ou en bois. Le système peut également être pourvu d’un toit.",
-    "photo": "/images/machines/thiel/combi.webp"
-  },
-  {
     "slug": "thiel-verto",
     "designation": "THIEL Verto",
     "fabricant": "THIEL",
     "fabricant_slug": "thiel",
     "modele": "Verto",
     "categorie": "Usinage",
-    "categories": [
-      "Usinage",
-      "Chaudronnerie"
-    ],
-    "sous_categorie": "STOCKAGE",
-    "type": "Système de rangement vertical de tôle",
-    "capacite": "Pour des formats jusqu'à 1.500 x 3.000mm et une charge jusqu'à 2T",
-    "description": "Système de stockage vertical\nUnité pour le stockage vertical de plaques. Pourvue de rouleaux du côté d’enlèvement pour un placement et un enlèvement aisé de plaques seules.",
-    "photo": "/images/machines/thiel/verto.webp"
-  },
-  {
-    "slug": "thiel-verto-chaudronnerie",
-    "designation": "THIEL Verto",
-    "fabricant": "THIEL",
-    "fabricant_slug": "thiel",
-    "modele": "Verto",
-    "categorie": "Chaudronnerie",
     "categories": [
       "Usinage",
       "Chaudronnerie"
@@ -2460,71 +2312,6 @@
     "capacite": "Avec des plateaux de dimensions de 800 x 1.200mm, charge 500kg",
     "description": "Unité de stockage\nUnité de stockage et de collecte de composants pour assemblage. Construction robuste levable, empilable et transportable, simple avec chariot élévateur à fourche / chariot à palettes ou grue pour par exemple effectuer un déplacement vers un autre département. Les charges peuvent être rallongées de 45% après verrouillage manuel des deux côtés et peuvent être réalisées à l’aide de bacs en plastique.",
     "photo": "/images/machines/thiel/traco.webp"
-  },
-  {
-    "slug": "thiel-traco-chaudronnerie",
-    "designation": "THIEL Traco",
-    "fabricant": "THIEL",
-    "fabricant_slug": "thiel",
-    "modele": "Traco",
-    "categorie": "Chaudronnerie",
-    "categories": [
-      "Usinage",
-      "Chaudronnerie"
-    ],
-    "sous_categorie": "STOCKAGE",
-    "type": "Système de rangement de boites diverses",
-    "capacite": "Avec des plateaux de dimensions de 800 x 1.200mm, charge 500kg",
-    "description": "Unité de stockage\nUnité de stockage et de collecte de composants pour assemblage. Construction robuste levable, empilable et transportable, simple avec chariot élévateur à fourche / chariot à palettes ou grue pour par exemple effectuer un déplacement vers un autre département. Les charges peuvent être rallongées de 45% après verrouillage manuel des deux côtés et peuvent être réalisées à l’aide de bacs en plastique.",
-    "photo": "/images/machines/thiel/traco.webp"
-  },
-  {
-    "slug": "cincinnati-perceuse-a-colonne-usinage",
-    "designation": "CINCINNATI VR Perceuse à colonne",
-    "fabricant": "CINCINNATI VR",
-    "fabricant_slug": "cincinnati",
-    "modele": "Perceuse à colonne",
-    "categorie": "Usinage",
-    "categories": [
-      "Chaudronnerie"
-    ],
-    "sous_categorie": "PERCAGE",
-    "type": "Perceuse à colonne industrielle",
-    "capacite": "Capacité de perçage adaptée aux pièces de moyenne et grande dimension",
-    "description": "Perceuse à colonne industrielle",
-    "photo": "/images/machines/cincinnati/perceuse-colonne.webp"
-  },
-  {
-    "slug": "cincinnati-perceuse-automatique-usinage",
-    "designation": "CINCINNATI VR Perceuse automatique",
-    "fabricant": "CINCINNATI VR",
-    "fabricant_slug": "cincinnati",
-    "modele": "Perceuse automatique",
-    "categorie": "Usinage",
-    "categories": [
-      "Chaudronnerie"
-    ],
-    "sous_categorie": "PERCAGE",
-    "type": "Perceuse automatique CNC",
-    "capacite": "Cycles de perçage programmables, productivité série",
-    "description": "Perceuse automatique CNC",
-    "photo": "/images/machines/cincinnati/perceuse-auto.webp"
-  },
-  {
-    "slug": "cincinnati-perceuse-d-etabli-usinage",
-    "designation": "CINCINNATI VR Perceuse d'établi",
-    "fabricant": "CINCINNATI VR",
-    "fabricant_slug": "cincinnati",
-    "modele": "Perceuse d'établi",
-    "categorie": "Usinage",
-    "categories": [
-      "Chaudronnerie"
-    ],
-    "sous_categorie": "PERCAGE",
-    "type": "Perceuse d'établi compacte",
-    "capacite": "Format compact pour perçage de pièces de petite et moyenne dimension",
-    "description": "Perceuse d'établi compacte",
-    "photo": "/images/machines/cincinnati/perceuse-etabli.webp"
   },
   {
     "slug": "robojob-turnassist",

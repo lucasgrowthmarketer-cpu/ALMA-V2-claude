@@ -40,10 +40,10 @@ export const organisationJsonLd = ({ nbMarques } = {}) => ({
   ],
   founder: { '@type': 'Person', name: 'Jean-Baptiste Borron' },
   memberOf: { '@type': 'Organization', name: 'Arcane Group' },
-  // Page membre Arcane Group : URL à fournir (voir le rapport du lot 0).
   sameAs: [
     'https://www.linkedin.com/company/alma-machines-outils',
     'https://share.google/hXEfQhul6ZRADjCFx',
+    'https://www.arcane-group.com/alma/machines-outils',
   ],
 });
 

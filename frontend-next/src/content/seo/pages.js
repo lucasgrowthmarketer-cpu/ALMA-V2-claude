@@ -106,6 +106,7 @@ export const gammes = {
 };
 
 // Villes (/machines-outils/[ville]). Marseille : textes du rattrapage de novembre (cahier 3.8).
+// Cannes et Digne-les-Bains : redirigées en 301 (next.config.js), faute de contenu.
 export const villes = {
   marseille: {
     nom: 'Marseille',
@@ -154,22 +155,6 @@ export const villes = {
     title: 'Machines-outils neuves à Gap et dans les Hautes-Alpes | ALMA',
     description:
       "Machines-outils neuves pour les ateliers de Gap et des Hautes-Alpes : usinage, tôlerie, chaudronnerie. En direct constructeur, avec installation et SAV.",
-  },
-  'digne-les-bains': {
-    nom: 'Digne-les-Bains',
-    // Aucun contenu de ville pour l'instant (la page affiche « Ville non trouvée ») : hors index et hors sitemap.
-    noindex: true,
-    title: 'Machines-outils neuves à Digne-les-Bains (04) | ALMA',
-    description:
-      "Machines-outils neuves pour les ateliers de Digne-les-Bains et des Alpes-de-Haute-Provence : usinage, tôlerie. En direct constructeur, avec installation et SAV.",
-  },
-  cannes: {
-    nom: 'Cannes',
-    // Aucun contenu de ville pour l'instant (la page affiche « Ville non trouvée ») : hors index et hors sitemap.
-    noindex: true,
-    title: 'Machines-outils neuves à Cannes et dans le pays cannois | ALMA',
-    description:
-      "Machines-outils neuves pour les ateliers de Cannes et de l'ouest des Alpes-Maritimes : usinage, tôlerie, chaudronnerie. En direct constructeur, avec SAV.",
   },
 };
 
