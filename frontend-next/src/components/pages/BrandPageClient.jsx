@@ -86,6 +86,9 @@ const BrandPage = ({ brandSlug, descriptionInitiale = null }) => {
   const brandMachines = machinesData.filter(m => m.fabricant_slug === brandSlug);
   const brandCatalogue = getBrandCatalogue(brandSlug);
   const accessibleModels = brandMachines.filter(isAccessible);
+  // Gamme du lien « Pourquoi une machine accessible ? » : chaudronnerie si tous les modèles accessibles y figurent
+  const gammeAccessible = accessibleModels.length > 0 &&
+    accessibleModels.every((m) => (m.categories || [m.categorie]).includes('Chaudronnerie')) ? 'chaudronnerie' : 'usinage';
   // Contenu refondu (cahier SEO 3.2 / 3.9) : sections ajoutées, rien n'est retiré du gabarit
   const seo = getSeoMarque(brandSlug);
   const seoInstallationSection = seo?.sections.find((sec) => sec.installation) || null;
@@ -314,6 +317,8 @@ const BrandPage = ({ brandSlug, descriptionInitiale = null }) => {
                         Pour un petit atelier, une TPE ou un service maintenance : {accessibleModels.length === 1 ? 'ce modèle' : 'ces modèles'} {brandInfo.nom} {accessibleModels.length === 1 ? 'fait' : 'font'} partie
                         de notre sélection de machines accessibles, livrées rapidement, avec le même SAV Ernault Services que les grosses machines.
                       </p>
+                      {/* Précision facultative par marque (seoMarques.accessibleTexte) */}
+                      {seo?.accessibleTexte && <p className="text-sm text-gray-700 mb-4">{seo.accessibleTexte}</p>}
                       <div className="flex flex-wrap gap-2 mb-4">
                         {accessibleModels.map((m) => (
                           <Link
@@ -329,7 +334,7 @@ const BrandPage = ({ brandSlug, descriptionInitiale = null }) => {
                         <Link href="/contact" className="text-[#ef6110] hover:underline">
                           Demander une sélection adaptée à votre budget →
                         </Link>
-                        <Link href="/gamme/usinage#machines-accessibles" className="text-gray-600 hover:text-[#ef6110] transition-colors">
+                        <Link href={`/gamme/${gammeAccessible}#machines-accessibles`} className="text-gray-600 hover:text-[#ef6110] transition-colors">
                           Pourquoi une machine accessible ?
                         </Link>
                       </div>

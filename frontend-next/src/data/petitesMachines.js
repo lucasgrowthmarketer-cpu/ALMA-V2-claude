@@ -2,7 +2,9 @@
 // Cahier SEO section 6 : arguments sans aucun chiffre, aucun prix.
 
 // Bloc « Machines accessibles, livrées rapidement » de l'accueil : 6 cartes, dans cet ordre.
-export const HOME_ACCESSIBLE_SLUGS = ['akira-pc', 'xyz-rmx', 'xyz-rlx', 'zmm-cu', 'everising-s', 'imet-bs'];
+// 11/12 : Hartford LG ajoutée en tête (centre d'usinage CN), à la place de la deuxième scie
+// (Everising S, toujours sur sa page marque, sa fiche et dans le filtre de la gamme usinage).
+export const HOME_ACCESSIBLE_SLUGS = ['hartford-lg', 'akira-pc', 'xyz-rlx', 'zmm-cu', 'xyz-rmx', 'imet-bs'];
 
 // Les blocs ne s'affichent qu'avec au moins 4 machines étiquetées (cahier SEO section 6).
 export const MIN_ACCESSIBLE = 4;

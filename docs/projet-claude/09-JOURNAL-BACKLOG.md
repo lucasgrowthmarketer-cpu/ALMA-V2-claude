@@ -48,6 +48,7 @@ Objectif d'octobre : solder les chantiers vendus sur la facture de septembre (vo
 | D15 | **Lien vers `/gamme/usinage#machines-accessibles`** : arrive en bas de page, à rendre plus direct. Vérifier le compteur du filtre (7 en usinage, 8 en chaudronnerie) | Claude Code | à faire |
 | D16 | **Liens sortants vers les partenaires** dans le site (Ernault Services, Arcane Group, constructeurs) | Claude Code | à faire |
 | D17 | **Pages Services** (installation et intervention, etc.) accessibles seulement depuis le footer : étudier un accès depuis le header | Claude Code | à faire |
+| D18 | **Page marque Thoman** à créer (gabarit D11) quand les données seront disponibles : modèles, capacités, catalogue, accord de citation du client Régis (83) | Claude Code, données JB | en attente des données |
 
 **D10 · Détail des photos** (analyse automatique du cadre extérieur de chaque photo de `public/images/machines/`, 147 fichiers, le 10/12/2026) :
 - **Fond noir (23)** :
@@ -155,6 +156,7 @@ Objectif d'octobre : solder les chantiers vendus sur la facture de septembre (vo
 - Données des marques Kent, Kasto, Garboli, Zopf, Thoman ? Photo HD récente ? Origine à afficher pour Spaleck ?
 
 ## 3. Journal (du plus récent au plus ancien)
+- **11/12/2026 (session décembre 2)** · Branche `seo/decembre-2`, build vert, **non fusionnée** : étiquette accessible sur Hartford LG et 5A, CMZ TA, HACO OptiForm et TS(X), Spaleck Diabolo (11 accessibles par gamme) ; Hartford LG sur l'accueil ; /marque/hartford refaite (modèle D11) ; TA dans l'encadré CMZ ; encadrés HACO et Spaleck, section accessibles sur /gamme/chaudronnerie ; article complété (Hartford, CMZ TA, chaudronnerie) ; D11 §7. Backlog D18 : page Thoman. Rapport : `docs/seo/rapports/decembre-2-2026-12-11.md`.
 - **11/12/2026 (fusion décembre 1)** · `seo/decembre-1` fusionnée dans `main` (`8226730`) après validation de Lucas (chiffres du site gardés sur les cartes de /brochures). Déploiement vérifié en ligne (~70 s). IndexNow : 212 URL modifiées depuis le 11/12, HTTP 200.
 - **11/12/2026 (décembre 1, compteurs)** · Sur `seo/decembre-1` : Airbus Helicopters gardé ; nombres de machines et de marques calculés partout (`src/data/compteurs.js`) : FAQ Marseille et plaquette générale (148 au lieu de « plus de 160 »), plaquettes usinage (21 / 96) et chaudronnerie (10 / 65 au lieu de 12 / 65, écart avec le PDF signalé). Toujours non fusionnée.
 - **11/12/2026 (décembre 1, décisions de Lucas)** · Sur `seo/decembre-1` : coquille « En, » corrigée sur 17 fiches, « devis sous 48 h » confirmé (07 §5 ter), nombre de machines calculé sur l'accueil (148), `/services/installation-intervention` refaite selon le cahier 3.7 (H1, étapes, Ernault, zone, FAQ). Industriels de la page Marseille listés pour décision (Airbus Helicopters seul non client). « Plus de 160 machines » (FAQ Marseille, plaquette) signalé. Toujours non fusionnée.

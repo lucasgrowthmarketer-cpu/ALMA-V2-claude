@@ -133,3 +133,23 @@ Même gabarit, avec l'angle **« débit d'atelier, accessible et fiable »**.
 - Rendu des 6 pages marques et de l'article en local.
 - Le paragraphe « Pour quels ateliers » de chaque marque.
 - La mention « Roty & Fils / Tyro » (vient de la description existante de la marque).
+
+## 7. Extension du 11/12 : Hartford, CMZ TA, chaudronnerie
+> Décision de Lucas, appliquée sur `seo/decembre-2`. Mêmes règles qu'en §0 : aucun prix, aucun délai chiffré, aucun chiffre hors fiches, jamais « distributeur officiel ».
+
+- **Étiquette « accessible »** (`etiquettes` dans `machines.json` et `categories.json`) ajoutée à : Hartford LG, Hartford 5A, CMZ TA, HACO OptiForm, HACO TS(X), Spaleck Diabolo / 2P / XL. Filtre « Accessibles » : 11 machines en usinage, 11 en chaudronnerie.
+- **Accueil** : Hartford LG en tête du bloc « Équiper un petit atelier » (6 cartes : Hartford LG, Akira PC, XYZ RLX, ZMM CU, XYZ RMX, IMET BS). Everising S, deuxième scie du bloc, n'y figure plus mais reste sur sa page marque, sa fiche et dans le filtre.
+- **/marque/hartford**, sur le modèle d'Akira :
+  - title « Centres d'usinage Hartford : compacts LG, 5A et portiques | ALMA » ;
+  - séries avec capacités mot pour mot : LG et 5A présentés comme les compacts, HCMC, HSA, SW et HSA-EA comme les grandes capacités et portiques ;
+  - « Pour quels ateliers » ;
+  - installation liée du Var (83), client anonyme, LG1000 choisie pour le SAV ;
+  - SAV : Ernault Services, SAV exclusif en France des centres Hartford depuis septembre 2010 (source ernault.com, cahier SEO §3.7) ;
+  - FAQ de 4 questions.
+- **/marque/cmz** : la TA dans l'encadré machines accessibles, avec une ligne tirée de sa fiche (tour numérique à banc incliné de petite et moyenne dimension, Ø maxi usinable 460 mm, banc à partir de 400 mm). Rien d'autre ne change sur la page.
+- **Chaudronnerie** :
+  - encadré machines accessibles sur /marque/haco (OptiForm, TS(X)) et /marque/spaleck (Diabolo) ;
+  - section « Machines accessibles et compactes » ajoutée à /gamme/chaudronnerie ;
+  - le lien des encadrés renvoie vers la gamme chaudronnerie quand tous les modèles accessibles de la marque en font partie.
+- **Article** « Machines-outils accessibles » : sections « Centres compacts et tour CNC » (Hartford LG, 5A, CMZ TA) et « Chaudronnerie : plier, cisailler, ébavurer » (HACO OptiForm, TS(X), Spaleck Diabolo). Publication gardée au 11/12/2026.
+- **À venir** : page marque Thoman, quand JB aura fourni les données (modèles, capacités, catalogue).
