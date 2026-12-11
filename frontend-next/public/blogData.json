@@ -5,7 +5,7 @@
       "slug": "machines-outils-accessibles-equiper-atelier-sans-surinvestir",
       "title": "Machines-outils accessibles : comment équiper un atelier sans surinvestir",
       "excerpt": "Une machine accessible, simple à prendre en main et livrée vite, peut rapporter plus tôt qu'une grosse machine. Perçage, tournage, fraisage, débit : les modèles à regarder, et ce qui ne change pas.",
-      "readingTime": 5,
+      "readingTime": 6,
       "category": "Équipement",
       "tags": [
         "machines accessibles",
@@ -17,6 +17,7 @@
       ],
       "heroImage": "/images/machines/xyz/rmx.webp",
       "publishedAt": "2026-12-11",
+      "updatedAt": "2026-12-11",
       "author": "Jean-Baptiste Borron",
       "brandsMentioned": [
         "AKIRA",
@@ -24,7 +25,11 @@
         "XYZ",
         "EVERISING",
         "IMET",
-        "TYRO"
+        "TYRO",
+        "HARTFORD",
+        "CMZ",
+        "HACO",
+        "SPALECK"
       ]
     },
     {
