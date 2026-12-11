@@ -18,8 +18,8 @@ import FaqList from '@/components/FaqList';
 import { FadeIn } from '@/hooks/useScrollAnimation';
 
 
-// nbMarques : calculé par la page serveur depuis brands_simple.json (jamais écrit en dur).
-const HomeClient = ({ nbMarques }) => {
+// nbMarques et nbMachines : calculés par la page serveur depuis les données (jamais écrits en dur).
+const HomeClient = ({ nbMarques, nbMachines }) => {
   const featuredBrands = brandsSimple.slice(0, 8);
   const homeAccessibles = HOME_ACCESSIBLE_SLUGS
     .map((slug) => accessibleMachines.find((m) => m.slug === slug))
@@ -238,7 +238,7 @@ const HomeClient = ({ nbMarques }) => {
                 </p>
               </div>
               <div className="text-center">
-                <div className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#ef6110] mb-2 sm:mb-4">150+</div>
+                <div className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#ef6110] mb-2 sm:mb-4">{nbMachines}</div>
                 <h3 className="text-base sm:text-lg lg:text-xl font-bold text-gray-900 mb-1 sm:mb-2">Machines</h3>
                 <p className="text-xs sm:text-sm lg:text-base text-gray-600 hidden sm:block">
                   Un large choix pour tous vos besoins
