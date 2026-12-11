@@ -25,6 +25,18 @@ const FAQ_SAV = (marque) => ({
   a: "ALMA organise l'installation et la mise en service. Le SAV est assuré par Ernault Services, le SAV exclusif du réseau Arcane Group, en Provence-Alpes-Côte d'Azur, en Languedoc et en Corse, et partout en France sur demande.",
 });
 
+// Gabarit « débit d'atelier, accessible et fiable » (D11 §4) : Everising, IMET, Tyro.
+const ATELIERS_DEBIT = [
+  'Serrurerie et métallerie.',
+  'Chaudronnerie légère.',
+  'Menuiserie aluminium.',
+  'Ateliers de maintenance.',
+];
+const FAQ_ALU = {
+  q: "Quelle scie pour l'aluminium ?",
+  a: "Pour les profilés et tubes aluminium : la Tyro AL (manuelle), la Tyro Carfer (semi-automatique) et l'IMET VELOX, trois scies circulaires conçues pour une coupe nette des non ferreux. Le choix dépend de vos sections et de vos cadences : à étudier ensemble selon vos pièces.",
+};
+
 export const seoMarques = {
   cmz: {
     title: 'Tour CMZ : tours CNC neufs en PACA et Occitanie | ALMA',
@@ -371,6 +383,260 @@ export const seoMarques = {
         a: "Oui. Les tours ZMM sont appréciés des ateliers de mécanique générale et des centres de formation pour leur facilité d'utilisation et leur durabilité. Leur conception simple facilite aussi la maintenance.",
       },
       FAQ_SAV('ZMM'),
+    ],
+  },
+
+  xyz: {
+    title: 'XYZ : tours et fraiseuses par apprentissage | ALMA',
+    description:
+      "Tour XYZ RLX et fraiseuse XYZ RMX par apprentissage (semi-numériques), pour passer du conventionnel à la CN. Installation et SAV en PACA et Occitanie.",
+    h1: "XYZ : passer du conventionnel à la CN sans changer d'atelier",
+    intro:
+      "XYZ Machine Tools est un constructeur britannique fondé en 1984, connu pour la commande ProtoTRAK. Ses machines par apprentissage font la transition entre le conventionnel et la CNC, avec une prise en main rapide pour des opérateurs habitués au conventionnel.",
+    sections: [
+      {
+        titre: 'Les séries et leurs usages',
+        sousSections: [
+          {
+            titre: 'XYZ RLX : tour par apprentissage, semi-numérique',
+            slug: 'xyz-rlx',
+            capacite: true,
+            texte:
+              "La transition entre le tournage conventionnel et le tournage CNC : simplicité d'utilisation, flexibilité et productivité accrue. Pour moderniser un parc machines en gardant une prise en main intuitive.",
+          },
+          {
+            titre: 'XYZ RMX : fraiseuse par apprentissage, semi-numérique',
+            slug: 'xyz-rmx',
+            capacite: true,
+            texte:
+              "La simplicité d'une fraiseuse conventionnelle avec une assistance numérique : la prise en main est rapide, la précision et la répétabilité progressent.",
+          },
+        ],
+      },
+      {
+        titre: 'Pour quels ateliers',
+        liste: [
+          "Les ateliers de mécanique générale qui veulent passer à la CN sans perdre la prise en main de leurs opérateurs.",
+          'Les petites séries et les prototypes.',
+          'La maintenance industrielle.',
+          'Les centres de formation.',
+        ],
+      },
+      SAV_REPRISE,
+    ],
+    faq: [
+      {
+        q: "Qu'est-ce qu'une machine « par apprentissage » ?",
+        a: "Une machine semi-numérique : elle garde la logique d'une machine conventionnelle et ajoute une assistance numérique, qui améliore la précision et la répétabilité. XYZ s'appuie sur la commande ProtoTRAK, conçue pour rendre la programmation accessible et intuitive.",
+      },
+      {
+        q: 'Pour qui sont faites les machines XYZ par apprentissage ?',
+        a: "Pour les ateliers de mécanique générale et de maintenance, les petites séries et les prototypes, et la formation : la prise en main est rapide pour des opérateurs habitués au conventionnel.",
+      },
+      {
+        q: 'XYZ RLX ou XYZ RMX ?',
+        a: "Le RLX est un tour (diamètre maximal usinable 780 mm, banc 3 000 mm), la RMX une fraiseuse. Les deux suivent la même logique par apprentissage : le choix dépend de vos pièces, et ils se complètent dans un même atelier.",
+      },
+      FAQ_SAV('XYZ'),
+    ],
+  },
+
+  everising: {
+    title: 'Scies Everising : scies à ruban et circulaires | ALMA',
+    description:
+      "Scies à ruban Everising (S, H, E, V) et scies circulaires ILA pour le débit d'atelier et les grandes sections. Installation et SAV en PACA et Occitanie.",
+    h1: 'Scies Everising : modèles, usages et SAV dans le Sud',
+    intro:
+      "Everising est un fabricant taïwanais de scies à ruban et de scies circulaires, fondé en 1982. Du débit d'atelier aux grandes sections, ALMA vous accompagne du choix de la scie à sa mise en service.",
+    sections: [
+      {
+        titre: 'Les séries et leurs usages',
+        sousSections: [
+          {
+            titre: 'Everising S : scie à ruban automatique pendulaire',
+            slug: 'everising-s',
+            capacite: true,
+            texte:
+              "Débit automatique de pièces pleines ou profilées. La descente pendulaire de l'archet donne une coupe régulière. Pour la mécanique générale, la chaudronnerie, la maintenance et la sous-traitance.",
+          },
+          {
+            titre: 'Everising ILA : scie circulaire automatique de production',
+            slug: 'everising-ila',
+            capacite: true,
+            texte:
+              "Débit rapide et précis de barres pleines ou profilées, avec une bonne qualité de coupe sur les pièces à tolérances serrées. Pour la production en série.",
+          },
+          {
+            titre: 'Everising H : scie à ruban automatique horizontale',
+            slug: 'everising-h',
+            capacite: true,
+            texte:
+              "Pour les pièces lourdes et de grande dimension : mécanique lourde, énergie, construction métallique.",
+          },
+          {
+            titre: 'Everising E : scie à ruban horizontale de production',
+            slug: 'everising-e',
+            capacite: true,
+            texte:
+              "Pour la production en série, avec un cycle de sciage automatisé et des cadences élevées.",
+          },
+          {
+            titre: 'Everising V : scie à ruban pour blocs',
+            slug: 'everising-v',
+            capacite: true,
+            texte:
+              "Pour le sciage de blocs massifs, qui demande un grand dégagement et une forte rigidité : mécanique lourde, fonderie, énergie.",
+          },
+        ],
+      },
+      {
+        titre: 'Pour quels ateliers',
+        liste: [
+          ...ATELIERS_DEBIT,
+          'Pour les grandes sections (gammes H, E et V) : mécanique lourde, fonderie, énergie, construction métallique.',
+        ],
+      },
+      SAV_REPRISE,
+    ],
+    faq: [
+      {
+        q: 'Scie à ruban ou scie circulaire ?',
+        a: "La scie à ruban coupe les grandes sections : jusqu'à 460 mm de diamètre sur l'Everising S, et bien plus sur les gammes H et E. La scie circulaire vise le débit rapide et précis de barres et profilés de plus petite section, jusqu'à 230 mm sur l'Everising ILA. Le choix dépend de vos sections et de vos cadences.",
+      },
+      {
+        q: 'Scie manuelle, semi-automatique ou automatique ?',
+        a: "Les Everising S, ILA, H et E sont des scies automatiques : le cycle de coupe s'enchaîne, pour des débits réguliers. Pour une scie manuelle ou semi-automatique, regardez les gammes Tyro et IMET.",
+      },
+      FAQ_ALU,
+      FAQ_SAV('Everising'),
+    ],
+  },
+
+  imet: {
+    title: "Scies IMET : scies à ruban et circulaires d'atelier | ALMA",
+    description:
+      "Scies à ruban IMET (BS, CUBO, KS) et scies circulaires SIRIO et VELOX pour le débit de l'acier et de l'aluminium. Installation et SAV en PACA et Occitanie.",
+    h1: 'Scies IMET : modèles, usages et SAV dans le Sud',
+    intro:
+      "IMET est un constructeur italien de scies à ruban et de scies circulaires, avec plus de 50 ans d'expérience dans le débit des métaux. ALMA vous accompagne du choix de la scie à sa mise en service.",
+    sections: [
+      {
+        titre: 'Les séries et leurs usages',
+        sousSections: [
+          {
+            titre: 'IMET BS : scie à ruban pendulaire compacte',
+            slug: 'imet-bs',
+            capacite: true,
+            texte:
+              "Débit de profilés et de barres en chaudronnerie et en mécanique générale. Une solution compacte, fiable et facile à exploiter.",
+          },
+          {
+            titre: 'IMET CUBO : scie à ruban pendulaire automatique',
+            slug: 'imet-cubo',
+            capacite: true,
+            texte:
+              "La même capacité que la BS, avec des cycles de coupe automatisés : plus de productivité et de répétabilité pour les débits réguliers.",
+          },
+          {
+            titre: "IMET SIRIO : scie circulaire d'atelier",
+            slug: 'imet-sirio',
+            capacite: true,
+            texte:
+              "Débit précis des petites sections, avec une bonne qualité de coupe. Compacte, elle s'intègre facilement dans l'atelier.",
+          },
+          {
+            titre: 'IMET VELOX : scie circulaire pour aluminium',
+            slug: 'imet-velox',
+            capacite: true,
+            texte:
+              "Conçue pour le débit de profilés aluminium, avec une coupe nette et régulière, essentielle pour des assemblages précis.",
+          },
+          {
+            titre: 'IMET KS : scie à ruban pendulaire de grandes dimensions',
+            slug: 'imet-ks',
+            capacite: true,
+            texte:
+              "Pour les sections importantes et les pièces plus lourdes : chaudronnerie lourde, construction métallique, maintenance industrielle.",
+          },
+        ],
+      },
+      { titre: 'Pour quels ateliers', liste: ATELIERS_DEBIT },
+      SAV_REPRISE,
+    ],
+    faq: [
+      {
+        q: 'Scie à ruban ou scie circulaire ?',
+        a: "La scie à ruban coupe les plus grandes sections : jusqu'à 310 mm de diamètre sur l'IMET BS et la CUBO, 500 mm sur la KS. La scie circulaire vise le débit précis de petites sections, jusqu'à 120 mm sur la SIRIO et la VELOX. Le choix dépend de vos sections et de vos cadences.",
+      },
+      {
+        q: 'Scie manuelle, semi-automatique ou automatique ?',
+        a: "La CUBO est la version automatique, à capacité égale, de la scie à ruban BS : le cycle de coupe s'enchaîne, pour des débits réguliers et répétables. Le bon choix dépend de vos volumes : à étudier ensemble selon vos pièces.",
+      },
+      FAQ_ALU,
+      FAQ_SAV('IMET'),
+    ],
+  },
+
+  tyro: {
+    title: 'Scies Tyro : débit aluminium et acier, butées | ALMA',
+    description:
+      "Scies circulaires Tyro pour l'aluminium (AL, Carfer) et l'acier (TP, Aqualab), tables à rouleaux et butées de mesure. Installation et SAV en PACA et Occitanie.",
+    h1: 'Scies Tyro : modèles, usages et SAV dans le Sud',
+    intro:
+      "Tyro est une marque française de machines de coupe, présente depuis 1945. Elle est aussi connue sous le nom Roty & Fils / Tyro, ce qui explique le logo « ROTY ». ALMA vous accompagne du choix de la machine à sa mise en service.",
+    sections: [
+      {
+        titre: 'Les séries et leurs usages',
+        sousSections: [
+          {
+            titre: 'Tyro AL : scie circulaire carbure manuelle',
+            slug: 'tyro-al',
+            capacite: true,
+            texte:
+              "Débit manuel précis de profilés et de tubes, principalement en aluminium, pour des travaux ponctuels ou de petites séries.",
+          },
+          {
+            titre: 'Tyro Carfer : scie circulaire carbure semi-automatique pour aluminium',
+            slug: 'tyro-carfer',
+            capacite: true,
+            texte:
+              "Débit semi-automatique de profilés aluminium : un bon compromis entre cadence, précision et simplicité d'utilisation.",
+          },
+          {
+            titre: 'Tyro TP : scie circulaire abrasive semi-automatique pour acier',
+            slug: 'tyro-tp',
+            capacite: true,
+            texte:
+              "Débit de l'acier par disque abrasif, avec une répétabilité améliorée. Pour la chaudronnerie, la construction métallique et la maintenance.",
+          },
+          {
+            titre: 'Tyro Aqualab : scie abrasive pour acier sous arrosage',
+            slug: 'tyro-aqualab',
+            capacite: true,
+            texte:
+              "L'arrosage limite l'échauffement : la coupe est plus régulière et le confort d'utilisation meilleur qu'avec une scie abrasive classique.",
+          },
+          {
+            titre: 'Tables à rouleaux et butées de mesure',
+            texte:
+              "En accessoires : tables à rouleaux TRT (légère) et TRS (lourde), butées de mesure GUIDAL (manuelle à affichage digital), VISIONIC (au volant), TYROBUT (motorisée) et VISUMATIC (automatique), adaptables sur scie ou poinçonneuse.",
+          },
+        ],
+      },
+      { titre: 'Pour quels ateliers', liste: ATELIERS_DEBIT },
+      SAV_REPRISE,
+    ],
+    faq: [
+      {
+        q: 'Scie à ruban ou scie circulaire ?',
+        a: "Tyro propose des scies circulaires : au carbure pour l'aluminium, abrasives pour l'acier. Pour les plus grandes sections, une scie à ruban est souvent plus adaptée : voyez les gammes IMET et Everising.",
+      },
+      {
+        q: 'Scie manuelle, semi-automatique ou automatique ?',
+        a: "La Tyro AL est manuelle, pour les travaux ponctuels et les petites séries. La Carfer, la TP et l'Aqualab sont semi-automatiques, pour plus de répétabilité. Les butées de mesure, jusqu'à la VISUMATIC automatique, fiabilisent les longueurs de coupe.",
+      },
+      FAQ_ALU,
+      FAQ_SAV('Tyro'),
     ],
   },
 };
