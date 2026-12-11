@@ -1,4 +1,15 @@
 export const dynamic = "force-dynamic";
 import PartenairesPageClient from '@/components/pages/PartenairesPageClient';
-export const metadata = { title: 'Nos partenaires', description: "Les constructeurs partenaires d'Alma Machines-Outils en région PACA.", alternates: { canonical: '/partenaires' } };
-export default function PartenairesPage() { return <PartenairesPageClient />; }
+import FilAriane from '@/components/FilAriane';
+import { metaPour } from '@/lib/seo';
+
+export const metadata = metaPour('/partenaires');
+
+export default function PartenairesPage() {
+  return (
+    <>
+      <FilAriane items={[{ nom: "Partenaires", href: '/partenaires' }]} />
+      <PartenairesPageClient />
+    </>
+  );
+}

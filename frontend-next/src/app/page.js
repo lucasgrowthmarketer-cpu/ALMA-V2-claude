@@ -1,12 +1,15 @@
 export const dynamic = "force-dynamic";
 import HomeClient from '@/components/pages/HomeClient';
+import { metaPour, nbMarques } from '@/lib/seo';
+import { siteWebJsonLd } from '@/content/seo/site';
 
-export const metadata = {
-  title: 'Machines industrielles neuves en PACA',
-  description: 'Alma Machines-Outils, spécialiste en machines-outils industrielles neuves. Tournage, fraisage, rectification, chaudronnerie. 27 constructeurs partenaires en région PACA.',
-  alternates: { canonical: '/' },
-};
+export const metadata = metaPour('/');
 
 export default function HomePage() {
-  return <HomeClient />;
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(siteWebJsonLd()) }} />
+      <HomeClient nbMarques={nbMarques} />
+    </>
+  );
 }

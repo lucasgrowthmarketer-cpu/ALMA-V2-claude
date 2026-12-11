@@ -63,7 +63,8 @@ const SeoSection = ({ sec, first }) => (
   </div>
 );
 
-const BrandPage = ({ brandSlug }) => {
+// descriptionInitiale : fiche de brandDescriptions.json lue par la page serveur (HTML complet sans JavaScript).
+const BrandPage = ({ brandSlug, descriptionInitiale = null }) => {
   // brandSlug from props
   const brandInfo = brandsSimple.find(b => b.slug === brandSlug);
   const brandMachines = machinesData.filter(m => m.fabricant_slug === brandSlug);
@@ -78,19 +79,18 @@ const BrandPage = ({ brandSlug }) => {
   const brandInstallations = seoInstallationSection
     ? installations.filter((x) => x.slug === seoInstallationSection.installation)
     : installations.filter((x) => (x.marques || []).includes(brandSlug));
-  const [brandDescription, setBrandDescription] = useState(null);
-  const [loading, setLoading] = useState(true);
+  const [brandDescription, setBrandDescription] = useState(descriptionInitiale);
+  const [loading, setLoading] = useState(!descriptionInitiale);
 
-  // Load brand description from JSON
+  // Repli : chargement côté navigateur si la page serveur n'a pas fourni la description
   useEffect(() => {
+    if (descriptionInitiale) return;
     const loadDescription = async () => {
       try {
         const response = await fetch('/brandDescriptions.json');
         const data = await response.json();
         if (brandSlug && data[brandSlug]) {
           setBrandDescription(data[brandSlug]);
-          // Update document title for SEO
-          document.title = data[brandSlug].metaTitle || 'Machines ' + (brandInfo?.nom || '') + " | ALMA";
         }
       } catch (error) {
         console.error('Error loading brand description:', error);
@@ -99,8 +99,7 @@ const BrandPage = ({ brandSlug }) => {
       }
     };
     loadDescription();
-    window.scrollTo(0, 0);
-  }, [brandSlug, brandInfo?.nom]);
+  }, [brandSlug, descriptionInitiale]);
 
   // Fonction pour obtenir l'image de la machine
   const getMachineImage = (machine) => {

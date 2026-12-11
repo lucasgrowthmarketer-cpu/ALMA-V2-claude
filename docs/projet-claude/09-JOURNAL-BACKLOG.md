@@ -1,7 +1,7 @@
 # 09 · Journal et backlog
 
 > Le seul fichier qui change toutes les semaines. C'est l'état courant du compte ALMA.
-> Dernière mise à jour : **14 octobre 2026**.
+> Dernière mise à jour : **11 décembre 2026**.
 > Règle : à la fin de chaque production, Claude propose les lignes à ajouter ici ; l'utilisateur les colle et remplace le fichier dans le projet.
 
 ## 1. Backlog priorisé
@@ -20,6 +20,12 @@ Base : requêtes Search Console à forte impression sur 28 jours (au 24/10) : CM
 Côté JB : publier les posts LinkedIn fournis (avec lien vers le site), relayer en statut WhatsApp, envoyer la demande d'avis à ses clients, répondre sous 5 jours ouvrés.
 
 Objectif d'octobre : solder les chantiers vendus sur la facture de septembre (voir `08` §3), puis émettre la facture d'octobre.
+
+### Cahier SEO 2026-12 · avancement des lots
+| Lot | Statut |
+|---|---|
+| 0 · Technique | **Fait le 11/12 sur `seo/lot-0-technique`, à relire et fusionner** (rapport `docs/seo/rapports/lot-0-2026-12-11.md`) |
+| 1 à 5 | à faire (`/alma-lot 1` ensuite) |
 
 ### Décembre 2026 · retours de Lucas après vérification locale (10/12)
 | # | Action | Qui | Statut |
@@ -148,6 +154,8 @@ Objectif d'octobre : solder les chantiers vendus sur la facture de septembre (vo
 - Données des marques Kent, Kasto, Garboli, Zopf, Thoman ? Photo HD récente ? Origine à afficher pour Spaleck ?
 
 ## 3. Journal (du plus récent au plus ancien)
+- **11/12/2026 (lot 0, corrections avant fusion)** · Sur `seo/lot-0-technique`, après relecture de Lucas : dates de publication non vérifiables retirées de 10 articles (dates du 15/01 au 25/02 présentes dès le premier commit, Spaleck contredit par git), remplacées par la date réelle de dernière modification ; seul l'article CMM garde « Publié le 10/12/2026 ». 12 fiches en double (9 Thiel `-chaudronnerie`, 3 Cincinnati `-usinage`) fusionnées dans la fiche sans suffixe, visibles dans les deux gammes, 301 dans `next.config.js` ; compteurs Thiel, Cincinnati et Spaleck corrigés. 301 Cannes → Nice, Digne → Aix-en-Provence. `sameAs` Arcane ajouté. Sitemap : 220 URL. Toujours non fusionnée.
+- **11/12/2026 (lot 0 SEO technique)** · Branche `seo/lot-0-technique`, 4 commits, build vert, **non fusionnée**. Blog rendu côté serveur (11 articles dans le sitemap, auteur et dates visibles, BlogPosting, 404 propre), registre SEO `src/content/seo/` (236 titles et descriptions uniques, générées depuis les données pour marques et fiches), contrôle `scripts/check-seo.mjs` avant chaque build, JSON-LD Organization + LocalBusiness global, fiches sans `offers` InStock, fil d'Ariane + BreadcrumbList partout, nombre de marques calculé, désambiguïsation accueil et /a-propos, coquilles (Spaleck Y, « CMZneuves ») et 57 lignes de tirets cadratins, IndexNow (clé + `npm run indexnow`). Cannes et Digne (« Ville non trouvée ») passées en noindex. Points à trancher : 301 Cannes / Digne, canonical des 12 fiches en double, coquilles des types machines, vocabulaire d'occasion des descriptions de marques, ancienneté affichée (10, 15 ou 20 ans). Rapport : `docs/seo/rapports/lot-0-2026-12-11.md` (+ annexe des métas).
 - **10/12/2026 (fusion D10)** · `seo/d10-photos` fusionnée dans `main` (`68c8f4e`) après vérification locale de Lucas. Backlog D12 à D17 ajouté (retours de Lucas : alignement du bloc accessibles de l'accueil, logos Axile et Logitower, aération de l'article CMM, lien et compteur du filtre accessibles, liens sortants partenaires, accès aux pages Services depuis le header).
 - **10/12/2026 (D10 validation)** · Bilan de Lucas appliqué sur `seo/d10-photos` : 26 photos détourées copiées à la place des originales dans `public/images/machines/` (même nom, mêmes dimensions, aucun code modifié). 5 refusées laissées en place (Axile V, Hartford HCMC, Phenix Alpha-Jet, MD-Jet, Projet 5X). Logos officiels sous les noms existants : `everising.webp` (PNG officiel converti), `lasit.webp` (PNG officiel réduit à 800 px), `robojob-new.svg` (SVG officiel). Les 30 photos « à vérifier » restent à traiter. `cmz/td-long-2.webp` n'est affichée sur aucune page. Non fusionné.
 - **10/12/2026 (D10 photos)** · Branche `seo/d10-photos` : 31 photos sûres détourées (23 fond noir, 8 fond gris) avec rembg dans `.venv-photos` (Python 3.12 Homebrew déjà présent, le `python3` du Mac est en 3.9.6, trop ancien pour rembg qui demande 3.11 ou plus). Masque complété par l'écart à la couleur du fond sur les fonds unis, pour garder les parties sombres. Originaux dans `docs/photos-originales/avant/`, résultats dans `apres/`, rien remplacé sur le site. Déconseillées : Phenix MD-Jet et Projet 5X (table noire effacée). 3 logos officiels proposés (Everising, LASIT, RoboJob). Planche : `docs/photos-originales/planche.html`.

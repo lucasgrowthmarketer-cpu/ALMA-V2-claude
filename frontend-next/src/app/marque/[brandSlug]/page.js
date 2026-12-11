@@ -5,6 +5,9 @@ import BrandPageClient from '@/components/pages/BrandPageClient';
 import machinesData from '@/data/machines.json';
 import { getSeoMarque } from '@/data/seoMarques';
 import { faqJsonLd } from '@/components/FaqList';
+import FilAriane from '@/components/FilAriane';
+import { metaPour } from '@/lib/seo';
+import { nomMarque } from '@/content/seo/marques';
 import fs from 'fs';
 import path from 'path';
 function getDesc() {
@@ -18,18 +21,7 @@ export async function generateMetadata({ params: p }) {
   const params = await p;
   const brand = brandsSimple.find(b => b.slug === params.brandSlug);
   if (!brand) return {};
-  const d = getDesc()[params.brandSlug];
-  const seo = getSeoMarque(params.brandSlug);
-  const canonical = `/marque/${params.brandSlug}`;
-  if (seo) {
-    return {
-      title: { absolute: seo.title },
-      description: seo.description,
-      alternates: { canonical },
-      openGraph: { title: seo.title, description: seo.description, url: canonical },
-    };
-  }
-  return { title: d?.metaTitle || `Machines ${brand.nom}`, alternates: { canonical } };
+  return metaPour(`/marque/${params.brandSlug}`);
 }
 export default async function BrandPage({ params: p }) {
   const params = await p;
@@ -39,7 +31,7 @@ export default async function BrandPage({ params: p }) {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Brand",
-    "name": brand.nom,
+    "name": nomMarque(brand.slug, brand.nom),
     "description": d?.fullDescription || brand.description,
     "url": `https://www.alma-machines-outils.fr/marque/${brand.slug}`,
   };
@@ -51,14 +43,6 @@ export default async function BrandPage({ params: p }) {
     '@type': 'CollectionPage',
     name: seo.h1,
     url: `${BASE}/marque/${brand.slug}`,
-    breadcrumb: {
-      '@type': 'BreadcrumbList',
-      itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Accueil', item: `${BASE}/` },
-        { '@type': 'ListItem', position: 2, name: 'Marques', item: `${BASE}/marques` },
-        { '@type': 'ListItem', position: 3, name: brand.nom, item: `${BASE}/marque/${brand.slug}` },
-      ],
-    },
     mainEntity: {
       '@type': 'ItemList',
       itemListElement: machinesData
@@ -86,7 +70,11 @@ export default async function BrandPage({ params: p }) {
       {seo?.faq && (
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd(seo.faq)) }} />
       )}
-      <BrandPageClient brandSlug={params.brandSlug} />
+      <FilAriane
+        visible={false}
+        items={[{ nom: 'Marques', href: '/marques' }, { nom: nomMarque(brand.slug, brand.nom), href: `/marque/${brand.slug}` }]}
+      />
+      <BrandPageClient brandSlug={params.brandSlug} descriptionInitiale={d || null} />
     </>
   );
 }

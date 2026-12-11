@@ -1,44 +1,16 @@
 'use client';
-import React, { useState, useEffect } from 'react';
+import React from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Clock, ArrowRight } from 'lucide-react';
 import { Card } from '@/components/ui/card';
 
-
-const BlogPageClient = () => {
-  const [articles, setArticles] = useState([]);
-  const [categories, setCategories] = useState([]);
-  const [loading, setLoading] = useState(true);
-
-  useEffect(() => {
-    const loadBlogData = async () => {
-      try {
-        const response = await fetch('/blogData.json');
-        const data = await response.json();
-        setArticles(data.articles || []);
-        setCategories(data.categories || []);
-      } catch (error) {
-        console.error('Error loading blog data:', error);
-      } finally {
-        setLoading(false);
-      }
-    };
-    loadBlogData();
-  }, []);
-
+// Articles fournis par la page serveur (src/app/blog/page.js) : liste rendue en HTML complet.
+const BlogPageClient = ({ articles = [], categories = [] }) => {
   // Définir les tailles pour le layout bento - adjusted for mobile
   const getBentoSize = (index) => {
     const pattern = ['large', 'medium', 'medium', 'small', 'small', 'large', 'medium', 'medium', 'small'];
     return pattern[index % pattern.length];
   };
-
-  if (loading) {
-    return (
-      <div className="min-h-screen bg-gray-50 flex items-center justify-center">
-        <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-[#ef6110]"></div>
-      </div>
-    );
-  }
 
   return (
     <>

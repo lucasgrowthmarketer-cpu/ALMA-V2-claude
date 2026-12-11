@@ -1,94 +1,29 @@
 'use client';
-import React, { useEffect, useState } from 'react';
+import React from 'react';
 import Link from 'next/link';
-import { ArrowLeft, Clock, Calendar, Tag, ArrowRight, Share2 } from 'lucide-react';
+import { ArrowLeft, Clock, Calendar, Tag, ArrowRight, Share2, RefreshCw, User } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { brandsSimple } from '@/data/brandsSimple';
 import BrandLogo from '@/components/BrandLogo';
 import ReactMarkdown from 'react-markdown';
 
-const BlogArticlePageClient = ({ slug }) => {
-  // slug received via props
-  const [article, setArticle] = useState(null);
-  const [content, setContent] = useState('');
-  const [allArticles, setAllArticles] = useState([]);
-  const [loading, setLoading] = useState(true);
-
-  // Scroll to top on mount and load content
-  useEffect(() => {
-    window.scrollTo(0, 0);
-    const loadData = async () => {
-      try {
-        // Load article metadata
-        const dataResponse = await fetch('/blogData.json');
-        const data = await dataResponse.json();
-        setAllArticles(data.articles || []);
-        const foundArticle = data.articles.find(a => a.slug === slug);
-        setArticle(foundArticle);
-
-        // Load content
-        const contentResponse = await fetch('/blogContent.json');
-        const contentData = await contentResponse.json();
-        if (slug && contentData[slug]) {
-          setContent(contentData[slug].content);
-        }
-      } catch (error) {
-        console.error('Error loading blog data:', error);
-      } finally {
-        setLoading(false);
-      }
-    };
-    loadData();
-  }, [slug]);
-
-  if (loading) {
-    return (
-      <div className="min-h-screen bg-white flex items-center justify-center">
-        <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-[#ef6110]"></div>
-      </div>
-    );
-  }
-
-  if (!article) {
-    return (
-      <div className="container mx-auto px-4 py-12 text-center">
-        <h1 className="text-4xl font-bold mb-4">Article non trouvé</h1>
-        <p className="text-gray-600 mb-6">L'article que vous recherchez n'existe pas.</p>
-        <Link href="/blog" className="text-[#ef6110] hover:underline">
-          Retour au blog
-        </Link>
-      </div>
-    );
-  }
-
-  // Get related articles (same category, excluding current)
-  let relatedArticles = allArticles
-    .filter(a => a.category === article.category && a.id !== article.id)
-    .slice(0, 3);
-
-  // If not enough related in same category, add others
-  if (relatedArticles.length < 3) {
-    const otherArticles = allArticles
-      .filter(a => a.id !== article.id && !relatedArticles.find(r => r.id === a.id))
-      .slice(0, 3 - relatedArticles.length);
-    relatedArticles = [...relatedArticles, ...otherArticles];
-  }
-
+// Données fournies par la page serveur (src/app/blog/[slug]/page.js) :
+// l'article est rendu en HTML complet, sans chargement côté navigateur.
+const BlogArticlePageClient = ({ article, content, relatedArticles = [], modifiedAt }) => {
   // Get brand info for mentioned brands
   const mentionedBrands = (article.brandsMentioned || [])
     .map(brandName => brandsSimple.find(b => b.nom.toUpperCase() === brandName.toUpperCase()))
     .filter(Boolean);
 
-  // Format date
-  const formatDate = (dateStr) => {
-    const date = new Date(dateStr);
-    return date.toLocaleDateString('fr-FR', { 
-      day: 'numeric', 
-      month: 'long', 
-      year: 'numeric' 
+  // Date en toutes lettres, fuseau fixe pour un rendu identique serveur et navigateur
+  const formatDate = (dateStr) =>
+    new Date(dateStr).toLocaleDateString('fr-FR', {
+      day: 'numeric',
+      month: 'long',
+      year: 'numeric',
+      timeZone: 'Europe/Paris',
     });
-  };
 
   // Share article
   const shareArticle = () => {
@@ -147,9 +82,25 @@ const BlogArticlePageClient = ({ slug }) => {
             {/* Meta info */}
             <div className="flex flex-wrap items-center gap-6 pb-8 mb-8 border-b border-gray-200 text-gray-600">
               <div className="flex items-center gap-2">
-                <Calendar size={18} />
-                <span>{formatDate(article.publishedAt)}</span>
+                <User size={18} />
+                <span>{article.author || 'Jean-Baptiste Borron'}</span>
               </div>
+              {article.publishedAt && (
+                <div className="flex items-center gap-2">
+                  <Calendar size={18} />
+                  <span>
+                    Publié le <time dateTime={article.publishedAt}>{formatDate(article.publishedAt)}</time>
+                  </span>
+                </div>
+              )}
+              {modifiedAt && modifiedAt !== article.publishedAt && (
+                <div className="flex items-center gap-2">
+                  <RefreshCw size={18} />
+                  <span>
+                    Mis à jour le <time dateTime={modifiedAt}>{formatDate(modifiedAt)}</time>
+                  </span>
+                </div>
+              )}
               <div className="flex items-center gap-2">
                 <Clock size={18} />
                 <span>{article.readingTime} min de lecture</span>

@@ -10,11 +10,13 @@ import { brandsSimple } from '@/data/brandsSimple';
 import { images } from '@/data/images';
 import BrandLogo from '@/components/BrandLogo';
 import ReviewCards from '@/components/ReviewCards';
+import { DESAMBIGUISATION } from '@/content/seo/site';
 
 import { FadeIn } from '@/hooks/useScrollAnimation';
 
 
-const HomeClient = () => {
+// nbMarques : calculé par la page serveur depuis brands_simple.json (jamais écrit en dur).
+const HomeClient = ({ nbMarques }) => {
   const featuredBrands = brandsSimple.slice(0, 8);
   const homeAccessibles = HOME_ACCESSIBLE_SLUGS
     .map((slug) => accessibleMachines.find((m) => m.slug === slug))
@@ -227,7 +229,7 @@ const HomeClient = () => {
                 </p>
               </div>
               <div className="text-center">
-                <div className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#ef6110] mb-2 sm:mb-4">28</div>
+                <div className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#ef6110] mb-2 sm:mb-4">{nbMarques}</div>
                 <h3 className="text-base sm:text-lg lg:text-xl font-bold text-gray-900 mb-1 sm:mb-2">Marques</h3>
                 <p className="text-xs sm:text-sm lg:text-base text-gray-600 hidden sm:block">
                   Les meilleurs constructeurs
@@ -241,6 +243,8 @@ const HomeClient = () => {
                 </p>
               </div>
             </div>
+            {/* Désambiguïsation (cahier SEO, lot 0, point 12) */}
+            <p className="mt-10 sm:mt-12 text-center text-sm text-gray-500 max-w-3xl mx-auto">{DESAMBIGUISATION}</p>
           </div>
           </FadeIn>
         </div>
@@ -318,15 +322,15 @@ const HomeClient = () => {
           <div className="md:hidden space-y-4 mb-12">
             <div className="bg-white/10 backdrop-blur-sm rounded-xl border border-white/10 p-5">
               <p className="text-white/90 italic text-sm mb-3">"Alma nous a accompagnés dans le choix d'un centre d'usinage 5 axes parfaitement adapté."</p>
-              <p className="text-[#ef6110] text-xs font-semibold">Philippe M. — Aix-en-Provence</p>
+              <p className="text-[#ef6110] text-xs font-semibold">Philippe M. · Aix-en-Provence</p>
             </div>
             <div className="bg-white/10 backdrop-blur-sm rounded-xl border border-white/10 p-5">
               <p className="text-white/90 italic text-sm mb-3">"Trois tours CNC installés en un temps record. Le conseil technique a fait toute la différence."</p>
-              <p className="text-[#ef6110] text-xs font-semibold">Laurent D. — Toulon</p>
+              <p className="text-[#ef6110] text-xs font-semibold">Laurent D. · Toulon</p>
             </div>
             <div className="bg-white/10 backdrop-blur-sm rounded-xl border border-white/10 p-5">
               <p className="text-white/90 italic text-sm mb-3">"Une presse plieuse performante trouvée rapidement. Le suivi après-vente est irréprochable."</p>
-              <p className="text-[#ef6110] text-xs font-semibold">Sophie R. — Montpellier</p>
+              <p className="text-[#ef6110] text-xs font-semibold">Sophie R. · Montpellier</p>
             </div>
           </div>
 

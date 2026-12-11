@@ -16,7 +16,7 @@ export const plaquettes = [
     title: 'Catalogue Général Alma',
     category: 'Général',
     description:
-      "L'ensemble de notre offre de machines-outils industrielles neuves : 28 constructeurs partenaires et plus de 160 machines couvrant l'usinage et la chaudronnerie.",
+      `L'ensemble de notre offre de machines-outils industrielles neuves : ${brandsSimple.length} constructeurs partenaires et plus de 160 machines couvrant l'usinage et la chaudronnerie.`,
     file: '/catalogues/plaquette-alma-generale.pdf',
     color: 'from-gray-800 to-gray-900',
   },

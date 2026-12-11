@@ -5,6 +5,7 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { siteConfig } from '@/data/machinesData';
 import ZoneInterventionSection from '@/components/ZoneInterventionSection';
+import { DESAMBIGUISATION } from '@/content/seo/site';
 
 
 const AboutPageClient = () => {
@@ -26,6 +27,8 @@ const AboutPageClient = () => {
           <p className="text-xl text-gray-300 max-w-3xl">
             Votre partenaire de confiance pour l'achat de machines industrielles neuves en Provence-Alpes-Côte d'Azur et en Occitanie.
           </p>
+          {/* Désambiguïsation (cahier SEO, lot 0, point 12) */}
+          <p className="text-sm text-gray-400 max-w-3xl mt-4">{DESAMBIGUISATION}</p>
         </div>
       </section>
 
