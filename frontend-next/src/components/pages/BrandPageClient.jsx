@@ -314,6 +314,8 @@ const BrandPage = ({ brandSlug, descriptionInitiale = null }) => {
                         Pour un petit atelier, une TPE ou un service maintenance : {accessibleModels.length === 1 ? 'ce modèle' : 'ces modèles'} {brandInfo.nom} {accessibleModels.length === 1 ? 'fait' : 'font'} partie
                         de notre sélection de machines accessibles, livrées rapidement, avec le même SAV Ernault Services que les grosses machines.
                       </p>
+                      {/* Précision facultative par marque (seoMarques.accessibleTexte) */}
+                      {seo?.accessibleTexte && <p className="text-sm text-gray-700 mb-4">{seo.accessibleTexte}</p>}
                       <div className="flex flex-wrap gap-2 mb-4">
                         {accessibleModels.map((m) => (
                           <Link

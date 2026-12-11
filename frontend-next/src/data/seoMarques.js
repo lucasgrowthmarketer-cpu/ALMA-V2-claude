@@ -45,6 +45,8 @@ export const seoMarques = {
     h1: "Tours CMZ : tours CNC pour l'industrie du Sud de la France",
     intro:
       "ALMA vous accompagne sur les tours CNC CMZ, en direct constructeur. Cinq séries sont présentées sur notre site, du tour de décolletage au tour de production pour pièces longues.",
+    accessibleTexte:
+      "CMZ TA : tour numérique à banc incliné de petite et moyenne dimension, Ø maxi usinable 460 mm, banc à partir de 400 mm.",
     catalogueTitre: 'Télécharger le catalogue CMZ (PDF)',
     ctaTitre: 'Étudier votre pièce avec nous',
     ctaTexte: "Envoyez-nous le plan de votre pièce, vos quantités et vos tolérances : nous vous indiquons la série CMZ adaptée.",
