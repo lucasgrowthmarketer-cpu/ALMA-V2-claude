@@ -289,14 +289,15 @@ const HomeClient = ({ nbMarques }) => {
               </FadeIn>
             ))}
           </div>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mt-10 sm:mt-12">
-            <Link href="/contact">
+          {/* D12 : liens en inline-flex de même hauteur que le bouton, pour un alignement exact */}
+          <div className="flex flex-col sm:flex-row gap-4 sm:gap-8 justify-center items-center mt-10 sm:mt-12">
+            <Link href="/contact" className="inline-flex">
               <Button size="lg" className="bg-[#ef6110] hover:bg-[#d45510] text-white font-semibold rounded-full shadow-xl">
                 Demander une sélection adaptée à votre budget
                 <ArrowRight className="ml-2" size={18} />
               </Button>
             </Link>
-            <Link href="/gamme/usinage#machines-accessibles" className="text-[#ef6110] font-semibold hover:underline">
+            <Link href="/gamme/usinage#machines-accessibles" className="inline-flex items-center h-10 text-[#ef6110] font-semibold hover:underline">
               Toutes les machines accessibles
             </Link>
           </div>
